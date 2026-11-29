@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-11-29T11:01:44Z",
+  "scraped_at": "2026-11-29T12:01:41Z",
   "for_dates": [
     "2026-11-29",
     "2026-11-30"
@@ -94,9 +94,7 @@
     {
       "file": "c_30112026.pdf",
       "date": "2026-11-30",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
+      "error": "download: ('Connection broken: IncompleteRead(18311397 bytes read, 1863614 more expected)', IncompleteRead(18311397 bytes read, 1863614 more expected))"
     },
     {
       "file": "combined_advance_30112026.pdf",
