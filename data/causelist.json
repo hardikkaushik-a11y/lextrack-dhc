@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-11-30T07:01:19Z",
+  "scraped_at": "2026-11-30T08:01:23Z",
   "for_dates": [
     "2026-11-30",
     "2026-12-01"
@@ -10,6 +10,13 @@
     {
       "file": "combined_advance_01122026.pdf",
       "date": "2026-12-01",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "sup7_30112026.pdf",
+      "date": "2026-11-30",
       "matched": 0,
       "regex_matches": 0,
       "norm_matches": 0
@@ -79,20 +86,6 @@
     },
     {
       "file": "j_30112026.pdf",
-      "date": "2026-11-30",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "pla_30112026.pdf",
-      "date": "2026-11-30",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "finals_30.11.2026.pdf",
       "date": "2026-11-30",
       "matched": 0,
       "regex_matches": 0,
