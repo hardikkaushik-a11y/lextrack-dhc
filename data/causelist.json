@@ -1,12 +1,33 @@
 {
-  "scraped_at": "2026-11-30T12:01:25Z",
+  "scraped_at": "2026-11-30T13:01:51Z",
   "for_dates": [
     "2026-11-30",
     "2026-12-01"
   ],
   "tracked_cases": 24,
-  "matched_cases": 0,
+  "matched_cases": 2,
   "sources": [
+    {
+      "file": "rl01122026.pdf",
+      "date": "2026-12-01",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "pla_01.12.2026.pdf",
+      "date": "2026-12-01",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "c_01122026.pdf",
+      "date": "2026-12-01",
+      "matched": 2,
+      "regex_matches": 2,
+      "norm_matches": 0
+    },
     {
       "file": "combined_advance_01122026.pdf",
       "date": "2026-12-01",
@@ -62,28 +83,34 @@
       "matched": 0,
       "regex_matches": 0,
       "norm_matches": 0
-    },
-    {
-      "file": "deletion_note_30.11.2026.pdf",
-      "date": "2026-11-30",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "pronoucements_on_30.11.2026.pdf",
-      "date": "2026-11-30",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "rohit_02_suppl_30.11.2026.pdf",
-      "date": "2026-11-30",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
     }
   ],
-  "entries": []
+  "entries": [
+    {
+      "item": "26",
+      "court": "JR",
+      "judge": "SWATI KATIYAR (JR)",
+      "time": null,
+      "page": 599,
+      "context": "In CS(COMM)-        SOFTWARE PRIVATE          KHAITAN & CO.,\n             269/2024            LIMITED & ANR.            MAYANK MIKHAIL",
+      "caseNo": "CS(COMM)/269/2024",
+      "match_type": "case_no",
+      "matched_on": "CS(COMM)-        SOFTWARE PRIVATE          KHAITAN & CO.,\n             269/2024",
+      "date": "2026-12-01",
+      "source_pdf": "c_01122026.pdf"
+    },
+    {
+      "item": "36",
+      "court": "JR",
+      "judge": "EKTA GAUBA MANN (JR)",
+      "time": null,
+      "page": 605,
+      "context": "In CS(COMM)-      V/s IPTV SMARTER    AVISH SHARMA,\n             108/2025          PRO & ORS           PARSHANT ARORA,",
+      "caseNo": "CS(COMM)/108/2025",
+      "match_type": "case_no",
+      "matched_on": "CS(COMM)-      V/s IPTV SMARTER    AVISH SHARMA,\n             108/2025",
+      "date": "2026-12-01",
+      "source_pdf": "c_01122026.pdf"
+    }
+  ]
 }
