@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-11-30T13:01:51Z",
+  "scraped_at": "2026-11-30T14:01:46Z",
   "for_dates": [
     "2026-11-30",
     "2026-12-01"
@@ -7,6 +7,41 @@
   "tracked_cases": 24,
   "matched_cases": 2,
   "sources": [
+    {
+      "file": "j_01122026.pdf",
+      "date": "2026-12-01",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "combined_targetted_01122026.pdf",
+      "date": "2026-12-01",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "finals_01.12.2026.pdf",
+      "date": "2026-12-01",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "deletion_note_01.12.2026.pdf",
+      "date": "2026-12-01",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "new_c_01122026.pdf",
+      "date": "2026-12-01",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
     {
       "file": "rl01122026.pdf",
       "date": "2026-12-01",
@@ -51,34 +86,6 @@
     },
     {
       "file": "leave_30112026.pdf",
-      "date": "2026-11-30",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "jud_original_1_for_30.11.2026.pdf",
-      "date": "2026-11-30",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "originsal_listing-01_for_30.11.2026.pdf",
-      "date": "2026-11-30",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "note_30112026.pdf",
-      "date": "2026-11-30",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "combined_targetted_30112026.pdf",
       "date": "2026-11-30",
       "matched": 0,
       "regex_matches": 0,
