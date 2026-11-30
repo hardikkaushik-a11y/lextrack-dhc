@@ -1,12 +1,19 @@
 {
-  "scraped_at": "2026-11-30T18:02:12Z",
+  "scraped_at": "2026-11-30T19:01:56Z",
   "for_dates": [
-    "2026-11-30",
-    "2026-12-01"
+    "2026-12-01",
+    "2026-12-02"
   ],
   "tracked_cases": 24,
-  "matched_cases": 2,
+  "matched_cases": 3,
   "sources": [
+    {
+      "file": "combined_advance_02122026.pdf",
+      "date": "2026-12-02",
+      "matched": 1,
+      "regex_matches": 1,
+      "norm_matches": 0
+    },
     {
       "file": "j_01122026.pdf",
       "date": "2026-12-01",
@@ -69,30 +76,22 @@
       "matched": 0,
       "regex_matches": 0,
       "norm_matches": 0
-    },
-    {
-      "file": "sup7_30112026.pdf",
-      "date": "2026-11-30",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "pro._30.11.2026.pdf",
-      "date": "2026-11-30",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "leave_30112026.pdf",
-      "date": "2026-11-30",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
     }
   ],
   "entries": [
+    {
+      "item": "60",
+      "court": "49",
+      "judge": "PURUSHAINDRA KUMAR KAURAV",
+      "time": null,
+      "page": 350,
+      "context": "60        CS(COMM)-1084/2026      JIOSTAR INDIA     R MAYA, ISHI SINGH",
+      "caseNo": "CS(COMM)/1084/2026",
+      "match_type": "case_no",
+      "matched_on": "CS(COMM)-1084/2026",
+      "date": "2026-12-02",
+      "source_pdf": "combined_advance_02122026.pdf"
+    },
     {
       "item": "26",
       "court": "JR",
