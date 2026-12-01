@@ -1,12 +1,54 @@
 {
-  "scraped_at": "2026-12-01T12:01:58Z",
+  "scraped_at": "2026-12-01T13:01:50Z",
   "for_dates": [
     "2026-12-01",
     "2026-12-02"
   ],
   "tracked_cases": 24,
-  "matched_cases": 3,
+  "matched_cases": 2,
   "sources": [
+    {
+      "file": "deletion_note_02.12.2026.pdf",
+      "date": "2026-12-02",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "new_c_02122026.pdf",
+      "date": "2026-12-02",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "combined_targetted_02.12.2026.pdf",
+      "date": "2026-12-02",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "rl02122026.pdf",
+      "date": "2026-12-02",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "finals_02.12.2026.pdf",
+      "date": "2026-12-02",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "c_02122026.pdf",
+      "date": "2026-12-02",
+      "matched": 2,
+      "regex_matches": 2,
+      "norm_matches": 0
+    },
     {
       "file": "combined_advance_02122026.pdf",
       "date": "2026-12-02",
@@ -62,55 +104,6 @@
       "matched": 0,
       "regex_matches": 0,
       "norm_matches": 0
-    },
-    {
-      "file": "finals_01.12.2026.pdf",
-      "date": "2026-12-01",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "deletion_note_01.12.2026.pdf",
-      "date": "2026-12-01",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "new_c_01122026.pdf",
-      "date": "2026-12-01",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "rl01122026.pdf",
-      "date": "2026-12-01",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "pla_01.12.2026.pdf",
-      "date": "2026-12-01",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "c_01122026.pdf",
-      "date": "2026-12-01",
-      "matched": 2,
-      "regex_matches": 2,
-      "norm_matches": 0
-    },
-    {
-      "file": "combined_advance_01122026.pdf",
-      "date": "2026-12-01",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
     }
   ],
   "entries": [
@@ -119,39 +112,26 @@
       "court": "49",
       "judge": "PURUSHAINDRA KUMAR KAURAV",
       "time": null,
-      "page": 350,
+      "page": 483,
       "context": "60        CS(COMM)-1084/2026      JIOSTAR INDIA     R MAYA, ISHI SINGH",
       "caseNo": "CS(COMM)/1084/2026",
       "match_type": "case_no",
       "matched_on": "CS(COMM)-1084/2026",
       "date": "2026-12-02",
-      "source_pdf": "combined_advance_02122026.pdf"
+      "source_pdf": "c_02122026.pdf"
     },
     {
-      "item": "26",
+      "item": "29",
       "court": "JR",
       "judge": "SWATI KATIYAR (JR)",
       "time": null,
-      "page": 599,
-      "context": "In CS(COMM)-        SOFTWARE PRIVATE          KHAITAN & CO.,\n             269/2024            LIMITED & ANR.            MAYANK MIKHAIL",
-      "caseNo": "CS(COMM)/269/2024",
+      "page": 719,
+      "context": "In CS(COMM)-    PRIVATE LIMITED      MAYA, BINSY\n        319/2026        V/s ABBASI TV & ORS. SUSAN BABY, ISHI",
+      "caseNo": "CS(COMM)/319/2026",
       "match_type": "case_no",
-      "matched_on": "CS(COMM)-        SOFTWARE PRIVATE          KHAITAN & CO.,\n             269/2024",
-      "date": "2026-12-01",
-      "source_pdf": "c_01122026.pdf"
-    },
-    {
-      "item": "36",
-      "court": "JR",
-      "judge": "EKTA GAUBA MANN (JR)",
-      "time": null,
-      "page": 605,
-      "context": "In CS(COMM)-      V/s IPTV SMARTER    AVISH SHARMA,\n             108/2025          PRO & ORS           PARSHANT ARORA,",
-      "caseNo": "CS(COMM)/108/2025",
-      "match_type": "case_no",
-      "matched_on": "CS(COMM)-      V/s IPTV SMARTER    AVISH SHARMA,\n             108/2025",
-      "date": "2026-12-01",
-      "source_pdf": "c_01122026.pdf"
+      "matched_on": "CS(COMM)-    PRIVATE LIMITED      MAYA, BINSY\n        319/2026",
+      "date": "2026-12-02",
+      "source_pdf": "c_02122026.pdf"
     }
   ]
 }
