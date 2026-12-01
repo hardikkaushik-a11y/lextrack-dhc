@@ -1,11 +1,11 @@
 {
-  "scraped_at": "2026-12-01T16:01:53Z",
+  "scraped_at": "2026-12-01T17:02:07Z",
   "for_dates": [
     "2026-12-01",
     "2026-12-02"
   ],
   "tracked_cases": 24,
-  "matched_cases": 2,
+  "matched_cases": 1,
   "sources": [
     {
       "file": "deletion_note_02.12.2026.pdf",
@@ -45,9 +45,7 @@
     {
       "file": "c_02122026.pdf",
       "date": "2026-12-02",
-      "matched": 2,
-      "regex_matches": 2,
-      "norm_matches": 0
+      "error": "download: ('Connection broken: IncompleteRead(12809902 bytes read, 6373938 more expected)', IncompleteRead(12809902 bytes read, 6373938 more expected))"
     },
     {
       "file": "combined_advance_02122026.pdf",
@@ -105,26 +103,13 @@
       "court": "49",
       "judge": "PURUSHAINDRA KUMAR KAURAV",
       "time": null,
-      "page": 483,
+      "page": 350,
       "context": "60        CS(COMM)-1084/2026      JIOSTAR INDIA     R MAYA, ISHI SINGH",
       "caseNo": "CS(COMM)/1084/2026",
       "match_type": "case_no",
       "matched_on": "CS(COMM)-1084/2026",
       "date": "2026-12-02",
-      "source_pdf": "c_02122026.pdf"
-    },
-    {
-      "item": "29",
-      "court": "JR",
-      "judge": "SWATI KATIYAR (JR)",
-      "time": null,
-      "page": 719,
-      "context": "In CS(COMM)-    PRIVATE LIMITED      MAYA, BINSY\n        319/2026        V/s ABBASI TV & ORS. SUSAN BABY, ISHI",
-      "caseNo": "CS(COMM)/319/2026",
-      "match_type": "case_no",
-      "matched_on": "CS(COMM)-    PRIVATE LIMITED      MAYA, BINSY\n        319/2026",
-      "date": "2026-12-02",
-      "source_pdf": "c_02122026.pdf"
+      "source_pdf": "combined_advance_02122026.pdf"
     }
   ]
 }
