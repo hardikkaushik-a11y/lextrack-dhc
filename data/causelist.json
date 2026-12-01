@@ -1,17 +1,38 @@
 {
-  "scraped_at": "2026-12-01T05:01:50Z",
+  "scraped_at": "2026-12-01T06:01:45Z",
   "for_dates": [
     "2026-12-01",
     "2026-12-02"
   ],
   "tracked_cases": 24,
-  "matched_cases": 3,
+  "matched_cases": 1,
   "sources": [
     {
       "file": "combined_advance_02122026.pdf",
       "date": "2026-12-02",
       "matched": 1,
       "regex_matches": 1,
+      "norm_matches": 0
+    },
+    {
+      "file": "deleation_note_for_01.12.2026.pdf",
+      "date": "2026-12-01",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "01122026-supply.pdf",
+      "date": "2026-12-01",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "_suppl_01.12.2026.pdf",
+      "date": "2026-12-01",
+      "matched": 0,
+      "regex_matches": 0,
       "norm_matches": 0
     },
     {
@@ -66,9 +87,7 @@
     {
       "file": "c_01122026.pdf",
       "date": "2026-12-01",
-      "matched": 2,
-      "regex_matches": 2,
-      "norm_matches": 0
+      "error": "download: ('Connection broken: IncompleteRead(3675454 bytes read, 14338875 more expected)', IncompleteRead(3675454 bytes read, 14338875 more expected))"
     },
     {
       "file": "combined_advance_01122026.pdf",
@@ -91,32 +110,6 @@
       "matched_on": "CS(COMM)-1084/2026",
       "date": "2026-12-02",
       "source_pdf": "combined_advance_02122026.pdf"
-    },
-    {
-      "item": "26",
-      "court": "JR",
-      "judge": "SWATI KATIYAR (JR)",
-      "time": null,
-      "page": 599,
-      "context": "In CS(COMM)-        SOFTWARE PRIVATE          KHAITAN & CO.,\n             269/2024            LIMITED & ANR.            MAYANK MIKHAIL",
-      "caseNo": "CS(COMM)/269/2024",
-      "match_type": "case_no",
-      "matched_on": "CS(COMM)-        SOFTWARE PRIVATE          KHAITAN & CO.,\n             269/2024",
-      "date": "2026-12-01",
-      "source_pdf": "c_01122026.pdf"
-    },
-    {
-      "item": "36",
-      "court": "JR",
-      "judge": "EKTA GAUBA MANN (JR)",
-      "time": null,
-      "page": 605,
-      "context": "In CS(COMM)-      V/s IPTV SMARTER    AVISH SHARMA,\n             108/2025          PRO & ORS           PARSHANT ARORA,",
-      "caseNo": "CS(COMM)/108/2025",
-      "match_type": "case_no",
-      "matched_on": "CS(COMM)-      V/s IPTV SMARTER    AVISH SHARMA,\n             108/2025",
-      "date": "2026-12-01",
-      "source_pdf": "c_01122026.pdf"
     }
   ]
 }
