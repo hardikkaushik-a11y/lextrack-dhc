@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-02T20:01:53Z",
+  "scraped_at": "2026-12-02T21:02:36Z",
   "for_dates": [
     "2026-12-03",
     "2026-12-04"
@@ -10,7 +10,9 @@
     {
       "file": "combined_advance_04122026.pdf",
       "date": "2026-12-04",
-      "error": "download: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
     },
     {
       "file": "rohit_03_supp_03.12.2026.pdf",
@@ -64,7 +66,9 @@
     {
       "file": "pla_03.12.2026.pdf",
       "date": "2026-12-03",
-      "error": "download: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
     },
     {
       "file": "c_03122026.pdf",
