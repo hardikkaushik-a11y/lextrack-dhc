@@ -1866,7 +1866,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-02T05:02:03.356Z",
+    "lastScraped": "2026-12-02T06:02:17.300Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -2334,7 +2334,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-02T05:02:10.900Z",
+    "lastScraped": "2026-12-02T06:02:25.270Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -2709,7 +2709,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-02T05:02:18.584Z",
+    "lastScraped": "2026-12-02T06:02:32.901Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -3051,7 +3051,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-02T05:02:26.238Z",
+    "lastScraped": "2026-12-02T06:02:40.777Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -3297,7 +3297,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-02T05:02:33.853Z",
+    "lastScraped": "2026-12-02T06:02:48.719Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -3586,7 +3586,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-02T05:02:42.651Z",
+    "lastScraped": "2026-12-02T06:02:56.616Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -4171,7 +4171,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-02T05:02:50.564Z",
+    "lastScraped": "2026-12-02T06:03:04.537Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -5207,7 +5207,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-02T05:03:04.879Z",
+    "lastScraped": "2026-12-02T06:03:12.585Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -5489,7 +5489,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-02T05:03:12.262Z",
+    "lastScraped": "2026-12-02T06:03:20.329Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -5953,31 +5953,21 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-02T05:03:19.877Z",
+    "lastScraped": "2026-12-02T06:03:28.273Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
+    "id": "m_CSCOMM_1306_2025",
     "caseNo": "CS(COMM)/1306/2025",
-    "error": "No results found on DHC after 3 attempts",
-    "lastScraped": "2026-12-02T05:04:31.923Z",
-    "tasks": [],
-    "docs": [
-      {
-        "name": "Order_2026-01-19.pdf",
-        "type": "Court Order",
-        "date": "2026-01-19",
-        "url": "https://delhihighcourt.nic.in/app/showlogo/1768906178_48e5d32e1664e04c_612_13062025.pdf/2026",
-        "size": "—"
-      },
-      {
-        "name": "Order_2025-12-08.pdf",
-        "type": "Court Order",
-        "date": "2025-12-08",
-        "url": "https://delhihighcourt.nic.in/app/showlogo/1765468922_be411c0e8a4cc2bc_589_13062025.pdf/2025",
-        "size": "—"
-      }
-    ],
+    "title": "DAZN LIMITED & ANR. VS. ABBONAMENTOIPTVITALIA.COM & ORS.Advocate: PRIYANSH KOHLI",
+    "type": "copyright",
+    "stage": "filed",
+    "status": "PENDING",
+    "judge": null,
+    "client": null,
     "lastDate": "2026-11-23",
+    "nextDate": "2027-02-05",
+    "notes": null,
     "timeline": [
       {
         "date": "2026-11-23",
@@ -6262,7 +6252,48 @@
           "_orderDate": "2025-12-08"
         }
       }
-    ]
+    ],
+    "additionalDates": [
+      {
+        "date": "2027-01-19",
+        "before": "jr",
+        "firstSeenAt": "2000-01-01T00:00:00Z",
+        "source": {
+          "kind": "order-pdf",
+          "orderDate": "2026-09-22",
+          "orderUrl": "https://delhihighcourt.nic.in/app/showlogo/1790249001_68653c8c135e5adc_593_13062025.pdf/2026"
+        }
+      },
+      {
+        "date": "2027-02-05",
+        "before": "jr",
+        "firstSeenAt": "2000-01-01T00:00:00Z",
+        "source": {
+          "kind": "order-pdf",
+          "orderDate": "2026-11-06",
+          "orderUrl": "https://delhihighcourt.nic.in/app/showlogo/1793962888_50d4b88d9ddc6d81_762_13062025.pdf/2026"
+        }
+      }
+    ],
+    "tasks": [],
+    "docs": [
+      {
+        "name": "Order_2026-01-19.pdf",
+        "type": "Court Order",
+        "date": "2026-01-19",
+        "url": "https://delhihighcourt.nic.in/app/showlogo/1768906178_48e5d32e1664e04c_612_13062025.pdf/2026",
+        "size": "—"
+      },
+      {
+        "name": "Order_2025-12-08.pdf",
+        "type": "Court Order",
+        "date": "2025-12-08",
+        "url": "https://delhihighcourt.nic.in/app/showlogo/1765468922_be411c0e8a4cc2bc_589_13062025.pdf/2025",
+        "size": "—"
+      }
+    ],
+    "lastScraped": "2026-12-02T06:03:36.384Z",
+    "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
     "caseNo": "CS(COMM)/1306/2026",
@@ -7086,7 +7117,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-02T05:04:38.557Z",
+    "lastScraped": "2026-12-02T06:03:44.097Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -7869,7 +7900,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-02T05:04:46.575Z",
+    "lastScraped": "2026-12-02T06:03:52.281Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -8200,7 +8231,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-02T05:04:54.649Z",
+    "lastScraped": "2026-12-02T06:04:00.217Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -8658,7 +8689,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-02T05:05:02.524Z",
+    "lastScraped": "2026-12-02T06:04:08.269Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -8967,7 +8998,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-02T05:05:10.563Z",
+    "lastScraped": "2026-12-02T06:04:16.229Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -9843,7 +9874,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-02T05:05:18.250Z",
+    "lastScraped": "2026-12-02T06:04:25.682Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -10034,7 +10065,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-02T05:05:25.815Z",
+    "lastScraped": "2026-12-02T06:04:33.199Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -10542,7 +10573,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-02T05:05:33.496Z",
+    "lastScraped": "2026-12-02T06:04:41.118Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -11520,7 +11551,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-02T05:05:41.260Z",
+    "lastScraped": "2026-12-02T06:04:49.604Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -12057,7 +12088,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-02T05:05:48.863Z",
+    "lastScraped": "2026-12-02T06:04:57.512Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -12214,7 +12245,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-02T05:05:56.529Z",
+    "lastScraped": "2026-12-02T06:05:07.008Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -12328,7 +12359,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-02T05:06:04.170Z",
+    "lastScraped": "2026-12-02T06:05:15.226Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -12480,7 +12511,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-02T05:06:12.654Z",
+    "lastScraped": "2026-12-02T06:05:23.443Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   }
 ]

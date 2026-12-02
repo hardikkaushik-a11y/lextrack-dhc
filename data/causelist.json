@@ -1,17 +1,24 @@
 {
-  "scraped_at": "2026-12-02T05:01:41Z",
+  "scraped_at": "2026-12-02T06:01:51Z",
   "for_dates": [
     "2026-12-02",
     "2026-12-03"
   ],
   "tracked_cases": 24,
-  "matched_cases": 2,
+  "matched_cases": 3,
   "sources": [
     {
       "file": "combined_advance_03122026.pdf",
       "date": "2026-12-03",
       "matched": 1,
       "regex_matches": 1,
+      "norm_matches": 0
+    },
+    {
+      "file": "deletion_note_for_02.12.2026.pdf",
+      "date": "2026-12-02",
+      "matched": 0,
+      "regex_matches": 0,
       "norm_matches": 0
     },
     {
@@ -31,7 +38,9 @@
     {
       "file": "combined_targetted_02.12.2026.pdf",
       "date": "2026-12-02",
-      "error": "download: ('Connection broken: IncompleteRead(1574720 bytes read, 59868 more expected)', IncompleteRead(1574720 bytes read, 59868 more expected))"
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
     },
     {
       "file": "rl02122026.pdf",
@@ -50,14 +59,14 @@
     {
       "file": "c_02122026.pdf",
       "date": "2026-12-02",
-      "error": "download: ('Connection broken: IncompleteRead(9114534 bytes read, 10069306 more expected)', IncompleteRead(9114534 bytes read, 10069306 more expected))"
+      "matched": 2,
+      "regex_matches": 2,
+      "norm_matches": 0
     },
     {
       "file": "combined_advance_02122026.pdf",
       "date": "2026-12-02",
-      "matched": 1,
-      "regex_matches": 1,
-      "norm_matches": 0
+      "error": "download: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     }
   ],
   "entries": [
@@ -79,13 +88,26 @@
       "court": "49",
       "judge": "PURUSHAINDRA KUMAR KAURAV",
       "time": null,
-      "page": 350,
+      "page": 483,
       "context": "60        CS(COMM)-1084/2026      JIOSTAR INDIA     R MAYA, ISHI SINGH",
       "caseNo": "CS(COMM)/1084/2026",
       "match_type": "case_no",
       "matched_on": "CS(COMM)-1084/2026",
       "date": "2026-12-02",
-      "source_pdf": "combined_advance_02122026.pdf"
+      "source_pdf": "c_02122026.pdf"
+    },
+    {
+      "item": "29",
+      "court": "JR",
+      "judge": "SWATI KATIYAR (JR)",
+      "time": null,
+      "page": 719,
+      "context": "In CS(COMM)-    PRIVATE LIMITED      MAYA, BINSY\n        319/2026        V/s ABBASI TV & ORS. SUSAN BABY, ISHI",
+      "caseNo": "CS(COMM)/319/2026",
+      "match_type": "case_no",
+      "matched_on": "CS(COMM)-    PRIVATE LIMITED      MAYA, BINSY\n        319/2026",
+      "date": "2026-12-02",
+      "source_pdf": "c_02122026.pdf"
     }
   ]
 }
