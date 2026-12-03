@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-03T15:01:41Z",
+  "scraped_at": "2026-12-03T16:01:52Z",
   "for_dates": [
     "2026-12-03",
     "2026-12-04"
@@ -45,9 +45,7 @@
     {
       "file": "new_c_04122026.pdf",
       "date": "2026-12-04",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
+      "error": "download: ('Connection broken: IncompleteRead(1115327 bytes read, 108112 more expected)', IncompleteRead(1115327 bytes read, 108112 more expected))"
     },
     {
       "file": "rl04122026.pdf",
@@ -73,7 +71,9 @@
     {
       "file": "combined_advance_04122026.pdf",
       "date": "2026-12-04",
-      "error": "download: ('Connection broken: IncompleteRead(5650304 bytes read, 204521 more expected)', IncompleteRead(5650304 bytes read, 204521 more expected))"
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
     },
     {
       "file": "vk_sup_17_for_03.12.2026.pdf",
