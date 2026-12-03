@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-03T09:01:51Z",
+  "scraped_at": "2026-12-03T10:01:44Z",
   "for_dates": [
     "2026-12-03",
     "2026-12-04"
@@ -10,6 +10,20 @@
     {
       "file": "combined_advance_04122026.pdf",
       "date": "2026-12-04",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "vk_sup_15_for_03.12.2026.pdf",
+      "date": "2026-12-03",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "rohit_suppl_03.12.2026_hmj_girish_kathpalia.pdf",
+      "date": "2026-12-03",
       "matched": 0,
       "regex_matches": 0,
       "norm_matches": 0
@@ -31,9 +45,7 @@
     {
       "file": "vk_sup_12_trf_matters_for_03.12.2026.pdf",
       "date": "2026-12-03",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
+      "error": "download: ('Connection broken: IncompleteRead(245634 bytes read, 174969 more expected)', IncompleteRead(245634 bytes read, 174969 more expected))"
     },
     {
       "file": "vk_sup_11_for_03.12.2026.pdf",
@@ -103,13 +115,6 @@
       "date": "2026-12-03",
       "matched": 2,
       "regex_matches": 2,
-      "norm_matches": 0
-    },
-    {
-      "file": "combined_advance_03122026.pdf",
-      "date": "2026-12-03",
-      "matched": 1,
-      "regex_matches": 1,
       "norm_matches": 0
     }
   ],
