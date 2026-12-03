@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-03T08:01:46Z",
+  "scraped_at": "2026-12-03T09:01:51Z",
   "for_dates": [
     "2026-12-03",
     "2026-12-04"
@@ -10,6 +10,13 @@
     {
       "file": "combined_advance_04122026.pdf",
       "date": "2026-12-04",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "vk_sup_13_for_03.12.2026.pdf",
+      "date": "2026-12-03",
       "matched": 0,
       "regex_matches": 0,
       "norm_matches": 0
