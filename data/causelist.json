@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-03T03:01:46Z",
+  "scraped_at": "2026-12-03T04:01:39Z",
   "for_dates": [
     "2026-12-03",
     "2026-12-04"
@@ -10,9 +10,7 @@
     {
       "file": "combined_advance_04122026.pdf",
       "date": "2026-12-04",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
+      "error": "download: ('Connection broken: IncompleteRead(3415256 bytes read, 2439569 more expected)', IncompleteRead(3415256 bytes read, 2439569 more expected))"
     },
     {
       "file": "rohit_03_supp_03.12.2026.pdf",
@@ -80,9 +78,7 @@
     {
       "file": "combined_advance_03122026.pdf",
       "date": "2026-12-03",
-      "matched": 1,
-      "regex_matches": 1,
-      "norm_matches": 0
+      "error": "download: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     }
   ],
   "entries": [
