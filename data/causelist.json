@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-03T01:01:50Z",
+  "scraped_at": "2026-12-03T02:01:53Z",
   "for_dates": [
     "2026-12-03",
     "2026-12-04"
@@ -17,9 +17,7 @@
     {
       "file": "rohit_03_supp_03.12.2026.pdf",
       "date": "2026-12-03",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
+      "error": "download: ('Connection broken: IncompleteRead(744312 bytes read, 478177 more expected)', IncompleteRead(744312 bytes read, 478177 more expected))"
     },
     {
       "file": "deletion_note_03.12.2026.pdf",
