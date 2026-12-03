@@ -1,15 +1,22 @@
 {
-  "scraped_at": "2026-12-03T10:01:44Z",
+  "scraped_at": "2026-12-03T11:01:31Z",
   "for_dates": [
     "2026-12-03",
     "2026-12-04"
   ],
   "tracked_cases": 24,
-  "matched_cases": 1,
+  "matched_cases": 0,
   "sources": [
     {
       "file": "combined_advance_04122026.pdf",
       "date": "2026-12-04",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "vk_sup_17_for_03.12.2026.pdf",
+      "date": "2026-12-03",
       "matched": 0,
       "regex_matches": 0,
       "norm_matches": 0
@@ -45,7 +52,9 @@
     {
       "file": "vk_sup_12_trf_matters_for_03.12.2026.pdf",
       "date": "2026-12-03",
-      "error": "download: ('Connection broken: IncompleteRead(245634 bytes read, 174969 more expected)', IncompleteRead(245634 bytes read, 174969 more expected))"
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
     },
     {
       "file": "vk_sup_11_for_03.12.2026.pdf",
@@ -109,41 +118,7 @@
       "matched": 0,
       "regex_matches": 0,
       "norm_matches": 0
-    },
-    {
-      "file": "c_03122026.pdf",
-      "date": "2026-12-03",
-      "matched": 2,
-      "regex_matches": 2,
-      "norm_matches": 0
     }
   ],
-  "entries": [
-    {
-      "item": "53",
-      "court": "49",
-      "judge": "PURUSHAINDRA KUMAR KAURAV",
-      "time": null,
-      "page": 419,
-      "context": "53        CS(COMM)-1083/2026   DIGITAL18 MEDIA       LAKSHMI KRUTTIKA",
-      "caseNo": "CS(COMM)/1083/2026",
-      "match_type": "case_no",
-      "matched_on": "CS(COMM)-1083/2026",
-      "date": "2026-12-03",
-      "source_pdf": "c_03122026.pdf"
-    },
-    {
-      "item": "67",
-      "court": "49",
-      "judge": "PURUSHAINDRA KUMAR KAURAV",
-      "time": null,
-      "page": 635,
-      "context": "NOTE : I.A. 33073/2026 SHALL BE TAKEN UP ALONGWITH CS(COMM)1083/2026",
-      "caseNo": "CS(COMM)/1083/2026",
-      "match_type": "case_no",
-      "matched_on": "CS(COMM)1083/2026",
-      "date": "2026-12-03",
-      "source_pdf": "c_03122026.pdf"
-    }
-  ]
+  "entries": []
 }
