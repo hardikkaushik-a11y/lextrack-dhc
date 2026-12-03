@@ -1,8 +1,8 @@
 {
-  "scraped_at": "2026-12-03T18:01:50Z",
+  "scraped_at": "2026-12-03T19:01:42Z",
   "for_dates": [
-    "2026-12-03",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-05"
   ],
   "tracked_cases": 24,
   "matched_cases": 0,
@@ -52,9 +52,7 @@
     {
       "file": "rl04122026.pdf",
       "date": "2026-12-04",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
+      "error": "download: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     },
     {
       "file": "c_04122026.pdf",
@@ -73,55 +71,6 @@
     {
       "file": "combined_advance_04122026.pdf",
       "date": "2026-12-04",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "vk_sup_17_for_03.12.2026.pdf",
-      "date": "2026-12-03",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "vk_sup_15_for_03.12.2026.pdf",
-      "date": "2026-12-03",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "rohit_suppl_03.12.2026_hmj_girish_kathpalia.pdf",
-      "date": "2026-12-03",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "vk_sup_13_for_03.12.2026.pdf",
-      "date": "2026-12-03",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "jud_c-240_03122026.pdf",
-      "date": "2026-12-03",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "vk_sup_12_trf_matters_for_03.12.2026.pdf",
-      "date": "2026-12-03",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "vk_sup_11_for_03.12.2026.pdf",
-      "date": "2026-12-03",
       "matched": 0,
       "regex_matches": 0,
       "norm_matches": 0
