@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-03T16:01:52Z",
+  "scraped_at": "2026-12-03T17:01:35Z",
   "for_dates": [
     "2026-12-03",
     "2026-12-04"
@@ -45,7 +45,9 @@
     {
       "file": "new_c_04122026.pdf",
       "date": "2026-12-04",
-      "error": "download: ('Connection broken: IncompleteRead(1115327 bytes read, 108112 more expected)', IncompleteRead(1115327 bytes read, 108112 more expected))"
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
     },
     {
       "file": "rl04122026.pdf",
@@ -57,9 +59,7 @@
     {
       "file": "c_04122026.pdf",
       "date": "2026-12-04",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
+      "error": "download: ('Connection broken: IncompleteRead(6520405 bytes read, 12224215 more expected)', IncompleteRead(6520405 bytes read, 12224215 more expected))"
     },
     {
       "file": "finals_04.12.2026.pdf",
