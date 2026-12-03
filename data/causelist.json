@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-03T13:01:49Z",
+  "scraped_at": "2026-12-03T14:01:52Z",
   "for_dates": [
     "2026-12-03",
     "2026-12-04"
@@ -7,6 +7,34 @@
   "tracked_cases": 24,
   "matched_cases": 0,
   "sources": [
+    {
+      "file": "combined_targetted_04122026.pdf",
+      "date": "2026-12-04",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "new_jud_04122026.pdf",
+      "date": "2026-12-04",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "deletion_note_04.12.2026.pdf",
+      "date": "2026-12-04",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "last_supplementary_04122026.pdf",
+      "date": "2026-12-04",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
     {
       "file": "j_04122026.pdf",
       "date": "2026-12-04",
@@ -31,7 +59,9 @@
     {
       "file": "c_04122026.pdf",
       "date": "2026-12-04",
-      "error": "download: ('Connection broken: IncompleteRead(10207133 bytes read, 8537487 more expected)', IncompleteRead(10207133 bytes read, 8537487 more expected))"
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
     },
     {
       "file": "finals_04.12.2026.pdf",
@@ -91,27 +121,6 @@
     },
     {
       "file": "vk_sup_11_for_03.12.2026.pdf",
-      "date": "2026-12-03",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "rohit_03_supp_03.12.2026.pdf",
-      "date": "2026-12-03",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "deletion_note_03.12.2026.pdf",
-      "date": "2026-12-03",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "rl03122026.pdf",
       "date": "2026-12-03",
       "matched": 0,
       "regex_matches": 0,
