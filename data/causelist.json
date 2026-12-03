@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-02T23:01:38Z",
+  "scraped_at": "2026-12-03T00:02:02Z",
   "for_dates": [
     "2026-12-03",
     "2026-12-04"
@@ -73,7 +73,9 @@
     {
       "file": "c_03122026.pdf",
       "date": "2026-12-03",
-      "error": "download: ('Connection broken: IncompleteRead(4671782 bytes read, 14209923 more expected)', IncompleteRead(4671782 bytes read, 14209923 more expected))"
+      "matched": 2,
+      "regex_matches": 2,
+      "norm_matches": 0
     },
     {
       "file": "combined_advance_03122026.pdf",
@@ -89,13 +91,26 @@
       "court": "49",
       "judge": "PURUSHAINDRA KUMAR KAURAV",
       "time": null,
-      "page": 286,
+      "page": 419,
       "context": "53        CS(COMM)-1083/2026   DIGITAL18 MEDIA       LAKSHMI KRUTTIKA",
       "caseNo": "CS(COMM)/1083/2026",
       "match_type": "case_no",
       "matched_on": "CS(COMM)-1083/2026",
       "date": "2026-12-03",
-      "source_pdf": "combined_advance_03122026.pdf"
+      "source_pdf": "c_03122026.pdf"
+    },
+    {
+      "item": "67",
+      "court": "49",
+      "judge": "PURUSHAINDRA KUMAR KAURAV",
+      "time": null,
+      "page": 635,
+      "context": "NOTE : I.A. 33073/2026 SHALL BE TAKEN UP ALONGWITH CS(COMM)1083/2026",
+      "caseNo": "CS(COMM)/1083/2026",
+      "match_type": "case_no",
+      "matched_on": "CS(COMM)1083/2026",
+      "date": "2026-12-03",
+      "source_pdf": "c_03122026.pdf"
     }
   ]
 }
