@@ -1,8 +1,8 @@
 {
-  "scraped_at": "2026-12-04T18:01:11Z",
+  "scraped_at": "2026-12-04T19:01:07Z",
   "for_dates": [
-    "2026-12-04",
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-06"
   ],
   "tracked_cases": 24,
   "matched_cases": 0,
@@ -17,90 +17,6 @@
     {
       "file": "c_05122026.pdf",
       "date": "2026-12-05",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "today_db-5_suppl._04122026.pdf",
-      "date": "2026-12-04",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "rohit_supp_04.12.2026.pdf",
-      "date": "2026-12-04",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "vk_sup_12_for_04.12.2026.pdf",
-      "date": "2026-12-04",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "vk_sup-9_for_04.12.2026.pdf",
-      "date": "2026-12-04",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "rohit_date_fixed_for_04.12.2026.pdf",
-      "date": "2026-12-04",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "vk_sup_trf_matters_for_04.12.2026.pdf",
-      "date": "2026-12-04",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "vk_sup_8_for_04.12.2026.pdf",
-      "date": "2026-12-04",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "jud_01_for_04.12.2026.pdf",
-      "date": "2026-12-04",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "db-ii_note_for_04.12.2026.pdf",
-      "date": "2026-12-04",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "combined_targetted_04122026.pdf",
-      "date": "2026-12-04",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "new_jud_04122026.pdf",
-      "date": "2026-12-04",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "deletion_note_04.12.2026.pdf",
-      "date": "2026-12-04",
       "matched": 0,
       "regex_matches": 0,
       "norm_matches": 0
