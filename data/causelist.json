@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-04T11:01:48Z",
+  "scraped_at": "2026-12-04T12:01:21Z",
   "for_dates": [
     "2026-12-04",
     "2026-12-05"
@@ -7,6 +7,27 @@
   "tracked_cases": 24,
   "matched_cases": 0,
   "sources": [
+    {
+      "file": "jud_for_05.12.2026.pdf",
+      "date": "2026-12-05",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "c_05122026.pdf",
+      "date": "2026-12-05",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "today_db-5_suppl._04122026.pdf",
+      "date": "2026-12-04",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
     {
       "file": "rohit_supp_04.12.2026.pdf",
       "date": "2026-12-04",
@@ -79,27 +100,6 @@
     },
     {
       "file": "deletion_note_04.12.2026.pdf",
-      "date": "2026-12-04",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "last_supplementary_04122026.pdf",
-      "date": "2026-12-04",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "j_04122026.pdf",
-      "date": "2026-12-04",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "new_c_04122026.pdf",
       "date": "2026-12-04",
       "matched": 0,
       "regex_matches": 0,
