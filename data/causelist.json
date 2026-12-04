@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-04T10:01:39Z",
+  "scraped_at": "2026-12-04T11:01:48Z",
   "for_dates": [
     "2026-12-04",
     "2026-12-05"
@@ -7,6 +7,20 @@
   "tracked_cases": 24,
   "matched_cases": 0,
   "sources": [
+    {
+      "file": "rohit_supp_04.12.2026.pdf",
+      "date": "2026-12-04",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "vk_sup_12_for_04.12.2026.pdf",
+      "date": "2026-12-04",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
     {
       "file": "vk_sup-9_for_04.12.2026.pdf",
       "date": "2026-12-04",
@@ -86,20 +100,6 @@
     },
     {
       "file": "new_c_04122026.pdf",
-      "date": "2026-12-04",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "rl04122026.pdf",
-      "date": "2026-12-04",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "c_04122026.pdf",
       "date": "2026-12-04",
       "matched": 0,
       "regex_matches": 0,
