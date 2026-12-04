@@ -8,10 +8,17 @@
     "status": "PENDING",
     "judge": null,
     "client": null,
-    "lastDate": "2026-10-16",
+    "lastDate": "2026-12-01",
     "nextDate": "2027-01-19",
     "notes": null,
     "timeline": [
+      {
+        "date": "2026-12-01",
+        "event": "Court Order",
+        "detail": "Presiding Officer on leave; matter adjourned.",
+        "orderLink": "https://delhihighcourt.nic.in/app/showlogo/1796374066_e10ae5e335326c6d_765_1082025.pdf/2026",
+        "orderText": "$~36 * IN THE HIGH COURT OF DELHI AT NEW DELHI # CNR No. DLHC010057752025 + CS(COMM) 108/2025 JIO STAR INDIA PVT LTD .....Plaintiff Through: Ms. Ishi Singh, Adv. (through VC) versus IPTV SMARTER PRO & ORS .....Defendant Through: Ms. Mehak Thappa & Mr. Avish Sharma, Advs. for D-1, 3, 4 & 36 (through VC) Ms. Palak Kaushal & Ms. Ayushi Jain, Advs. for D-6 (through VC) Mr. Yogesh Singh, Adv. for D-7. Ms. Harshitha Rathod, Adv. for D-45. CORAM: JOINT REGISTRAR (JUDICIAL), EKTA GAUBA MANN (DHJS) O R D E R % 01.12.2026 Ld. P.O. is on leave today. IA No. 32714/2026 (By plaintiff u/O I Rule 10 CPC seeking impleadment of newly identified associated domains/URLs/UIs engaged in infringing activities as defendants (associated rogue domains/URLs/UIs) & extension of ad-interim order dated 10.02.2025) IA No. 32716/2026 (By plaintiff u/O I Rule 10 CPC seeking impleadment of newly identified associated domains/URLs/UIs engaged in infringing activities as defendants (associated rogue This is a digitally signed order. The authenticity of the order can be re-verified from Delhi High Court Order Portal by scanning the QR code shown above. The Order is downloaded from the DHC Server on 04/12/2026 at 14:31:45 domains/URLs/UIs) & extension of ad-interim order dated 10.02.2025) List the IAs for the purpose fixed on the date already fixed i.e. 08.12.2026. Reader a/w EKTA GAUBA MANN (DHJS) JOINT REGISTRAR (JUDICIAL) DECEMBER 1, 2026/jr Click here to check corrigendum, if any This is a digitally signed order. The authenticity of the order can be re-verified from Delhi High Court Order Portal by scanning the QR code shown above. The Order is downloaded from the DHC Server on 04/12/2026 at 14:31:45"
+      },
       {
         "date": "2026-10-16",
         "event": "Court Order",
@@ -1866,7 +1873,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-04T08:02:03.202Z",
+    "lastScraped": "2026-12-04T09:01:45.992Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -2334,7 +2341,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-04T08:02:10.679Z",
+    "lastScraped": "2026-12-04T09:01:53.940Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -2709,7 +2716,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-04T08:02:18.177Z",
+    "lastScraped": "2026-12-04T09:02:01.857Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -3051,7 +3058,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-04T08:02:25.677Z",
+    "lastScraped": "2026-12-04T09:02:09.536Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -3297,7 +3304,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-04T08:02:33.199Z",
+    "lastScraped": "2026-12-04T09:02:17.501Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -3593,7 +3600,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-04T08:02:40.754Z",
+    "lastScraped": "2026-12-04T09:02:25.406Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -4178,7 +4185,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-04T08:02:48.293Z",
+    "lastScraped": "2026-12-04T09:02:33.312Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -5214,7 +5221,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-04T08:02:55.966Z",
+    "lastScraped": "2026-12-04T09:02:41.284Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -5496,7 +5503,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-04T08:03:03.439Z",
+    "lastScraped": "2026-12-04T09:02:48.954Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -5960,7 +5967,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-04T08:03:10.982Z",
+    "lastScraped": "2026-12-04T09:02:56.831Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -6299,7 +6306,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-04T08:03:18.560Z",
+    "lastScraped": "2026-12-04T09:03:04.522Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -7124,7 +7131,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-04T08:03:26.058Z",
+    "lastScraped": "2026-12-04T09:03:12.525Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -7907,7 +7914,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-04T08:03:33.645Z",
+    "lastScraped": "2026-12-04T09:03:20.170Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -8238,7 +8245,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-04T08:03:41.234Z",
+    "lastScraped": "2026-12-04T09:03:28.093Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -8696,7 +8703,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-04T08:03:48.760Z",
+    "lastScraped": "2026-12-04T09:03:36.043Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -9005,7 +9012,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-04T08:03:56.318Z",
+    "lastScraped": "2026-12-04T09:03:43.985Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -9881,7 +9888,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-04T08:04:03.963Z",
+    "lastScraped": "2026-12-04T09:03:51.676Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -10072,7 +10079,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-04T08:04:11.617Z",
+    "lastScraped": "2026-12-04T09:03:59.603Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -10580,7 +10587,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-04T08:04:19.155Z",
+    "lastScraped": "2026-12-04T09:04:07.511Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -11558,7 +11565,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-04T08:04:26.789Z",
+    "lastScraped": "2026-12-04T09:04:15.523Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -12095,7 +12102,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-04T08:04:34.428Z",
+    "lastScraped": "2026-12-04T09:04:23.506Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -12259,7 +12266,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-04T08:04:42.049Z",
+    "lastScraped": "2026-12-04T09:04:31.538Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -12390,7 +12397,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-04T08:04:49.632Z",
+    "lastScraped": "2026-12-04T09:04:39.257Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -12542,7 +12549,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-04T08:04:57.171Z",
+    "lastScraped": "2026-12-04T09:04:47.149Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   }
 ]
