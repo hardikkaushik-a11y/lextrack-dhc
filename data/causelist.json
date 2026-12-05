@@ -1,11 +1,11 @@
 {
-  "scraped_at": "2026-12-05T19:01:40Z",
+  "scraped_at": "2026-12-05T20:01:27Z",
   "for_dates": [
     "2026-12-06",
     "2026-12-07"
   ],
   "tracked_cases": 24,
-  "matched_cases": 3,
+  "matched_cases": 2,
   "sources": [
     {
       "file": "deletion_note_07.12.2026.pdf",
@@ -31,14 +31,14 @@
     {
       "file": "c_07122026.pdf",
       "date": "2026-12-07",
-      "matched": 3,
-      "regex_matches": 3,
-      "norm_matches": 0
+      "error": "download: ('Connection broken: IncompleteRead(14362638 bytes read, 5813834 more expected)', IncompleteRead(14362638 bytes read, 5813834 more expected))"
     },
     {
       "file": "pla_07.12.2026.pdf",
       "date": "2026-12-07",
-      "error": "download: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
     },
     {
       "file": "rl07122026.pdf",
@@ -68,39 +68,26 @@
       "court": "JR",
       "judge": "EKTA GAUBA MANN (JR)",
       "time": null,
-      "page": 566,
+      "page": 433,
       "context": "13      CS(COMM)-       JIOSTAR INDIA    GEETANJALI\n             977/2025        PRIVATE LIMITED VISVANATHAN, R",
       "caseNo": "CS(COMM)/977/2025",
       "match_type": "case_no",
       "matched_on": "CS(COMM)-       JIOSTAR INDIA    GEETANJALI\n             977/2025",
       "date": "2026-12-07",
-      "source_pdf": "c_07122026.pdf"
+      "source_pdf": "combined_advance_07122026.pdf"
     },
     {
       "item": "35",
       "court": "JR",
       "judge": "EKTA GAUBA MANN (JR)",
       "time": null,
-      "page": 569,
+      "page": 436,
       "context": "35      CS(COMM)-       JIOSTAR INDIA   PARSHANT ARORA,\n             313/2026        PRIVATE LIMITED ANINDITA MITRA,",
       "caseNo": "CS(COMM)/313/2026",
       "match_type": "case_no",
       "matched_on": "CS(COMM)-       JIOSTAR INDIA   PARSHANT ARORA,\n             313/2026",
       "date": "2026-12-07",
-      "source_pdf": "c_07122026.pdf"
-    },
-    {
-      "item": "44",
-      "court": "JR",
-      "judge": "EKTA GAUBA MANN (JR)",
-      "time": null,
-      "page": 792,
-      "context": "In CS(COMM)-   V/s PLAYZ TV & ORS. TRIVEDI\n             1084/2026",
-      "caseNo": "CS(COMM)/1084/2026",
-      "match_type": "case_no",
-      "matched_on": "CS(COMM)-   V/s PLAYZ TV & ORS. TRIVEDI\n             1084/2026",
-      "date": "2026-12-07",
-      "source_pdf": "c_07122026.pdf"
+      "source_pdf": "combined_advance_07122026.pdf"
     }
   ]
 }
