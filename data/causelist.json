@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-05T09:01:05Z",
+  "scraped_at": "2026-12-05T10:01:04Z",
   "for_dates": [
     "2026-12-05",
     "2026-12-06"
@@ -24,9 +24,7 @@
     {
       "file": "jud_for_05.12.2026.pdf",
       "date": "2026-12-05",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
+      "error": "download: ('Connection broken: IncompleteRead(253810 bytes read, 260070 more expected)', IncompleteRead(253810 bytes read, 260070 more expected))"
     },
     {
       "file": "c_05122026.pdf",
