@@ -2,7 +2,7 @@
   {
     "caseNo": "CS(COMM)/108/2025",
     "error": "Waiting for selector `#case_type` failed: Waiting failed: 20000ms exceeded",
-    "lastScraped": "2026-12-06T18:02:25.080Z",
+    "lastScraped": "2026-12-06T19:02:20.983Z",
     "tasks": [],
     "docs": [
       {
@@ -1874,7 +1874,7 @@
   {
     "caseNo": "CS(COMM)/331/2025",
     "error": "Waiting for selector `#case_type` failed: Waiting failed: 20000ms exceeded",
-    "lastScraped": "2026-12-06T18:03:32.371Z",
+    "lastScraped": "2026-12-06T19:03:28.095Z",
     "tasks": [],
     "docs": [
       {
@@ -2321,7 +2321,7 @@
   {
     "caseNo": "CS(COMM)/89/2026",
     "error": "Waiting for selector `#case_type` failed: Waiting failed: 20000ms exceeded",
-    "lastScraped": "2026-12-06T18:04:39.476Z",
+    "lastScraped": "2026-12-06T19:04:35.188Z",
     "tasks": [],
     "docs": [
       {
@@ -2675,7 +2675,7 @@
   {
     "caseNo": "CS(COMM)/81/2026",
     "error": "Waiting for selector `#case_type` failed: Waiting failed: 20000ms exceeded",
-    "lastScraped": "2026-12-06T18:05:46.579Z",
+    "lastScraped": "2026-12-06T19:05:42.326Z",
     "tasks": [],
     "docs": [
       {
@@ -2986,7 +2986,7 @@
   {
     "caseNo": "CS(COMM)/313/2026",
     "error": "Waiting for selector `#case_type` failed: Waiting failed: 20000ms exceeded",
-    "lastScraped": "2026-12-06T18:06:53.649Z",
+    "lastScraped": "2026-12-06T19:06:49.425Z",
     "tasks": [],
     "docs": [
       {
@@ -3211,7 +3211,7 @@
   {
     "caseNo": "CS(COMM)/319/2026",
     "error": "Waiting for selector `#case_type` failed: Waiting failed: 20000ms exceeded",
-    "lastScraped": "2026-12-06T18:08:00.667Z",
+    "lastScraped": "2026-12-06T19:07:56.502Z",
     "tasks": [],
     "docs": [
       {
@@ -3516,7 +3516,7 @@
   {
     "caseNo": "CS(COMM)/756/2025",
     "error": "Waiting for selector `#case_type` failed: Waiting failed: 20000ms exceeded",
-    "lastScraped": "2026-12-06T18:09:07.785Z",
+    "lastScraped": "2026-12-06T19:09:03.609Z",
     "tasks": [],
     "docs": [
       {
@@ -4080,7 +4080,7 @@
   {
     "caseNo": "CS(COMM)/810/2025",
     "error": "Waiting for selector `#case_type` failed: Waiting failed: 20000ms exceeded",
-    "lastScraped": "2026-12-06T18:10:14.882Z",
+    "lastScraped": "2026-12-06T19:10:10.718Z",
     "tasks": [],
     "docs": [
       {
@@ -5085,7 +5085,7 @@
   {
     "caseNo": "CS(COMM)/195/2026",
     "error": "Waiting for selector `#case_type` failed: Waiting failed: 20000ms exceeded",
-    "lastScraped": "2026-12-06T18:11:21.995Z",
+    "lastScraped": "2026-12-06T19:11:17.800Z",
     "tasks": [],
     "docs": [
       {
@@ -5357,7 +5357,7 @@
   {
     "caseNo": "CS(COMM)/582/2025",
     "error": "Waiting for selector `#case_type` failed: Waiting failed: 20000ms exceeded",
-    "lastScraped": "2026-12-06T18:12:29.190Z",
+    "lastScraped": "2026-12-06T19:12:24.872Z",
     "tasks": [],
     "docs": [
       {
@@ -5800,7 +5800,7 @@
   {
     "caseNo": "CS(COMM)/1306/2025",
     "error": "Waiting for selector `#case_type` failed: Waiting failed: 20000ms exceeded",
-    "lastScraped": "2026-12-06T18:13:36.240Z",
+    "lastScraped": "2026-12-06T19:13:31.959Z",
     "tasks": [],
     "docs": [
       {
@@ -6116,7 +6116,7 @@
   {
     "caseNo": "CS(COMM)/269/2024",
     "error": "Waiting for selector `#case_type` failed: Waiting failed: 20000ms exceeded",
-    "lastScraped": "2026-12-06T18:14:43.355Z",
+    "lastScraped": "2026-12-06T19:14:39.039Z",
     "tasks": [],
     "docs": [
       {
@@ -7170,7 +7170,7 @@
   {
     "caseNo": "CS(COMM)/536/2025",
     "error": "Waiting for selector `#case_type` failed: Waiting failed: 20000ms exceeded",
-    "lastScraped": "2026-12-06T18:15:50.482Z",
+    "lastScraped": "2026-12-06T19:15:46.216Z",
     "tasks": [],
     "docs": [
       {
@@ -7693,7 +7693,7 @@
   {
     "caseNo": "CS(COMM)/977/2025",
     "error": "Waiting for selector `#case_type` failed: Waiting failed: 20000ms exceeded",
-    "lastScraped": "2026-12-06T18:16:57.566Z",
+    "lastScraped": "2026-12-06T19:16:53.299Z",
     "tasks": [],
     "docs": [
       {
@@ -8003,7 +8003,7 @@
   {
     "caseNo": "CS(COMM)/1210/2025",
     "error": "Waiting for selector `#case_type` failed: Waiting failed: 20000ms exceeded",
-    "lastScraped": "2026-12-06T18:18:04.604Z",
+    "lastScraped": "2026-12-06T19:18:00.332Z",
     "tasks": [],
     "docs": [
       {
@@ -8440,7 +8440,7 @@
   {
     "caseNo": "CS(COMM)/1203/2025",
     "error": "Waiting for selector `#case_type` failed: Waiting failed: 20000ms exceeded",
-    "lastScraped": "2026-12-06T18:19:11.758Z",
+    "lastScraped": "2026-12-06T19:19:07.406Z",
     "tasks": [],
     "docs": [
       {
@@ -8728,7 +8728,7 @@
   {
     "caseNo": "CS(COMM)/149/2025",
     "error": "Waiting for selector `#case_type` failed: Waiting failed: 20000ms exceeded",
-    "lastScraped": "2026-12-06T18:20:18.887Z",
+    "lastScraped": "2026-12-06T19:20:14.473Z",
     "tasks": [],
     "docs": [
       {
@@ -9583,7 +9583,7 @@
   {
     "caseNo": "CS(COMM)/672/2026",
     "error": "Waiting for selector `#case_type` failed: Waiting failed: 20000ms exceeded",
-    "lastScraped": "2026-12-06T18:21:25.959Z",
+    "lastScraped": "2026-12-06T19:21:21.616Z",
     "tasks": [],
     "docs": [
       {
@@ -9743,7 +9743,7 @@
   {
     "caseNo": "CS(COMM)/256/2026",
     "error": "Waiting for selector `#case_type` failed: Waiting failed: 20000ms exceeded",
-    "lastScraped": "2026-12-06T18:22:33.108Z",
+    "lastScraped": "2026-12-06T19:22:28.699Z",
     "tasks": [],
     "docs": [
       {
@@ -10220,7 +10220,7 @@
   {
     "caseNo": "CS(COMM)/1186/2024",
     "error": "Waiting for selector `#case_type` failed: Waiting failed: 20000ms exceeded",
-    "lastScraped": "2026-12-06T18:23:40.111Z",
+    "lastScraped": "2026-12-06T19:23:35.754Z",
     "tasks": [],
     "docs": [
       {
@@ -11177,7 +11177,7 @@
   {
     "caseNo": "CS(COMM)/1152/2025",
     "error": "Waiting for selector `#case_type` failed: Waiting failed: 20000ms exceeded",
-    "lastScraped": "2026-12-06T18:24:47.176Z",
+    "lastScraped": "2026-12-06T19:24:42.825Z",
     "tasks": [],
     "docs": [
       {
@@ -11704,7 +11704,7 @@
   {
     "caseNo": "CS(COMM)/1083/2026",
     "error": "Waiting for selector `#case_type` failed: Waiting failed: 20000ms exceeded",
-    "lastScraped": "2026-12-06T18:25:54.226Z",
+    "lastScraped": "2026-12-06T19:25:49.911Z",
     "tasks": [],
     "docs": [
       {
@@ -11864,7 +11864,7 @@
   {
     "caseNo": "CS(COMM)/1084/2026",
     "error": "Waiting for selector `#case_type` failed: Waiting failed: 20000ms exceeded",
-    "lastScraped": "2026-12-06T18:27:01.287Z",
+    "lastScraped": "2026-12-06T19:26:57.005Z",
     "tasks": [],
     "docs": [
       {
@@ -11989,7 +11989,7 @@
   {
     "caseNo": "CS(COMM)/753/2026",
     "error": "Waiting for selector `#case_type` failed: Waiting failed: 20000ms exceeded",
-    "lastScraped": "2026-12-06T18:28:08.314Z",
+    "lastScraped": "2026-12-06T19:28:04.071Z",
     "tasks": [],
     "docs": [
       {
