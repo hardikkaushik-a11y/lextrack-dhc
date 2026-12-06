@@ -1,11 +1,11 @@
 {
-  "scraped_at": "2026-12-06T10:01:28Z",
+  "scraped_at": "2026-12-06T11:01:44Z",
   "for_dates": [
     "2026-12-06",
     "2026-12-07"
   ],
   "tracked_cases": 24,
-  "matched_cases": 2,
+  "matched_cases": 3,
   "sources": [
     {
       "file": "deletion_note_07.12.2026.pdf",
@@ -31,7 +31,9 @@
     {
       "file": "c_07122026.pdf",
       "date": "2026-12-07",
-      "error": "download: ('Connection broken: IncompleteRead(13342893 bytes read, 6833579 more expected)', IncompleteRead(13342893 bytes read, 6833579 more expected))"
+      "matched": 3,
+      "regex_matches": 3,
+      "norm_matches": 0
     },
     {
       "file": "pla_07.12.2026.pdf",
@@ -68,26 +70,39 @@
       "court": "JR",
       "judge": "EKTA GAUBA MANN (JR)",
       "time": null,
-      "page": 433,
+      "page": 566,
       "context": "13      CS(COMM)-       JIOSTAR INDIA    GEETANJALI\n             977/2025        PRIVATE LIMITED VISVANATHAN, R",
       "caseNo": "CS(COMM)/977/2025",
       "match_type": "case_no",
       "matched_on": "CS(COMM)-       JIOSTAR INDIA    GEETANJALI\n             977/2025",
       "date": "2026-12-07",
-      "source_pdf": "combined_advance_07122026.pdf"
+      "source_pdf": "c_07122026.pdf"
     },
     {
       "item": "35",
       "court": "JR",
       "judge": "EKTA GAUBA MANN (JR)",
       "time": null,
-      "page": 436,
+      "page": 569,
       "context": "35      CS(COMM)-       JIOSTAR INDIA   PARSHANT ARORA,\n             313/2026        PRIVATE LIMITED ANINDITA MITRA,",
       "caseNo": "CS(COMM)/313/2026",
       "match_type": "case_no",
       "matched_on": "CS(COMM)-       JIOSTAR INDIA   PARSHANT ARORA,\n             313/2026",
       "date": "2026-12-07",
-      "source_pdf": "combined_advance_07122026.pdf"
+      "source_pdf": "c_07122026.pdf"
+    },
+    {
+      "item": "44",
+      "court": "JR",
+      "judge": "EKTA GAUBA MANN (JR)",
+      "time": null,
+      "page": 792,
+      "context": "In CS(COMM)-   V/s PLAYZ TV & ORS. TRIVEDI\n             1084/2026",
+      "caseNo": "CS(COMM)/1084/2026",
+      "match_type": "case_no",
+      "matched_on": "CS(COMM)-   V/s PLAYZ TV & ORS. TRIVEDI\n             1084/2026",
+      "date": "2026-12-07",
+      "source_pdf": "c_07122026.pdf"
     }
   ]
 }
