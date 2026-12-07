@@ -1,12 +1,19 @@
 {
-  "scraped_at": "2026-12-07T18:01:37Z",
+  "scraped_at": "2026-12-07T19:01:49Z",
   "for_dates": [
-    "2026-12-07",
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-09"
   ],
   "tracked_cases": 24,
-  "matched_cases": 5,
+  "matched_cases": 6,
   "sources": [
+    {
+      "file": "combined_advance_09122026.pdf",
+      "date": "2026-12-09",
+      "matched": 2,
+      "regex_matches": 2,
+      "norm_matches": 0
+    },
     {
       "file": "combined_targetted_08.12.2026.pdf",
       "date": "2026-12-08",
@@ -59,7 +66,9 @@
     {
       "file": "combined_cause_list_08.12.2026.pdf",
       "date": "2026-12-08",
-      "error": "download: ('Connection broken: IncompleteRead(17226358 bytes read, 2616889 more expected)', IncompleteRead(17226358 bytes read, 2616889 more expected))"
+      "matched": 5,
+      "regex_matches": 5,
+      "norm_matches": 0
     },
     {
       "file": "combined_advance_08122026.pdf",
@@ -67,115 +76,99 @@
       "matched": 5,
       "regex_matches": 5,
       "norm_matches": 0
-    },
-    {
-      "file": "sup_hmj_girish_k_07.12.2026.pdf",
-      "date": "2026-12-07",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "vk_sup_9_trf_matters_for_07.12.2026.pdf",
-      "date": "2026-12-07",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "jud_1_for_07.12.2026.pdf",
-      "date": "2026-12-07",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "supp_07.12.2026.pdf",
-      "date": "2026-12-07",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "deletion_note_07.12.2026.pdf",
-      "date": "2026-12-07",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "j_07122026.pdf",
-      "date": "2026-12-07",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
     }
   ],
   "entries": [
+    {
+      "item": "57",
+      "court": "49",
+      "judge": "PURUSHAINDRA KUMAR KAURAV",
+      "time": null,
+      "page": 276,
+      "context": "In CS(COMM)-89/2026 LIMITED               SUSAN BABY,",
+      "caseNo": "CS(COMM)/89/2026",
+      "match_type": "case_no",
+      "matched_on": "CS(COMM)-89/2026",
+      "date": "2026-12-09",
+      "source_pdf": "combined_advance_09122026.pdf"
+    },
+    {
+      "item": "56",
+      "court": "49",
+      "judge": "PURUSHAINDRA KUMAR KAURAV",
+      "time": null,
+      "page": 276,
+      "context": "In CS(COMM)-81/2026 LIMITED               SUSAN BABY,",
+      "caseNo": "CS(COMM)/81/2026",
+      "match_type": "case_no",
+      "matched_on": "CS(COMM)-81/2026",
+      "date": "2026-12-09",
+      "source_pdf": "combined_advance_09122026.pdf"
+    },
     {
       "item": "10",
       "court": "JR",
       "judge": "SWATI KATIYAR (JR)",
       "time": null,
-      "page": 415,
+      "page": 548,
       "context": "10      CS(COMM)-81/2026 JIOSTAR INDIA PRIVATE R MAYA, BINSY",
       "caseNo": "CS(COMM)/81/2026",
       "match_type": "case_no",
       "matched_on": "CS(COMM)-81/2026",
       "date": "2026-12-08",
-      "source_pdf": "combined_advance_08122026.pdf"
+      "source_pdf": "combined_cause_list_08.12.2026.pdf"
     },
     {
       "item": "14",
       "court": "JR",
       "judge": "SWATI KATIYAR (JR)",
       "time": null,
-      "page": 416,
+      "page": 549,
       "context": "14      CS(COMM)-         SONY PICTURES         MANISH SINGH\n             753/2026          NETWORKS INDIA",
       "caseNo": "CS(COMM)/753/2026",
       "match_type": "case_no",
       "matched_on": "CS(COMM)-         SONY PICTURES         MANISH SINGH\n             753/2026",
       "date": "2026-12-08",
-      "source_pdf": "combined_advance_08122026.pdf"
+      "source_pdf": "combined_cause_list_08.12.2026.pdf"
     },
     {
       "item": "22",
       "court": "JR",
       "judge": "SWATI KATIYAR (JR)",
       "time": null,
-      "page": 417,
+      "page": 550,
       "context": "22   CS(COMM)-           KUKU TECHNOLOGIES      ISHI SINGH,\n          256/2026            LIMITED                SANDEEP",
       "caseNo": "CS(COMM)/256/2026",
       "match_type": "case_no",
       "matched_on": "CS(COMM)-           KUKU TECHNOLOGIES      ISHI SINGH,\n          256/2026",
       "date": "2026-12-08",
-      "source_pdf": "combined_advance_08122026.pdf"
+      "source_pdf": "combined_cause_list_08.12.2026.pdf"
     },
     {
       "item": "8",
       "court": "JR",
       "judge": "EKTA GAUBA MANN (JR)",
       "time": null,
-      "page": 425,
+      "page": 558,
       "context": "8       CS(COMM)-108/2025   JIO STAR INDIA PVT   SUBHASHISH KUMAR,",
       "caseNo": "CS(COMM)/108/2025",
       "match_type": "case_no",
       "matched_on": "CS(COMM)-108/2025",
       "date": "2026-12-08",
-      "source_pdf": "combined_advance_08122026.pdf"
+      "source_pdf": "combined_cause_list_08.12.2026.pdf"
     },
     {
       "item": "9",
       "court": "JR",
       "judge": "EKTA GAUBA MANN (JR)",
       "time": null,
-      "page": 425,
+      "page": 558,
       "context": "9       CS(COMM)-536/2025   DAZN LIMITED &     R MAYA, BINSY",
       "caseNo": "CS(COMM)/536/2025",
       "match_type": "case_no",
       "matched_on": "CS(COMM)-536/2025",
       "date": "2026-12-08",
-      "source_pdf": "combined_advance_08122026.pdf"
+      "source_pdf": "combined_cause_list_08.12.2026.pdf"
     }
   ]
 }
