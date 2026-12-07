@@ -1,11 +1,180 @@
 {
-  "scraped_at": "2026-12-07T04:01:12Z",
+  "scraped_at": "2026-12-07T05:01:47Z",
   "for_dates": [
     "2026-12-07",
     "2026-12-08"
   ],
   "tracked_cases": 24,
-  "matched_cases": 0,
-  "sources": [],
-  "entries": []
+  "matched_cases": 8,
+  "sources": [
+    {
+      "file": "combined_advance_08122026.pdf",
+      "date": "2026-12-08",
+      "matched": 5,
+      "regex_matches": 5,
+      "norm_matches": 0
+    },
+    {
+      "file": "deletion_note_07.12.2026.pdf",
+      "date": "2026-12-07",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "j_07122026.pdf",
+      "date": "2026-12-07",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "new_c_07122026.pdf",
+      "date": "2026-12-07",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "c_07122026.pdf",
+      "date": "2026-12-07",
+      "matched": 3,
+      "regex_matches": 3,
+      "norm_matches": 0
+    },
+    {
+      "file": "pla_07.12.2026.pdf",
+      "date": "2026-12-07",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "rl07122026.pdf",
+      "date": "2026-12-07",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "finals_07.12.2026.pdf",
+      "date": "2026-12-07",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "combined_advance_07122026.pdf",
+      "date": "2026-12-07",
+      "matched": 2,
+      "regex_matches": 2,
+      "norm_matches": 0
+    }
+  ],
+  "entries": [
+    {
+      "item": "10",
+      "court": "JR",
+      "judge": "SWATI KATIYAR (JR)",
+      "time": null,
+      "page": 415,
+      "context": "10      CS(COMM)-81/2026 JIOSTAR INDIA PRIVATE R MAYA, BINSY",
+      "caseNo": "CS(COMM)/81/2026",
+      "match_type": "case_no",
+      "matched_on": "CS(COMM)-81/2026",
+      "date": "2026-12-08",
+      "source_pdf": "combined_advance_08122026.pdf"
+    },
+    {
+      "item": "14",
+      "court": "JR",
+      "judge": "SWATI KATIYAR (JR)",
+      "time": null,
+      "page": 416,
+      "context": "14      CS(COMM)-         SONY PICTURES         MANISH SINGH\n             753/2026          NETWORKS INDIA",
+      "caseNo": "CS(COMM)/753/2026",
+      "match_type": "case_no",
+      "matched_on": "CS(COMM)-         SONY PICTURES         MANISH SINGH\n             753/2026",
+      "date": "2026-12-08",
+      "source_pdf": "combined_advance_08122026.pdf"
+    },
+    {
+      "item": "22",
+      "court": "JR",
+      "judge": "SWATI KATIYAR (JR)",
+      "time": null,
+      "page": 417,
+      "context": "22   CS(COMM)-           KUKU TECHNOLOGIES      ISHI SINGH,\n          256/2026            LIMITED                SANDEEP",
+      "caseNo": "CS(COMM)/256/2026",
+      "match_type": "case_no",
+      "matched_on": "CS(COMM)-           KUKU TECHNOLOGIES      ISHI SINGH,\n          256/2026",
+      "date": "2026-12-08",
+      "source_pdf": "combined_advance_08122026.pdf"
+    },
+    {
+      "item": "8",
+      "court": "JR",
+      "judge": "EKTA GAUBA MANN (JR)",
+      "time": null,
+      "page": 425,
+      "context": "8       CS(COMM)-108/2025   JIO STAR INDIA PVT   SUBHASHISH KUMAR,",
+      "caseNo": "CS(COMM)/108/2025",
+      "match_type": "case_no",
+      "matched_on": "CS(COMM)-108/2025",
+      "date": "2026-12-08",
+      "source_pdf": "combined_advance_08122026.pdf"
+    },
+    {
+      "item": "9",
+      "court": "JR",
+      "judge": "EKTA GAUBA MANN (JR)",
+      "time": null,
+      "page": 425,
+      "context": "9       CS(COMM)-536/2025   DAZN LIMITED &     R MAYA, BINSY",
+      "caseNo": "CS(COMM)/536/2025",
+      "match_type": "case_no",
+      "matched_on": "CS(COMM)-536/2025",
+      "date": "2026-12-08",
+      "source_pdf": "combined_advance_08122026.pdf"
+    },
+    {
+      "item": "13",
+      "court": "JR",
+      "judge": "EKTA GAUBA MANN (JR)",
+      "time": null,
+      "page": 566,
+      "context": "13      CS(COMM)-       JIOSTAR INDIA    GEETANJALI\n             977/2025        PRIVATE LIMITED VISVANATHAN, R",
+      "caseNo": "CS(COMM)/977/2025",
+      "match_type": "case_no",
+      "matched_on": "CS(COMM)-       JIOSTAR INDIA    GEETANJALI\n             977/2025",
+      "date": "2026-12-07",
+      "source_pdf": "c_07122026.pdf"
+    },
+    {
+      "item": "35",
+      "court": "JR",
+      "judge": "EKTA GAUBA MANN (JR)",
+      "time": null,
+      "page": 569,
+      "context": "35      CS(COMM)-       JIOSTAR INDIA   PARSHANT ARORA,\n             313/2026        PRIVATE LIMITED ANINDITA MITRA,",
+      "caseNo": "CS(COMM)/313/2026",
+      "match_type": "case_no",
+      "matched_on": "CS(COMM)-       JIOSTAR INDIA   PARSHANT ARORA,\n             313/2026",
+      "date": "2026-12-07",
+      "source_pdf": "c_07122026.pdf"
+    },
+    {
+      "item": "44",
+      "court": "JR",
+      "judge": "EKTA GAUBA MANN (JR)",
+      "time": null,
+      "page": 792,
+      "context": "In CS(COMM)-   V/s PLAYZ TV & ORS. TRIVEDI\n             1084/2026",
+      "caseNo": "CS(COMM)/1084/2026",
+      "match_type": "case_no",
+      "matched_on": "CS(COMM)-   V/s PLAYZ TV & ORS. TRIVEDI\n             1084/2026",
+      "date": "2026-12-07",
+      "source_pdf": "c_07122026.pdf"
+    }
+  ]
 }
