@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-07T11:01:57Z",
+  "scraped_at": "2026-12-07T12:01:57Z",
   "for_dates": [
     "2026-12-07",
     "2026-12-08"
@@ -17,7 +17,9 @@
     {
       "file": "sup_hmj_girish_k_07.12.2026.pdf",
       "date": "2026-12-07",
-      "error": "download: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
     },
     {
       "file": "vk_sup_9_trf_matters_for_07.12.2026.pdf",
