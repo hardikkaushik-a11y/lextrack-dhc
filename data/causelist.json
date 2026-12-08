@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-08T17:01:31Z",
+  "scraped_at": "2026-12-08T18:01:46Z",
   "for_dates": [
     "2026-12-08",
     "2026-12-09"
@@ -66,7 +66,9 @@
     {
       "file": "c_09122026.pdf",
       "date": "2026-12-09",
-      "error": "download: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "matched": 2,
+      "regex_matches": 2,
+      "norm_matches": 0
     },
     {
       "file": "combined_advance_09122026.pdf",
@@ -117,26 +119,26 @@
       "court": "49",
       "judge": "PURUSHAINDRA KUMAR KAURAV",
       "time": null,
-      "page": 276,
+      "page": 409,
       "context": "In CS(COMM)-89/2026 LIMITED               SUSAN BABY,",
       "caseNo": "CS(COMM)/89/2026",
       "match_type": "case_no",
       "matched_on": "CS(COMM)-89/2026",
       "date": "2026-12-09",
-      "source_pdf": "combined_advance_09122026.pdf"
+      "source_pdf": "c_09122026.pdf"
     },
     {
       "item": "56",
       "court": "49",
       "judge": "PURUSHAINDRA KUMAR KAURAV",
       "time": null,
-      "page": 276,
+      "page": 409,
       "context": "In CS(COMM)-81/2026 LIMITED               SUSAN BABY,",
       "caseNo": "CS(COMM)/81/2026",
       "match_type": "case_no",
       "matched_on": "CS(COMM)-81/2026",
       "date": "2026-12-09",
-      "source_pdf": "combined_advance_09122026.pdf"
+      "source_pdf": "c_09122026.pdf"
     }
   ]
 }
