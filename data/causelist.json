@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-08T14:01:51Z",
+  "scraped_at": "2026-12-08T15:01:45Z",
   "for_dates": [
     "2026-12-08",
     "2026-12-09"
@@ -7,6 +7,13 @@
   "tracked_cases": 24,
   "matched_cases": 2,
   "sources": [
+    {
+      "file": "deletion_note_09.12.2026.pdf",
+      "date": "2026-12-09",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
     {
       "file": "combined_targetted_09122026_0.pdf",
       "date": "2026-12-09",
@@ -100,20 +107,6 @@
     },
     {
       "file": "supp_08.12.2026.pdf",
-      "date": "2026-12-08",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "combined_targetted_08.12.2026.pdf",
-      "date": "2026-12-08",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "pla_08.12.2026.pdf",
       "date": "2026-12-08",
       "matched": 0,
       "regex_matches": 0,
