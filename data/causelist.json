@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-08T15:01:45Z",
+  "scraped_at": "2026-12-08T16:01:38Z",
   "for_dates": [
     "2026-12-08",
     "2026-12-09"
@@ -73,9 +73,7 @@
     {
       "file": "combined_advance_09122026.pdf",
       "date": "2026-12-09",
-      "matched": 2,
-      "regex_matches": 2,
-      "norm_matches": 0
+      "error": "download: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     },
     {
       "file": "vk_sup_corri_for_08.12.2026.pdf",
