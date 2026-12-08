@@ -8326,5 +8326,88 @@
     "_schema": "v1",
     "_caseNo": "CS(COMM)/1084/2026",
     "_orderDate": "2026-12-02"
+  },
+  "https://delhihighcourt.nic.in/app/showlogo/1796723332_0d90a88e31f65b61_762_812026.pdf/2026": {
+    "classification": "procedural",
+    "reliefGranted": null,
+    "costsAwarded": null,
+    "directions": [
+      "Delay in filing compliance affidavit by defendant no.429 is condoned; affidavit to be taken on record subject to re-filing as per rules.",
+      "Right of defendants no.25 to 466 to file written statement stands closed for non-filing despite service on 07.08.2026.",
+      "Plaintiff's documents are deemed admitted as no written statement is on record; no admission/denial of documents to be conducted.",
+      "Matter to be placed before the Hon'ble Court for further directions on 09.12.2026."
+    ],
+    "citations": [],
+    "counsel": {
+      "plaintiff": "Mr. Manish Singh and Ms. Priyanshi Kohli",
+      "defendant": "Mr. Jagdish Chandra (CGSC), Mr. Manish Rawat (GP), Ms. Muskan, Ms. Aishwarya Sinha, Ms. Maanya Saxena, Mr. Devvrat Yadav, Mr. Kartik Sharma, Mr. Manhan Chawla, Ms. Radhika Biswajit Dubey (CGSC), Ms. Shreya Rakheja, Mr. Arjun Mookerjee, Mr. Aditya Dash, Ms. Vidhatri Deoli"
+    },
+    "summary": "The matter was listed for completion of pleadings before the Joint Registrar (Judicial). The court condoned the delay in filing the compliance affidavit of defendant no.429, closed the right of defendants no.25 to 466 to file written statements for non-compliance within 120 days, and deemed the plaintiff's documents admitted. The matter is listed before the Hon'ble Court on 09.12.2026 for further directions.",
+    "confidence": {
+      "reliefGranted": "high",
+      "directions": "high",
+      "citations": "high"
+    },
+    "_extractedAt": "2026-12-08T10:05:30.626Z",
+    "_model": "deepseek-chat",
+    "_schema": "v1",
+    "_caseNo": "CS(COMM)/81/2026",
+    "_orderDate": "2026-12-08"
+  },
+  "https://delhihighcourt.nic.in/app/showlogo/1796723423_d3e04b4093f461a1_762_2562026.pdf/2026": {
+    "classification": "procedural",
+    "reliefGranted": null,
+    "costsAwarded": null,
+    "directions": [
+      "Plaintiff to file rejoinder to I.A. 6856/2026 within two weeks with advance copy to defendant no.1.",
+      "Defendant no.1 to file reply, if any, to I.A. 18834/2026 within two weeks with advance copy to plaintiff; rejoinder, if any, within further two weeks.",
+      "Defendant no.1 to file rejoinder, if any, to reply in I.A. 26466/2026 within two weeks.",
+      "Matter put up for completion of pleadings on 29.01.2027."
+    ],
+    "citations": [
+      "Order XXXIX Rules 1 & 2, Code of Civil Procedure, 1908",
+      "Section 151, Code of Civil Procedure, 1908"
+    ],
+    "counsel": {
+      "plaintiff": "Ms. Disha Sharma and Ms. Ishi Singh",
+      "defendant": "Mr. Tanishq Juneja"
+    },
+    "summary": "The Joint Registrar (Judicial) heard several applications in the commercial suit. I.A. 30472/2026 seeking condonation of delay was disposed of as infructuous since the reply was already on record, while timelines were set for rejoinder and reply in I.A. 6856/2026, I.A. 18834/2026 and I.A. 26466/2026. The matter was listed for completion of pleadings on 29.01.2027, with defendant no.1's written statement noted as under objection and defendant no.2 being John Doe.",
+    "confidence": {
+      "reliefGranted": "high",
+      "directions": "high",
+      "citations": "high"
+    },
+    "_extractedAt": "2026-12-08T10:05:30.626Z",
+    "_model": "deepseek-chat",
+    "_schema": "v1",
+    "_caseNo": "CS(COMM)/256/2026",
+    "_orderDate": "2026-12-08"
+  },
+  "https://delhihighcourt.nic.in/app/showlogo/1796723543_f52078487a41ce69_762_7532026.pdf/2026": {
+    "classification": "procedural",
+    "reliefGranted": null,
+    "costsAwarded": null,
+    "directions": [
+      "Right of defendants no.1 to 36 to file written statement stands closed as no written statement was filed within the maximum permissible period of 120 days.",
+      "Documents filed by the plaintiff are deemed admitted; no admission/denial of documents to be conducted.",
+      "Matter to be placed before the Hon'ble Court for further directions on 29.01.2027 at the request of plaintiff's counsel."
+    ],
+    "citations": [],
+    "counsel": {
+      "plaintiff": "Mr. Manish Singh and Ms. Ishi Singh",
+      "defendant": "Mr. Radhika B. Dubey (CGSC), Mr. Manish Rawat (GP), Mr. Abhishek Mohanpuria for D-35 and 36; Ms. Vidhatri Deoli for D (RJIL)"
+    },
+    "summary": "The matter was listed for completion of pleadings. Since no written statement was filed by defendants no.1 to 36 despite service through email on 05.08.2026 within the maximum permissible 120 days, their right to file a written statement was closed, and the plaintiff's documents were deemed admitted. The matter was directed to be placed before the Hon'ble Court for further directions on 29.01.2027.",
+    "confidence": {
+      "reliefGranted": "high",
+      "directions": "high",
+      "citations": "high"
+    },
+    "_extractedAt": "2026-12-08T10:05:30.626Z",
+    "_model": "deepseek-chat",
+    "_schema": "v1",
+    "_caseNo": "CS(COMM)/753/2026",
+    "_orderDate": "2026-12-08"
   }
 }
