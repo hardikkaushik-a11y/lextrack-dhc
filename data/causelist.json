@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-08T03:01:29Z",
+  "scraped_at": "2026-12-08T04:01:44Z",
   "for_dates": [
     "2026-12-08",
     "2026-12-09"
@@ -73,7 +73,9 @@
     {
       "file": "combined_advance_08122026.pdf",
       "date": "2026-12-08",
-      "error": "download: ('Connection broken: IncompleteRead(1027168 bytes read, 6006466 more expected)', IncompleteRead(1027168 bytes read, 6006466 more expected))"
+      "matched": 5,
+      "regex_matches": 5,
+      "norm_matches": 0
     }
   ],
   "entries": [
