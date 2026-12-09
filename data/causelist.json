@@ -1,12 +1,26 @@
 {
-  "scraped_at": "2026-12-09T12:01:44Z",
+  "scraped_at": "2026-12-09T13:01:45Z",
   "for_dates": [
     "2026-12-09",
     "2026-12-10"
   ],
   "tracked_cases": 24,
-  "matched_cases": 2,
+  "matched_cases": 0,
   "sources": [
+    {
+      "file": "rl10122026.pdf",
+      "date": "2026-12-10",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "combined_cause_list_10.12.2026.pdf",
+      "date": "2026-12-10",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
     {
       "file": "combined_adv_list_10.12.2026.pdf",
       "date": "2026-12-10",
@@ -104,48 +118,7 @@
       "matched": 0,
       "regex_matches": 0,
       "norm_matches": 0
-    },
-    {
-      "file": "new_c_09122026.pdf",
-      "date": "2026-12-09",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "c_09122026.pdf",
-      "date": "2026-12-09",
-      "matched": 2,
-      "regex_matches": 2,
-      "norm_matches": 0
     }
   ],
-  "entries": [
-    {
-      "item": "57",
-      "court": "49",
-      "judge": "PURUSHAINDRA KUMAR KAURAV",
-      "time": null,
-      "page": 409,
-      "context": "In CS(COMM)-89/2026 LIMITED               SUSAN BABY,",
-      "caseNo": "CS(COMM)/89/2026",
-      "match_type": "case_no",
-      "matched_on": "CS(COMM)-89/2026",
-      "date": "2026-12-09",
-      "source_pdf": "c_09122026.pdf"
-    },
-    {
-      "item": "56",
-      "court": "49",
-      "judge": "PURUSHAINDRA KUMAR KAURAV",
-      "time": null,
-      "page": 409,
-      "context": "In CS(COMM)-81/2026 LIMITED               SUSAN BABY,",
-      "caseNo": "CS(COMM)/81/2026",
-      "match_type": "case_no",
-      "matched_on": "CS(COMM)-81/2026",
-      "date": "2026-12-09",
-      "source_pdf": "c_09122026.pdf"
-    }
-  ]
+  "entries": []
 }
