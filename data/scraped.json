@@ -1617,16 +1617,6 @@
     ],
     "additionalDates": [
       {
-        "date": "2026-12-08",
-        "before": "jr",
-        "firstSeenAt": "2000-01-01T00:00:00Z",
-        "source": {
-          "kind": "order-pdf",
-          "orderDate": "2026-09-25",
-          "orderUrl": "https://delhihighcourt.nic.in/app/showlogo/1790830236_e1dc5b439584015f_765_1082025.pdf/2026"
-        }
-      },
-      {
         "date": "2027-01-19",
         "before": "jr",
         "firstSeenAt": "2000-01-01T00:00:00Z",
@@ -1899,7 +1889,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-08T23:02:05.147Z",
+    "lastScraped": "2026-12-09T00:02:10.011Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -2367,7 +2357,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-08T23:02:12.516Z",
+    "lastScraped": "2026-12-09T00:02:17.274Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -2742,7 +2732,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-08T23:02:19.931Z",
+    "lastScraped": "2026-12-09T00:02:24.857Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -3067,16 +3057,6 @@
     ],
     "additionalDates": [
       {
-        "date": "2026-12-08",
-        "before": "jr",
-        "firstSeenAt": "2000-01-01T00:00:00Z",
-        "source": {
-          "kind": "order-pdf",
-          "orderDate": "2026-08-10",
-          "orderUrl": "https://delhihighcourt.nic.in/app/showlogo/1786356199_f13595ff7c3a5b8d_762_812026.pdf/2026"
-        }
-      },
-      {
         "date": "2026-12-09",
         "before": "court",
         "firstSeenAt": "2000-01-01T00:00:00Z",
@@ -3118,7 +3098,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-08T23:02:27.366Z",
+    "lastScraped": "2026-12-09T00:02:32.326Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -3353,7 +3333,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-08T23:02:35.097Z",
+    "lastScraped": "2026-12-09T00:02:39.903Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -3679,7 +3659,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-08T23:02:42.579Z",
+    "lastScraped": "2026-12-09T00:02:47.453Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -4264,7 +4244,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-08T23:02:50.144Z",
+    "lastScraped": "2026-12-09T00:02:55.055Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -5300,7 +5280,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-08T23:02:57.691Z",
+    "lastScraped": "2026-12-09T00:03:02.661Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -5582,7 +5562,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-08T23:03:05.067Z",
+    "lastScraped": "2026-12-09T00:03:10.117Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -6046,7 +6026,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-08T23:03:12.518Z",
+    "lastScraped": "2026-12-09T00:03:17.662Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -6385,7 +6365,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-08T23:03:20.024Z",
+    "lastScraped": "2026-12-09T00:03:25.985Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -7239,7 +7219,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-08T23:03:27.519Z",
+    "lastScraped": "2026-12-09T00:03:33.594Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -7930,18 +7910,7 @@
         }
       }
     ],
-    "additionalDates": [
-      {
-        "date": "2026-12-08",
-        "before": "jr",
-        "firstSeenAt": "2000-01-01T00:00:00Z",
-        "source": {
-          "kind": "order-pdf",
-          "orderDate": "2026-10-05",
-          "orderUrl": "https://delhihighcourt.nic.in/app/showlogo/1792150916_445bdaed012e2463_765_5362025.pdf/2026"
-        }
-      }
-    ],
+    "additionalDates": [],
     "tasks": [],
     "docs": [
       {
@@ -8022,7 +7991,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-08T23:03:35.091Z",
+    "lastScraped": "2026-12-09T00:03:41.035Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -8342,7 +8311,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-08T23:03:42.529Z",
+    "lastScraped": "2026-12-09T00:03:48.590Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -8800,7 +8769,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-08T23:03:50.024Z",
+    "lastScraped": "2026-12-09T00:03:56.254Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -9109,7 +9078,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-08T23:03:57.865Z",
+    "lastScraped": "2026-12-09T00:04:03.820Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -9985,7 +9954,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-08T23:04:05.309Z",
+    "lastScraped": "2026-12-09T00:04:11.453Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -10176,7 +10145,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-08T23:04:12.912Z",
+    "lastScraped": "2026-12-09T00:04:18.884Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -10677,16 +10646,6 @@
     ],
     "additionalDates": [
       {
-        "date": "2026-12-08",
-        "before": "jr",
-        "firstSeenAt": "2000-01-01T00:00:00Z",
-        "source": {
-          "kind": "order-pdf",
-          "orderDate": "2026-11-03",
-          "orderUrl": "https://delhihighcourt.nic.in/app/showlogo/1793786808_ded440c81f4e2ea8_762_2562026.pdf/2026"
-        }
-      },
-      {
         "date": "2027-01-29",
         "before": "jr",
         "firstSeenAt": "2026-12-08T10:04:44.554Z",
@@ -10731,7 +10690,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-08T23:04:20.406Z",
+    "lastScraped": "2026-12-09T00:04:26.733Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -11709,7 +11668,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-08T23:04:28.112Z",
+    "lastScraped": "2026-12-09T00:04:34.454Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -12246,7 +12205,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-08T23:04:35.657Z",
+    "lastScraped": "2026-12-09T00:04:41.948Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -12437,7 +12396,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-08T23:04:43.110Z",
+    "lastScraped": "2026-12-09T00:04:49.551Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -12593,7 +12552,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-08T23:04:50.603Z",
+    "lastScraped": "2026-12-09T00:04:57.098Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -12751,16 +12710,6 @@
     ],
     "additionalDates": [
       {
-        "date": "2026-12-08",
-        "before": "jr",
-        "firstSeenAt": "2000-01-01T00:00:00Z",
-        "source": {
-          "kind": "order-pdf",
-          "orderDate": "2026-11-18",
-          "orderUrl": "https://delhihighcourt.nic.in/app/showlogo/1795084338_18629b68ce2c5cb7_687_7532026.pdf/2026"
-        }
-      },
-      {
         "date": "2027-01-29",
         "before": "court",
         "firstSeenAt": "2026-12-08T10:05:25.826Z",
@@ -12788,7 +12737,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-08T23:04:58.189Z",
+    "lastScraped": "2026-12-09T00:05:04.663Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   }
 ]
