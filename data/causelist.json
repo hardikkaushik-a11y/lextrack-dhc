@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-09T06:01:58Z",
+  "scraped_at": "2026-12-09T07:01:49Z",
   "for_dates": [
     "2026-12-09",
     "2026-12-10"
@@ -10,6 +10,20 @@
     {
       "file": "combined_adv_list_10.12.2026.pdf",
       "date": "2026-12-10",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "vk_sup_14_trf_matters_for_09.12.2026.pdf",
+      "date": "2026-12-09",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "vk_sup_13_trf_matters_for_09.12.2026.pdf",
+      "date": "2026-12-09",
       "matched": 0,
       "regex_matches": 0,
       "norm_matches": 0
