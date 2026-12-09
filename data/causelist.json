@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-09T21:01:38Z",
+  "scraped_at": "2026-12-09T22:01:39Z",
   "for_dates": [
     "2026-12-10",
     "2026-12-11"
@@ -10,9 +10,7 @@
     {
       "file": "combined_targetted_10.12.2026.pdf",
       "date": "2026-12-10",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
+      "error": "download: ('Connection broken: IncompleteRead(668944 bytes read, 969915 more expected)', IncompleteRead(668944 bytes read, 969915 more expected))"
     },
     {
       "file": "deletion_note_10.12.2026.pdf",
@@ -73,9 +71,7 @@
     {
       "file": "combined_adv_list_10.12.2026.pdf",
       "date": "2026-12-10",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
+      "error": "download: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     },
     {
       "file": "vk_sup_11_11.12.2026.pdf",
