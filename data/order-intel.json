@@ -8409,5 +8409,77 @@
     "_schema": "v1",
     "_caseNo": "CS(COMM)/753/2026",
     "_orderDate": "2026-12-08"
+  },
+  "https://delhihighcourt.nic.in/app/showlogo/1796812021_d633e5fab4a591a9_765_3132026.pdf/2026": {
+    "classification": "procedural",
+    "reliefGranted": null,
+    "costsAwarded": null,
+    "directions": [
+      "List the matter for the purpose fixed on 12.02.2027 as the Ld. P.O. is on leave today."
+    ],
+    "citations": [],
+    "counsel": {
+      "plaintiff": "Mr. Manish Singh & Mr. Priyansh Kohli",
+      "defendant": "Mr. Akshay Shankar & Ms. Ayushi Jain (D-8); Mr. Ayush Hoonka (D-12); Ms. Anindit Mitra, Mr. Mohd. Kamran & Ms. Shivani (D-14); Ms. Radhika B. Dubey (CGSC) for D-28 & 29"
+    },
+    "summary": "The matter came before the Joint Registrar (Judicial) on 07.12.2026. Since the Ld. P.O. was on leave, no substantive proceedings took place and the matter was adjourned. It is listed for the purpose fixed on 12.02.2027.",
+    "confidence": {
+      "reliefGranted": "high",
+      "directions": "high",
+      "citations": "high"
+    },
+    "_extractedAt": "2026-12-09T11:05:10.091Z",
+    "_model": "deepseek-chat",
+    "_schema": "v1",
+    "_caseNo": "CS(COMM)/313/2026",
+    "_orderDate": "2026-12-07"
+  },
+  "https://delhihighcourt.nic.in/app/showlogo/1796812072_a085c0461f18b883_765_9772025.pdf/2026": {
+    "classification": "procedural",
+    "reliefGranted": null,
+    "costsAwarded": null,
+    "directions": [
+      "List the matter for the purpose fixed on 13.01.2027."
+    ],
+    "citations": [],
+    "counsel": {
+      "plaintiff": "Ms. Ishi Singh",
+      "defendant": "Ms. Palak Kaushal, Ms. Ayushi Jain (for D-25); Mr. Ayush Hoonka (for D-31 & 34); Mr. Yogesh Singh, Mr. Aditya Dash (for D-444); Mr. Jagdish Chandra (CGSC), Ms. Aishwarya Sinha, Ms. Maanya Saxena (for UOI)"
+    },
+    "summary": "The Joint Registrar (Judicial) noted that the Ld. P.O. was on leave on 07.12.2026. The matter was accordingly adjourned and listed for the purpose fixed on 13.01.2027. No substantive relief or directions were issued.",
+    "confidence": {
+      "reliefGranted": "high",
+      "directions": "high",
+      "citations": "high"
+    },
+    "_extractedAt": "2026-12-09T11:05:10.091Z",
+    "_model": "deepseek-chat",
+    "_schema": "v1",
+    "_caseNo": "CS(COMM)/977/2025",
+    "_orderDate": "2026-12-07"
+  },
+  "https://delhihighcourt.nic.in/app/showlogo/1796812084_d38c1ca544faac52_765_10842026.pdf/2026": {
+    "classification": "procedural",
+    "reliefGranted": null,
+    "costsAwarded": null,
+    "directions": [
+      "List IA No. 33322/2026 for the purpose fixed on the already fixed date i.e. 18.01.2027."
+    ],
+    "citations": [],
+    "counsel": {
+      "plaintiff": "Ms. Shudhata Sudhir & Ms. Ishi Singh",
+      "defendant": "Mr. Satya Ranjan Swain (CGSC), Mr. Naveen (GP) & Mr. Sanskar Gupta for D-6 & 7; Mr. Yogesh Singh & Mr. Aditya Dash for D-24"
+    },
+    "summary": "The Joint Registrar (Judicial) noted that the Ld. P.O. was on leave. IA No. 33322/2026, filed by the plaintiff under Order Rule 10 seeking impleadment of additional rogue applications/websites and their domain name registrars as defendants, was directed to be listed on the already fixed date of 18.01.2027. No substantive relief was granted.",
+    "confidence": {
+      "reliefGranted": "high",
+      "directions": "high",
+      "citations": "high"
+    },
+    "_extractedAt": "2026-12-09T11:05:10.091Z",
+    "_model": "deepseek-chat",
+    "_schema": "v1",
+    "_caseNo": "CS(COMM)/1084/2026",
+    "_orderDate": "2026-12-07"
   }
 }

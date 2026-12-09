@@ -1889,7 +1889,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-09T10:02:06.041Z",
+    "lastScraped": "2026-12-09T11:02:00.831Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -2357,7 +2357,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-09T10:02:13.633Z",
+    "lastScraped": "2026-12-09T11:02:08.675Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -2732,7 +2732,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-09T10:02:21.284Z",
+    "lastScraped": "2026-12-09T11:02:16.507Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -3098,7 +3098,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-09T10:02:28.956Z",
+    "lastScraped": "2026-12-09T11:02:24.387Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -3110,10 +3110,41 @@
     "status": "PENDING",
     "judge": null,
     "client": null,
-    "lastDate": "2026-09-29",
+    "lastDate": "2026-12-07",
     "nextDate": "2027-02-12",
     "notes": null,
     "timeline": [
+      {
+        "date": "2026-12-07",
+        "event": "Court Order",
+        "detail": "Presiding Officer on leave — adjourned to 12.02.2027.",
+        "orderLink": "https://delhihighcourt.nic.in/app/showlogo/1796812021_d633e5fab4a591a9_765_3132026.pdf/2026",
+        "orderText": "$~35 * IN THE HIGH COURT OF DELHI AT NEW DELHI # CNR No. DLHC010115042026 + CS(COMM) 313/2026 JIOSTAR INDIA PRIVATE LIMITED .....Plaintiff Through: Mr. Manish Singh & Mr. Priyansh Kohli, Advs. versus HTTPS//DADDYLIVES.NL & ORS. .....Defendant Through: Mr. Akshay Shankar & Ms. Ayushi Jain, Advs. for D-8 (through VC) Mr. Ayush Hoonka, Adv. for D-12 (through VC) Ms. Anindit Mitra, Mr. Mohd. Kamran & Ms. Shivani, Advs. for D-14 (through VC) Ms. Radhika B. Dubey (CGSC), Adv. for D-28 & 29. CORAM: JOINT REGISTRAR (JUDICIAL), EKTA GAUBA MANN (DHJS) O R D E R % 07.12.2026 Ld. P.O. is on leave today. List the matter for the purpose fixed on 12.02.2027. Reader a/w EKTA GAUBA MANN (DHJS) JOINT REGISTRAR (JUDICIAL) DECEMBER 7, 2026/jr Click here to check corrigendum, if any This is a digitally signed order. The authenticity of the order can be re-verified from Delhi High Court Order Portal by scanning the QR code shown above. The Order is downloaded from the DHC Server on 09/12/2026 at 16:32:33",
+        "intelligence": {
+          "classification": "procedural",
+          "reliefGranted": null,
+          "costsAwarded": null,
+          "directions": [
+            "List the matter for the purpose fixed on 12.02.2027 as the Ld. P.O. is on leave today."
+          ],
+          "citations": [],
+          "counsel": {
+            "plaintiff": "Mr. Manish Singh & Mr. Priyansh Kohli",
+            "defendant": "Mr. Akshay Shankar & Ms. Ayushi Jain (D-8); Mr. Ayush Hoonka (D-12); Ms. Anindit Mitra, Mr. Mohd. Kamran & Ms. Shivani (D-14); Ms. Radhika B. Dubey (CGSC) for D-28 & 29"
+          },
+          "summary": "The matter came before the Joint Registrar (Judicial) on 07.12.2026. Since the Ld. P.O. was on leave, no substantive proceedings took place and the matter was adjourned. It is listed for the purpose fixed on 12.02.2027.",
+          "confidence": {
+            "reliefGranted": "high",
+            "directions": "high",
+            "citations": "high"
+          },
+          "_extractedAt": "2026-12-09T11:05:10.091Z",
+          "_model": "deepseek-chat",
+          "_schema": "v1",
+          "_caseNo": "CS(COMM)/313/2026",
+          "_orderDate": "2026-12-07"
+        }
+      },
       {
         "date": "2026-09-29",
         "event": "Court Order",
@@ -3322,7 +3353,18 @@
         }
       }
     ],
-    "additionalDates": [],
+    "additionalDates": [
+      {
+        "date": "2027-02-12",
+        "before": "jr",
+        "firstSeenAt": "2026-12-09T11:02:33.361Z",
+        "source": {
+          "kind": "order-pdf",
+          "orderDate": "2026-12-07",
+          "orderUrl": "https://delhihighcourt.nic.in/app/showlogo/1796812021_d633e5fab4a591a9_765_3132026.pdf/2026"
+        }
+      }
+    ],
     "tasks": [],
     "docs": [
       {
@@ -3333,7 +3375,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-09T10:02:36.601Z",
+    "lastScraped": "2026-12-09T11:02:33.368Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -3659,7 +3701,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-09T10:02:44.281Z",
+    "lastScraped": "2026-12-09T11:02:41.408Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -4244,7 +4286,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-09T10:02:52.120Z",
+    "lastScraped": "2026-12-09T11:02:49.286Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -5280,7 +5322,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-09T10:02:59.803Z",
+    "lastScraped": "2026-12-09T11:02:57.442Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -5562,7 +5604,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-09T10:03:07.328Z",
+    "lastScraped": "2026-12-09T11:03:05.111Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -6026,7 +6068,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-09T10:03:14.996Z",
+    "lastScraped": "2026-12-09T11:03:12.905Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -6365,7 +6407,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-09T10:03:22.698Z",
+    "lastScraped": "2026-12-09T11:03:20.754Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -7219,7 +7261,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-09T10:03:30.452Z",
+    "lastScraped": "2026-12-09T11:03:28.685Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -7991,7 +8033,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-09T10:03:38.052Z",
+    "lastScraped": "2026-12-09T11:03:36.340Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -8003,10 +8045,41 @@
     "status": "PENDING",
     "judge": null,
     "client": null,
-    "lastDate": "2026-10-08",
+    "lastDate": "2026-12-07",
     "nextDate": "2027-01-13",
     "notes": null,
     "timeline": [
+      {
+        "date": "2026-12-07",
+        "event": "Court Order",
+        "detail": "Presiding Officer on leave — adjourned to 13.01.2027.",
+        "orderLink": "https://delhihighcourt.nic.in/app/showlogo/1796812072_a085c0461f18b883_765_9772025.pdf/2026",
+        "orderText": "$~13 * IN THE HIGH COURT OF DELHI AT NEW DELHI # CNR No. DLHC010674542025 + CS(COMM) 977/2025 JIOSTAR INDIA PRIVATE LIMITED .....Plaintiff Through: Ms. Ishi Singh, Adv. (through VC) versus VEGAMOVIES.YACHTS & ORS. .....Defendant Through: Ms. Palak Kaushal & Ms. Ayushi Jain, Advs. for D-25 (through VC) Mr. Ayush Hoonka, Adv. for D-31 & 34 (through VC) Mr. Yogesh Singh & Mr. Aditya Dash, Advs. for D-444. Mr. Jagdish Chandra (CGSC), Ms. Aishwarya Sinha & Ms. Maanya Saxena, Advs. for UOI. CORAM: JOINT REGISTRAR (JUDICIAL), EKTA GAUBA MANN (DHJS) O R D E R % 07.12.2026 Ld. P.O. is on leave today. List the matter for the purpose fixed on 13.01.2027. Reader a/w EKTA GAUBA MANN (DHJS) JOINT REGISTRAR (JUDICIAL) DECEMBER 7, 2026/jr Click here to check corrigendum, if any This is a digitally signed order. The authenticity of the order can be re-verified from Delhi High Court Order Portal by scanning the QR code shown above. The Order is downloaded from the DHC Server on 09/12/2026 at 16:33:45",
+        "intelligence": {
+          "classification": "procedural",
+          "reliefGranted": null,
+          "costsAwarded": null,
+          "directions": [
+            "List the matter for the purpose fixed on 13.01.2027."
+          ],
+          "citations": [],
+          "counsel": {
+            "plaintiff": "Ms. Ishi Singh",
+            "defendant": "Ms. Palak Kaushal, Ms. Ayushi Jain (for D-25); Mr. Ayush Hoonka (for D-31 & 34); Mr. Yogesh Singh, Mr. Aditya Dash (for D-444); Mr. Jagdish Chandra (CGSC), Ms. Aishwarya Sinha, Ms. Maanya Saxena (for UOI)"
+          },
+          "summary": "The Joint Registrar (Judicial) noted that the Ld. P.O. was on leave on 07.12.2026. The matter was accordingly adjourned and listed for the purpose fixed on 13.01.2027. No substantive relief or directions were issued.",
+          "confidence": {
+            "reliefGranted": "high",
+            "directions": "high",
+            "citations": "high"
+          },
+          "_extractedAt": "2026-12-09T11:05:10.091Z",
+          "_model": "deepseek-chat",
+          "_schema": "v1",
+          "_caseNo": "CS(COMM)/977/2025",
+          "_orderDate": "2026-12-07"
+        }
+      },
       {
         "date": "2026-10-08",
         "event": "Court Order",
@@ -8272,7 +8345,18 @@
         }
       }
     ],
-    "additionalDates": [],
+    "additionalDates": [
+      {
+        "date": "2027-01-13",
+        "before": "jr",
+        "firstSeenAt": "2026-12-09T11:03:45.480Z",
+        "source": {
+          "kind": "order-pdf",
+          "orderDate": "2026-12-07",
+          "orderUrl": "https://delhihighcourt.nic.in/app/showlogo/1796812072_a085c0461f18b883_765_9772025.pdf/2026"
+        }
+      }
+    ],
     "tasks": [],
     "docs": [
       {
@@ -8311,7 +8395,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-09T10:03:45.716Z",
+    "lastScraped": "2026-12-09T11:03:45.481Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -8769,7 +8853,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-09T10:03:53.427Z",
+    "lastScraped": "2026-12-09T11:03:53.336Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -9078,7 +9162,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-09T10:04:01.109Z",
+    "lastScraped": "2026-12-09T11:04:01.319Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -9954,7 +10038,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-09T10:04:08.864Z",
+    "lastScraped": "2026-12-09T11:04:09.434Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -10145,7 +10229,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-09T10:04:16.410Z",
+    "lastScraped": "2026-12-09T11:04:17.148Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -10690,7 +10774,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-09T10:04:24.347Z",
+    "lastScraped": "2026-12-09T11:04:25.019Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -11668,7 +11752,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-09T10:04:32.199Z",
+    "lastScraped": "2026-12-09T11:04:32.872Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -12205,7 +12289,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-09T10:04:39.897Z",
+    "lastScraped": "2026-12-09T11:04:40.831Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -12396,7 +12480,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-09T10:04:47.633Z",
+    "lastScraped": "2026-12-09T11:04:48.567Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -12408,10 +12492,41 @@
     "status": "PENDING",
     "judge": null,
     "client": null,
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-07",
     "nextDate": "2027-02-22",
     "notes": null,
     "timeline": [
+      {
+        "date": "2026-12-07",
+        "event": "Court Order",
+        "detail": "Presiding Officer on leave; matter adjourned.",
+        "orderLink": "https://delhihighcourt.nic.in/app/showlogo/1796812084_d38c1ca544faac52_765_10842026.pdf/2026",
+        "orderText": "$~44 * IN THE HIGH COURT OF DELHI AT NEW DELHI # CNR No. DLHC010475192026 + CS(COMM) 1084/2026 JIOSTAR INDIA PRIVATE LIMITED .....Plaintiff Through: Ms .Shudhata Sudhir & Ms. Ishi Singh, Advs. versus PLAYZ TV & ORS. .....Defendant Through: Mr. Satya Ranjan Swain (CGSC), Mr. Naveen (GP) & Mr. Sanskar Gupta, Advs. for D-6 & 7. Mr. Yogesh Singh & Mr. Aditya Dash, Advs. for D-24. CORAM: JOINT REGISTRAR (JUDICIAL), EKTA GAUBA MANN (DHJS) O R D E R % 07.12.2026 Ld. P.O. is on leave today. IA No. 33322/2026 (By plaintiff u/O Rule 10 seeking impleadment of additional rogue additional application(s)/UI(s)/website(s) (notified on affidavits) along with their domain name registrars engaged in infringing activities as defendants) List the IA for the purpose fixed on the date already fixed i.e. 18.01.2027. Reader a/w EKTA GAUBA MANN (DHJS) JOINT REGISTRAR (JUDICIAL) DECEMBER 7, 2026/jr Click here to check corrigendum, if any This is a digitally signed order. The authenticity of the order can be re-verified from Delhi High Court Order Portal by scanning the QR code shown above. The Order is downloaded from the DHC Server on 09/12/2026 at 16:34:57",
+        "intelligence": {
+          "classification": "procedural",
+          "reliefGranted": null,
+          "costsAwarded": null,
+          "directions": [
+            "List IA No. 33322/2026 for the purpose fixed on the already fixed date i.e. 18.01.2027."
+          ],
+          "citations": [],
+          "counsel": {
+            "plaintiff": "Ms. Shudhata Sudhir & Ms. Ishi Singh",
+            "defendant": "Mr. Satya Ranjan Swain (CGSC), Mr. Naveen (GP) & Mr. Sanskar Gupta for D-6 & 7; Mr. Yogesh Singh & Mr. Aditya Dash for D-24"
+          },
+          "summary": "The Joint Registrar (Judicial) noted that the Ld. P.O. was on leave. IA No. 33322/2026, filed by the plaintiff under Order Rule 10 seeking impleadment of additional rogue applications/websites and their domain name registrars as defendants, was directed to be listed on the already fixed date of 18.01.2027. No substantive relief was granted.",
+          "confidence": {
+            "reliefGranted": "high",
+            "directions": "high",
+            "citations": "high"
+          },
+          "_extractedAt": "2026-12-09T11:05:10.091Z",
+          "_model": "deepseek-chat",
+          "_schema": "v1",
+          "_caseNo": "CS(COMM)/1084/2026",
+          "_orderDate": "2026-12-07"
+        }
+      },
       {
         "date": "2026-12-02",
         "event": "Court Order",
@@ -12552,7 +12667,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-09T10:04:55.677Z",
+    "lastScraped": "2026-12-09T11:04:57.818Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -12737,7 +12852,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-09T10:05:03.177Z",
+    "lastScraped": "2026-12-09T11:05:05.383Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   }
 ]
