@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-09T09:02:11Z",
+  "scraped_at": "2026-12-09T10:01:46Z",
   "for_dates": [
     "2026-12-09",
     "2026-12-10"
@@ -10,6 +10,13 @@
     {
       "file": "combined_adv_list_10.12.2026.pdf",
       "date": "2026-12-10",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "vk_sup_16_09.12.2026.pdf",
+      "date": "2026-12-09",
       "matched": 0,
       "regex_matches": 0,
       "norm_matches": 0
@@ -111,11 +118,6 @@
       "matched": 2,
       "regex_matches": 2,
       "norm_matches": 0
-    },
-    {
-      "file": "combined_advance_09122026.pdf",
-      "date": "2026-12-09",
-      "error": "download: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     }
   ],
   "entries": [
