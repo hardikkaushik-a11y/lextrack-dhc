@@ -1,8 +1,8 @@
 {
-  "scraped_at": "2026-12-10T18:01:58Z",
+  "scraped_at": "2026-12-10T19:01:31Z",
   "for_dates": [
-    "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-12"
   ],
   "tracked_cases": 24,
   "matched_cases": 1,
@@ -75,41 +75,6 @@
       "date": "2026-12-11",
       "matched": 1,
       "regex_matches": 1,
-      "norm_matches": 0
-    },
-    {
-      "file": "vk_sup-14_10.12.2026.pdf",
-      "date": "2026-12-10",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "vk_sup_13_trf_matters_for_10.12.2026.pdf",
-      "date": "2026-12-10",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "regular_supplementary_cause_list_10122026.pdf",
-      "date": "2026-12-10",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "vk_sup_12_trf_matters_for_10.12.2026.pdf",
-      "date": "2026-12-10",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "vk_sup_10_11_10.12.2026.pdf",
-      "date": "2026-12-10",
-      "matched": 0,
-      "regex_matches": 0,
       "norm_matches": 0
     }
   ],
