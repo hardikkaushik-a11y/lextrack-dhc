@@ -1,12 +1,47 @@
 {
-  "scraped_at": "2026-12-10T12:01:50Z",
+  "scraped_at": "2026-12-10T13:01:43Z",
   "for_dates": [
     "2026-12-10",
     "2026-12-11"
   ],
   "tracked_cases": 24,
-  "matched_cases": 0,
+  "matched_cases": 1,
   "sources": [
+    {
+      "file": "j_11122026.pdf",
+      "date": "2026-12-11",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "rl11122026.pdf",
+      "date": "2026-12-11",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "finals_11.12.2026.pdf",
+      "date": "2026-12-11",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "new_c_11122026.pdf",
+      "date": "2026-12-11",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "c_11122026.pdf",
+      "date": "2026-12-11",
+      "matched": 1,
+      "regex_matches": 1,
+      "norm_matches": 0
+    },
     {
       "file": "vk_sup-14_10.12.2026.pdf",
       "date": "2026-12-10",
@@ -69,42 +104,21 @@
       "matched": 0,
       "regex_matches": 0,
       "norm_matches": 0
-    },
-    {
-      "file": "combined_pro_10.12.2026.pdf",
-      "date": "2026-12-10",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "rohit_03_suppl_10.12.2026.pdf",
-      "date": "2026-12-10",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "finals_10.12.2026.pdf",
-      "date": "2026-12-10",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "combined_sup_1_10.12.2026.pdf",
-      "date": "2026-12-10",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "rl10122026.pdf",
-      "date": "2026-12-10",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
     }
   ],
-  "entries": []
+  "entries": [
+    {
+      "item": "43",
+      "court": "JR",
+      "judge": "EKTA GAUBA MANN (JR)",
+      "time": null,
+      "page": 658,
+      "context": "In CS(COMM)-      ORS.\n             536/2025",
+      "caseNo": "CS(COMM)/536/2025",
+      "match_type": "case_no",
+      "matched_on": "CS(COMM)-      ORS.\n             536/2025",
+      "date": "2026-12-11",
+      "source_pdf": "c_11122026.pdf"
+    }
+  ]
 }
