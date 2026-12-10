@@ -1,11 +1,11 @@
 {
-  "scraped_at": "2026-12-10T22:01:31Z",
+  "scraped_at": "2026-12-10T23:01:43Z",
   "for_dates": [
     "2026-12-11",
     "2026-12-12"
   ],
   "tracked_cases": 24,
-  "matched_cases": 0,
+  "matched_cases": 1,
   "sources": [
     {
       "file": "pla_11.12.2026.pdf",
@@ -73,8 +73,24 @@
     {
       "file": "c_11122026.pdf",
       "date": "2026-12-11",
-      "error": "download: ('Connection broken: IncompleteRead(10952942 bytes read, 7094714 more expected)', IncompleteRead(10952942 bytes read, 7094714 more expected))"
+      "matched": 1,
+      "regex_matches": 1,
+      "norm_matches": 0
     }
   ],
-  "entries": []
+  "entries": [
+    {
+      "item": "43",
+      "court": "JR",
+      "judge": "EKTA GAUBA MANN (JR)",
+      "time": null,
+      "page": 658,
+      "context": "In CS(COMM)-      ORS.\n             536/2025",
+      "caseNo": "CS(COMM)/536/2025",
+      "match_type": "case_no",
+      "matched_on": "CS(COMM)-      ORS.\n             536/2025",
+      "date": "2026-12-11",
+      "source_pdf": "c_11122026.pdf"
+    }
+  ]
 }
