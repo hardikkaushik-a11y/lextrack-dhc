@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-11T10:01:18Z",
+  "scraped_at": "2026-12-11T11:01:12Z",
   "for_dates": [
     "2026-12-11",
     "2026-12-12"
@@ -7,6 +7,13 @@
   "tracked_cases": 24,
   "matched_cases": 0,
   "sources": [
+    {
+      "file": "vk_sup_16_11.12.2026.pdf",
+      "date": "2026-12-11",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
     {
       "file": "sup_hmj_jasmeet_singh_11.12.2026.pdf",
       "date": "2026-12-11",
@@ -59,7 +66,9 @@
     {
       "file": "combined_targed_11122026.pdf",
       "date": "2026-12-11",
-      "error": "download: ('Connection broken: IncompleteRead(1024464 bytes read, 611413 more expected)', IncompleteRead(1024464 bytes read, 611413 more expected))"
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
     },
     {
       "file": "new_jud_11122026.pdf",
@@ -91,20 +100,6 @@
     },
     {
       "file": "rl11122026.pdf",
-      "date": "2026-12-11",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "finals_11.12.2026.pdf",
-      "date": "2026-12-11",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "new_c_11122026.pdf",
       "date": "2026-12-11",
       "matched": 0,
       "regex_matches": 0,
