@@ -1,61 +1,11 @@
 {
-  "scraped_at": "2026-12-11T18:01:48Z",
+  "scraped_at": "2026-12-11T19:01:04Z",
   "for_dates": [
-    "2026-12-11",
-    "2026-12-12"
+    "2026-12-12",
+    "2026-12-13"
   ],
   "tracked_cases": 24,
   "matched_cases": 0,
-  "sources": [
-    {
-      "file": "vk_sup_16_11.12.2026.pdf",
-      "date": "2026-12-11",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "sup_hmj_jasmeet_singh_11.12.2026.pdf",
-      "date": "2026-12-11",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "vk_sup_13_trf_matters_for_11.12.2026.pdf",
-      "date": "2026-12-11",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "registrar_supply_list_11.12.2026_1.pdf",
-      "date": "2026-12-11",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "vk_sup_11_11.12.2026_0.pdf",
-      "date": "2026-12-11",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "del_note_11.12.2026.pdf",
-      "date": "2026-12-11",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "sup_for_today_11.12.pdf",
-      "date": "2026-12-11",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    }
-  ],
+  "sources": [],
   "entries": []
 }
