@@ -1,12 +1,19 @@
 {
-  "scraped_at": "2026-12-11T07:01:32Z",
+  "scraped_at": "2026-12-11T08:01:23Z",
   "for_dates": [
     "2026-12-11",
     "2026-12-12"
   ],
   "tracked_cases": 24,
-  "matched_cases": 1,
+  "matched_cases": 0,
   "sources": [
+    {
+      "file": "sup_hmj_jasmeet_singh_11.12.2026.pdf",
+      "date": "2026-12-11",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
     {
       "file": "vk_sup_13_trf_matters_for_11.12.2026.pdf",
       "date": "2026-12-11",
@@ -104,28 +111,7 @@
       "matched": 0,
       "regex_matches": 0,
       "norm_matches": 0
-    },
-    {
-      "file": "c_11122026.pdf",
-      "date": "2026-12-11",
-      "matched": 1,
-      "regex_matches": 1,
-      "norm_matches": 0
     }
   ],
-  "entries": [
-    {
-      "item": "43",
-      "court": "JR",
-      "judge": "EKTA GAUBA MANN (JR)",
-      "time": null,
-      "page": 658,
-      "context": "In CS(COMM)-      ORS.\n             536/2025",
-      "caseNo": "CS(COMM)/536/2025",
-      "match_type": "case_no",
-      "matched_on": "CS(COMM)-      ORS.\n             536/2025",
-      "date": "2026-12-11",
-      "source_pdf": "c_11122026.pdf"
-    }
-  ]
+  "entries": []
 }
