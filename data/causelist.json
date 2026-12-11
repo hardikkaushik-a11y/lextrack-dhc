@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-11T09:01:23Z",
+  "scraped_at": "2026-12-11T10:01:18Z",
   "for_dates": [
     "2026-12-11",
     "2026-12-12"
@@ -59,9 +59,7 @@
     {
       "file": "combined_targed_11122026.pdf",
       "date": "2026-12-11",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
+      "error": "download: ('Connection broken: IncompleteRead(1024464 bytes read, 611413 more expected)', IncompleteRead(1024464 bytes read, 611413 more expected))"
     },
     {
       "file": "new_jud_11122026.pdf",
