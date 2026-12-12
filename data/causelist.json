@@ -1,12 +1,75 @@
 {
-  "scraped_at": "2026-12-12T18:01:02Z",
+  "scraped_at": "2026-12-12T19:01:38Z",
   "for_dates": [
-    "2026-12-12",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-14"
   ],
   "tracked_cases": 24,
-  "matched_cases": 0,
+  "matched_cases": 1,
   "sources": [
+    {
+      "file": "deletion_note_14.12.2026.pdf",
+      "date": "2026-12-14",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "combined_targetted_14.12.2026.pdf",
+      "date": "2026-12-14",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "pla_14.12.2026.pdf",
+      "date": "2026-12-14",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "combined_sup_1_14.12.2026.pdf",
+      "date": "2026-12-14",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "combined_pro_14.12.2026.pdf",
+      "date": "2026-12-14",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "finals_14.12.2026.pdf",
+      "date": "2026-12-14",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "rl14122026.pdf",
+      "date": "2026-12-14",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "combined_cause_list_14.12.2026.pdf",
+      "date": "2026-12-14",
+      "matched": 1,
+      "regex_matches": 1,
+      "norm_matches": 0
+    },
+    {
+      "file": "combined_adv_list_14.12.2026.pdf",
+      "date": "2026-12-14",
+      "matched": 1,
+      "regex_matches": 1,
+      "norm_matches": 0
+    },
     {
       "file": "sup_13122026.pdf",
       "date": "2026-12-13",
@@ -15,5 +78,19 @@
       "norm_matches": 0
     }
   ],
-  "entries": []
+  "entries": [
+    {
+      "item": "69",
+      "court": "49",
+      "judge": "PURUSHAINDRA KUMAR KAURAV",
+      "time": null,
+      "page": 414,
+      "context": "69        CS(COMM)-1083/2026 DIGITAL18 MEDIA          LAKSHMI KRUTTIKA",
+      "caseNo": "CS(COMM)/1083/2026",
+      "match_type": "case_no",
+      "matched_on": "CS(COMM)-1083/2026",
+      "date": "2026-12-14",
+      "source_pdf": "combined_cause_list_14.12.2026.pdf"
+    }
+  ]
 }
