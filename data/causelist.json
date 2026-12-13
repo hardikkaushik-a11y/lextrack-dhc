@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-13T07:01:36Z",
+  "scraped_at": "2026-12-13T08:01:16Z",
   "for_dates": [
     "2026-12-13",
     "2026-12-14"
@@ -59,9 +59,7 @@
     {
       "file": "combined_cause_list_14.12.2026.pdf",
       "date": "2026-12-14",
-      "matched": 1,
-      "regex_matches": 1,
-      "norm_matches": 0
+      "error": "download: ('Connection broken: IncompleteRead(4441310 bytes read, 15034588 more expected)', IncompleteRead(4441310 bytes read, 15034588 more expected))"
     },
     {
       "file": "combined_adv_list_14.12.2026.pdf",
@@ -84,13 +82,13 @@
       "court": "49",
       "judge": "PURUSHAINDRA KUMAR KAURAV",
       "time": null,
-      "page": 414,
+      "page": 281,
       "context": "69        CS(COMM)-1083/2026 DIGITAL18 MEDIA          LAKSHMI KRUTTIKA",
       "caseNo": "CS(COMM)/1083/2026",
       "match_type": "case_no",
       "matched_on": "CS(COMM)-1083/2026",
       "date": "2026-12-14",
-      "source_pdf": "combined_cause_list_14.12.2026.pdf"
+      "source_pdf": "combined_adv_list_14.12.2026.pdf"
     }
   ]
 }
