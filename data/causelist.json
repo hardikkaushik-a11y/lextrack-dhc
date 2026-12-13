@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-13T11:01:57Z",
+  "scraped_at": "2026-12-13T12:01:52Z",
   "for_dates": [
     "2026-12-13",
     "2026-12-14"
@@ -66,9 +66,7 @@
     {
       "file": "combined_adv_list_14.12.2026.pdf",
       "date": "2026-12-14",
-      "matched": 1,
-      "regex_matches": 1,
-      "norm_matches": 0
+      "error": "download: ('Connection broken: IncompleteRead(5136119 bytes read, 1587421 more expected)', IncompleteRead(5136119 bytes read, 1587421 more expected))"
     },
     {
       "file": "sup_13122026.pdf",
