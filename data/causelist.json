@@ -1,12 +1,19 @@
 {
-  "scraped_at": "2026-12-14T18:02:06Z",
+  "scraped_at": "2026-12-14T19:01:47Z",
   "for_dates": [
-    "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
   ],
   "tracked_cases": 24,
   "matched_cases": 2,
   "sources": [
+    {
+      "file": "combined_advance_16122026.pdf",
+      "date": "2026-12-16",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
     {
       "file": "deletion_note_15.12.2026.pdf",
       "date": "2026-12-15",
@@ -54,83 +61,6 @@
       "date": "2026-12-15",
       "matched": 2,
       "regex_matches": 2,
-      "norm_matches": 0
-    },
-    {
-      "file": "original_supp_for_14.12.2026.pdf",
-      "date": "2026-12-14",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "jud_14122026_c-258.pdf",
-      "date": "2026-12-14",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "notification_14122026.pdf",
-      "date": "2026-12-14",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "jud_14122026.pdf",
-      "date": "2026-12-14",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "deletion_note_14.12.2026.pdf",
-      "date": "2026-12-14",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "combined_targetted_14.12.2026.pdf",
-      "date": "2026-12-14",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "pla_14.12.2026.pdf",
-      "date": "2026-12-14",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "combined_sup_1_14.12.2026.pdf",
-      "date": "2026-12-14",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "combined_pro_14.12.2026.pdf",
-      "date": "2026-12-14",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "finals_14.12.2026.pdf",
-      "date": "2026-12-14",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "rl14122026.pdf",
-      "date": "2026-12-14",
-      "matched": 0,
-      "regex_matches": 0,
       "norm_matches": 0
     }
   ],
