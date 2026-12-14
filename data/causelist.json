@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-14T09:01:47Z",
+  "scraped_at": "2026-12-14T10:01:50Z",
   "for_dates": [
     "2026-12-14",
     "2026-12-15"
@@ -7,6 +7,20 @@
   "tracked_cases": 24,
   "matched_cases": 3,
   "sources": [
+    {
+      "file": "pla_15122026.pdf",
+      "date": "2026-12-15",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "rl15122026.pdf",
+      "date": "2026-12-15",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
     {
       "file": "combined_advance_15122026.pdf",
       "date": "2026-12-15",
