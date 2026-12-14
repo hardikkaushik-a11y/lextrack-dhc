@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-14T10:01:50Z",
+  "scraped_at": "2026-12-14T11:01:54Z",
   "for_dates": [
     "2026-12-14",
     "2026-12-15"
@@ -7,6 +7,13 @@
   "tracked_cases": 24,
   "matched_cases": 3,
   "sources": [
+    {
+      "file": "finals_15.12.2026.pdf",
+      "date": "2026-12-15",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
     {
       "file": "pla_15122026.pdf",
       "date": "2026-12-15",
@@ -26,6 +33,13 @@
       "date": "2026-12-15",
       "matched": 2,
       "regex_matches": 2,
+      "norm_matches": 0
+    },
+    {
+      "file": "original_supp_for_14.12.2026.pdf",
+      "date": "2026-12-14",
+      "matched": 0,
+      "regex_matches": 0,
       "norm_matches": 0
     },
     {
