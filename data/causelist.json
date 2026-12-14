@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-14T07:01:55Z",
+  "scraped_at": "2026-12-14T08:01:52Z",
   "for_dates": [
     "2026-12-14",
     "2026-12-15"
@@ -12,6 +12,13 @@
       "date": "2026-12-15",
       "matched": 2,
       "regex_matches": 2,
+      "norm_matches": 0
+    },
+    {
+      "file": "jud_14122026_c-258.pdf",
+      "date": "2026-12-14",
+      "matched": 0,
+      "regex_matches": 0,
       "norm_matches": 0
     },
     {
