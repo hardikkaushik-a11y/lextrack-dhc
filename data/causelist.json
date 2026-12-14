@@ -1,12 +1,33 @@
 {
-  "scraped_at": "2026-12-14T11:01:54Z",
+  "scraped_at": "2026-12-14T12:01:57Z",
   "for_dates": [
     "2026-12-14",
     "2026-12-15"
   ],
   "tracked_cases": 24,
-  "matched_cases": 3,
+  "matched_cases": 2,
   "sources": [
+    {
+      "file": "deletion_note_15.12.2026.pdf",
+      "date": "2026-12-15",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "original_listing_01_for_15.12.2026.pdf",
+      "date": "2026-12-15",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "c_15122026.pdf",
+      "date": "2026-12-15",
+      "matched": 2,
+      "regex_matches": 2,
+      "norm_matches": 0
+    },
     {
       "file": "finals_15.12.2026.pdf",
       "date": "2026-12-15",
@@ -111,20 +132,6 @@
       "matched": 0,
       "regex_matches": 0,
       "norm_matches": 0
-    },
-    {
-      "file": "combined_cause_list_14.12.2026.pdf",
-      "date": "2026-12-14",
-      "matched": 1,
-      "regex_matches": 1,
-      "norm_matches": 0
-    },
-    {
-      "file": "combined_adv_list_14.12.2026.pdf",
-      "date": "2026-12-14",
-      "matched": 1,
-      "regex_matches": 1,
-      "norm_matches": 0
     }
   ],
   "entries": [
@@ -133,39 +140,26 @@
       "court": "50",
       "judge": "VIKAS MAHAJAN",
       "time": null,
-      "page": 317,
+      "page": 450,
       "context": "22        CS(COMM)-582/2025   RELIANCE CONSUMER      AKSHAY MALOO,",
       "caseNo": "CS(COMM)/582/2025",
       "match_type": "case_no",
       "matched_on": "CS(COMM)-582/2025",
       "date": "2026-12-15",
-      "source_pdf": "combined_advance_15122026.pdf"
+      "source_pdf": "c_15122026.pdf"
     },
     {
       "item": "10",
       "court": "03",
       "judge": null,
       "time": null,
-      "page": 381,
+      "page": 514,
       "context": "10        CS(COMM)-         RELIANCE RETAIL LIMITED R MAYA, VARUN\n             1186/2024         V/s VIVEK MISHRA & ORS. PATHAK,",
       "caseNo": "CS(COMM)/1186/2024",
       "match_type": "case_no",
       "matched_on": "CS(COMM)-         RELIANCE RETAIL LIMITED R MAYA, VARUN\n             1186/2024",
       "date": "2026-12-15",
-      "source_pdf": "combined_advance_15122026.pdf"
-    },
-    {
-      "item": "69",
-      "court": "49",
-      "judge": "PURUSHAINDRA KUMAR KAURAV",
-      "time": null,
-      "page": 414,
-      "context": "69        CS(COMM)-1083/2026 DIGITAL18 MEDIA          LAKSHMI KRUTTIKA",
-      "caseNo": "CS(COMM)/1083/2026",
-      "match_type": "case_no",
-      "matched_on": "CS(COMM)-1083/2026",
-      "date": "2026-12-14",
-      "source_pdf": "combined_cause_list_14.12.2026.pdf"
+      "source_pdf": "c_15122026.pdf"
     }
   ]
 }
