@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-14T02:01:58Z",
+  "scraped_at": "2026-12-14T03:01:49Z",
   "for_dates": [
     "2026-12-14",
     "2026-12-15"
@@ -12,6 +12,13 @@
       "date": "2026-12-15",
       "matched": 2,
       "regex_matches": 2,
+      "norm_matches": 0
+    },
+    {
+      "file": "notification_14122026.pdf",
+      "date": "2026-12-14",
+      "matched": 0,
+      "regex_matches": 0,
       "norm_matches": 0
     },
     {
