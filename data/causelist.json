@@ -1,12 +1,26 @@
 {
-  "scraped_at": "2026-12-15T14:02:22Z",
+  "scraped_at": "2026-12-15T15:01:54Z",
   "for_dates": [
     "2026-12-15",
     "2026-12-16"
   ],
   "tracked_cases": 24,
-  "matched_cases": 2,
+  "matched_cases": 0,
   "sources": [
+    {
+      "file": "targetted_combined_16.12.2026.pdf",
+      "date": "2026-12-16",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "vk_suplly_fnl_16.12.26.pdf",
+      "date": "2026-12-16",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
     {
       "file": "deletion_note_16.12.2026.pdf",
       "date": "2026-12-16",
@@ -90,41 +104,7 @@
       "matched": 0,
       "regex_matches": 0,
       "norm_matches": 0
-    },
-    {
-      "file": "c_15122026.pdf",
-      "date": "2026-12-15",
-      "matched": 2,
-      "regex_matches": 2,
-      "norm_matches": 0
     }
   ],
-  "entries": [
-    {
-      "item": "22",
-      "court": "50",
-      "judge": "VIKAS MAHAJAN",
-      "time": null,
-      "page": 450,
-      "context": "22        CS(COMM)-582/2025   RELIANCE CONSUMER      AKSHAY MALOO,",
-      "caseNo": "CS(COMM)/582/2025",
-      "match_type": "case_no",
-      "matched_on": "CS(COMM)-582/2025",
-      "date": "2026-12-15",
-      "source_pdf": "c_15122026.pdf"
-    },
-    {
-      "item": "10",
-      "court": "03",
-      "judge": null,
-      "time": null,
-      "page": 514,
-      "context": "10        CS(COMM)-         RELIANCE RETAIL LIMITED R MAYA, VARUN\n             1186/2024         V/s VIVEK MISHRA & ORS. PATHAK,",
-      "caseNo": "CS(COMM)/1186/2024",
-      "match_type": "case_no",
-      "matched_on": "CS(COMM)-         RELIANCE RETAIL LIMITED R MAYA, VARUN\n             1186/2024",
-      "date": "2026-12-15",
-      "source_pdf": "c_15122026.pdf"
-    }
-  ]
+  "entries": []
 }
