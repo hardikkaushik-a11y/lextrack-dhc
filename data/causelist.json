@@ -1,8 +1,8 @@
 {
-  "scraped_at": "2026-12-15T18:01:56Z",
+  "scraped_at": "2026-12-15T19:01:52Z",
   "for_dates": [
-    "2026-12-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
   ],
   "tracked_cases": 24,
   "matched_cases": 0,
@@ -59,48 +59,6 @@
     {
       "file": "combined_advance_16122026.pdf",
       "date": "2026-12-16",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "vk_sup_7_15.12.2026_trf_matters.pdf",
-      "date": "2026-12-15",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "second_supplementary_list_for_15-12-2026_of_company_branch.pdf",
-      "date": "2026-12-15",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "vk_sup_6_15.12.2026.pdf",
-      "date": "2026-12-15",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "vk_sup_5_15.12.2026.pdf",
-      "date": "2026-12-15",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "deletion_note_15.12.2026.pdf",
-      "date": "2026-12-15",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "original_listing_01_for_15.12.2026.pdf",
-      "date": "2026-12-15",
       "matched": 0,
       "regex_matches": 0,
       "norm_matches": 0
