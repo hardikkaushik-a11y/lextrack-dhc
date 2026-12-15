@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-15T05:01:56Z",
+  "scraped_at": "2026-12-15T06:01:47Z",
   "for_dates": [
     "2026-12-15",
     "2026-12-16"
@@ -10,14 +10,14 @@
     {
       "file": "combined_advance_16122026.pdf",
       "date": "2026-12-16",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
+      "error": "download: ('Connection broken: IncompleteRead(259312 bytes read, 7183921 more expected)', IncompleteRead(259312 bytes read, 7183921 more expected))"
     },
     {
       "file": "deletion_note_15.12.2026.pdf",
       "date": "2026-12-15",
-      "error": "download: ('Connection broken: IncompleteRead(248338 bytes read, 275814 more expected)', IncompleteRead(248338 bytes read, 275814 more expected))"
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
     },
     {
       "file": "original_listing_01_for_15.12.2026.pdf",
@@ -29,14 +29,14 @@
     {
       "file": "c_15122026.pdf",
       "date": "2026-12-15",
-      "matched": 2,
-      "regex_matches": 2,
-      "norm_matches": 0
+      "error": "download: ('Connection broken: IncompleteRead(8269246 bytes read, 9755869 more expected)', IncompleteRead(8269246 bytes read, 9755869 more expected))"
     },
     {
       "file": "finals_15.12.2026.pdf",
       "date": "2026-12-15",
-      "error": "download: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
     },
     {
       "file": "pla_15122026.pdf",
@@ -66,26 +66,26 @@
       "court": "50",
       "judge": "VIKAS MAHAJAN",
       "time": null,
-      "page": 450,
+      "page": 317,
       "context": "22        CS(COMM)-582/2025   RELIANCE CONSUMER      AKSHAY MALOO,",
       "caseNo": "CS(COMM)/582/2025",
       "match_type": "case_no",
       "matched_on": "CS(COMM)-582/2025",
       "date": "2026-12-15",
-      "source_pdf": "c_15122026.pdf"
+      "source_pdf": "combined_advance_15122026.pdf"
     },
     {
       "item": "10",
       "court": "03",
       "judge": null,
       "time": null,
-      "page": 514,
+      "page": 381,
       "context": "10        CS(COMM)-         RELIANCE RETAIL LIMITED R MAYA, VARUN\n             1186/2024         V/s VIVEK MISHRA & ORS. PATHAK,",
       "caseNo": "CS(COMM)/1186/2024",
       "match_type": "case_no",
       "matched_on": "CS(COMM)-         RELIANCE RETAIL LIMITED R MAYA, VARUN\n             1186/2024",
       "date": "2026-12-15",
-      "source_pdf": "c_15122026.pdf"
+      "source_pdf": "combined_advance_15122026.pdf"
     }
   ]
 }
