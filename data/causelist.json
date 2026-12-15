@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-15T16:01:41Z",
+  "scraped_at": "2026-12-15T17:01:29Z",
   "for_dates": [
     "2026-12-15",
     "2026-12-16"
@@ -52,9 +52,7 @@
     {
       "file": "combined_cause_list_16.12.2026.pdf",
       "date": "2026-12-16",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
+      "error": "download: ('Connection broken: IncompleteRead(546302 bytes read, 19606667 more expected)', IncompleteRead(546302 bytes read, 19606667 more expected))"
     },
     {
       "file": "combined_advance_16122026.pdf",
