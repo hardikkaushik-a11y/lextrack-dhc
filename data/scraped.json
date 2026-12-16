@@ -1936,7 +1936,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-16T12:01:57.369Z",
+    "lastScraped": "2026-12-16T13:02:13.836Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -2404,7 +2404,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-16T12:02:04.908Z",
+    "lastScraped": "2026-12-16T13:02:21.453Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -2423,7 +2423,7 @@
       {
         "date": "2026-12-09",
         "event": "Court Order",
-        "detail": "Suit decreed.",
+        "detail": "The order records the plaintiff's suit seeking a permanent injunction against Defendant Nos. 1 to 4 from infringing its exclusive broadcasting and reproduction rights in the ICC Under 19 Men's Cricket World Cup 2026 and ICC Men's T20 Cricket World Cup 2026, along with an application under Order XXXIX Rules 1 and 2 CPC. It sets out the plaintiff's media rights agreement with ICC Business Corporation FZ LLC, the rogue Android applications and their hosting domains, and the roles of the DNRs, ISPs, DoT and MeitY. The excerpt ends mid-recital of the investigator's affidavit and contains no operative relief or directions.",
         "orderLink": "https://delhihighcourt.nic.in/app/showlogo/1797420437_ef790c9cad9eb5bd_596_892026.pdf/2026",
         "orderText": "$~O-57 * IN THE HIGH COURT OF DELHI AT NEW DELHI # CNR No. DLHC010030082026 + CS(COMM) 89/2026 JIOSTAR INDIA PRIVATE LIMITED .....Plaintiff Through: Mr. Yatinder, Mr. Priyansh Kohli, Ms. Ishi Singh and Mr. Manish Singh, Advs. versus GHD SPORTS & ORS. .....Defendants Through: Mr. Vinay Yadav, CGSC with Mr. Ansh Kalra, Adv. for D—19 and 20. Mr. Mrinal Ojha, Mr. Debarshi Dutta, Mr. Arjun Mookerjee, Ms. Riya Mittal and Mr. Aditya Dash, Advs. for D-152. CORAM: HON’BLE MR. JUSTICE PURUSHAINDRA KUMAR KAURAV O R D E R % 09.12.2026 I.A. 2587/2026 (under Order XXXIX Rules 1 and 2 of CPC) 1.The present suit has been filed seeking a decree of permanent injunction restraining Defendant Nos. 1 to 4 from infringing the plaintiff’s exclusive broadcasting and reproduction rights, along with other ancillary reliefs, in relation to the ICC Under 19 Men’s Cricket World Cup 2026 and the ICC Men’s T20 Cricket World Cup 2026 (collectively referred to as ‘Events’). The matches of the ICC Under 19 Men’s Cricket World Cup 2026 This is a digitally signed order. The authenticity of the order can be re-verified from Delhi High Court Order Portal by scanning the QR code shown above. The Order is downloaded from the DHC Server on 16/12/2026 at 17:32:13 commenced on 15.01.2026 and concluded on 06.02.2026, while the matches of the ICC Men’s T20 Cricket World Cup 2026 commenced on 07.02.2026 and concluded on 08.03.2026. 2.The plaintiff, JioStar India Private Limited (formerly known as Star India Private Limited), is stated to be an entertainment and media company which, along with its affiliates, owns a portfolio of more than 100 channels in over ten languages, including Star Sports 1, Star Sports 2, Star Sports Select 1, Star Sports Khel, Star Gold, Star Plus and Colors (‘JioStar Channels’). It also owns and operates the OTT platform ‘JioHotstar’ through the website ‘www.hotstar.com’ and the mobile application of the same name. It is averred that, by virtue of the order dated 30.08.2024 passed by the National Company Law Tribunal, Mumbai and the order dated 27.09.2024 passed by the Ministry of Information and Broadcasting, the broadcasting business of Viacom18 Media Private Limited stood transferred to the plaintiff with effect from 14.11.2024. 3.According to the plaintiff, it acquired the media rights within India, including television rights and digital rights, for various ICC events, including the Events, from ICC Business Corporation FZ LLC for a period of four years, i.e., from 2024 to 2027, vide Media Rights Agreement dated 27.08.2022. On the strength of the said agreement, the plaintiff claims the exclusive right to broadcast, stream and communicate to the public the live, delayed, highlights, clips and repeat transmission of the matches, as well as the statutory broadcast reproduction right under Section 37 of the Copyright Act, 1957 (‘Act’). 4.Defendant Nos. 1 to 4 are Android-based mobile applications, namely ‘GHD Sports’, ‘Cricfy TV’, ‘SportzX TV’ and ‘HD Streamz’ (‘Rogue This is a digitally signed order. The authenticity of the order can be re-verified from Delhi High Court Order Portal by scanning the QR code shown above. The Order is downloaded from the DHC Server on 16/12/2026 at 17:32:13 Defendant Apps’). Each of them operates through a website from which its .APK file can be downloaded, and each of them functions through certain backend domains from which the infringing content is linked and streamed. The details, as set out in paragraph 30 of the plaint, are as follows: Def. No. Rogue Defendant App Website on which the .APK file is made available Domains/URLs hosting the infringing content 1.GHD Sportshttps://ghdsport.net/ghdkabskskvhaa19.top 2.Cricfy TVhttps://cricfytv.tohttps://cfyhdfhkkjfvbj89.top 3.SportzX TVhttps://sportzxapk.commycdnspx.site 4.HD Streamzhttps://hdstreamz.runomox.ru 5.Defendant Nos. 5 to 9 are the Domain Name Registrars (‘DNRs’) of the said websites and domains, Defendant Nos. 10 to 18 are Internet Service Providers and Telecom Service Providers (‘ISPs’), Defendant No. 19 is the Department of Telecommunications (‘DoT’) and Defendant No. 20 is the Ministry of Electronics and Information Technology (‘MeitY’), Defendant No. 21 has been arrayed as ‘Ashok Kumar(s)’ to cover unknown entities, websites and applications engaged in similar infringing activity. The DNRs, ISPs, DoT and MeitY have been arrayed only for the limited purpose of ensuring effective implementation of the reliefs. 6.It is the case of the plaintiff that it engaged an investigation agency, namely Copyright Integrity International, to examine the functioning of the Rogue Defendant Apps. The affidavit of the investigator, filed with the plaint, records that the .APK file of the GHD Sports application was downloaded from ‘https://ghdsport.net/’ and run on a computer through the ‘Memu Play’ emulator, and that the application was found streaming the matches of the ICC Under 19 Men’s Cricket World Cup 2026. The network This is a digitally signed order. The authenticity of the order can be re-verified from Delhi High Court Order Portal by scanning the QR code shown above. The Order is downloaded from the DHC Server on 16/12/2026 at 17:32:13 traffic of the application, captured through the ‘Burp Suite’ software, showed that the application was loading through the domain ‘ghdkabskskvhaa19.top’, and that upon the said domain being blocked locally, the application stopped working. A similar process is stated to have been followed for Defendant Nos. 2 to 4. It is further averred that the websites of the Rogue Defendant Apps advertise free access to live sporting events and premium content which otherwise requires paid subscription, and that Defendant No. 2 displays the JioStar Channels on its home page and has a dedicated ‘JioHotstar’ category. 7.The plaintiff has also pleaded that the Rogue Defendant Apps are habitual offenders. Each of them was arrayed as a defendant in an earlier suit filed by the plaintiff, being JioStar Indi",
         "intelligence": {
@@ -2800,7 +2800,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-16T12:02:14.204Z",
+    "lastScraped": "2026-12-16T13:02:29.082Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -2819,7 +2819,7 @@
       {
         "date": "2026-12-09",
         "event": "Court Order",
-        "detail": "Suit decreed.",
+        "detail": "The order text is an incomplete extract of a Delhi High Court order in a commercial suit by JioStar India Private Limited seeking permanent injunction against rogue websites for infringing its exclusive broadcasting and reproduction rights in the ICC Under 19 Men's Cricket World Cup 2026 and ICC Men's T20 Cricket World Cup 2026. The extract sets out the plaintiff's case, the arrayed defendants (rogue websites, domain registrars, ISPs, DoT, MeitY and a John Doe), and the media rights agreement, but no operative relief or directions appear in the provided text.",
         "orderLink": "https://delhihighcourt.nic.in/app/showlogo/1797420433_c825e26acb55f221_596_812026.pdf/2026",
         "orderText": "$~O-56 * IN THE HIGH COURT OF DELHI AT NEW DELHI # CNR No. DLHC010027102026 + CS(COMM) 81/2026 JIOSTAR INDIA PRIVATE LIMITED .....Plaintiff Through: Mr. Yatinder, Mr. Priyansh Kohli, Ms. Ishi Singh and Mr. Manish Singh, Advs. versus HTTPS//CRICHDBEST.COM & ORS. .....Defendants Through: Ms. Radhika Bishwajit Dubey, CGSC with Ms. Gurleen Kaur Waraich, Mr. Vivek Sharma, Mr. Amulya Dev Mishra and Mr. Saksham Sharma, Advs. for D-22 and 23. Mr. Sagar Chandra, Ms. Mehek Dua, Ms. Saakshi Khandelwal and Mr. Manish Kumar, Advs. Mr. Jaskaran Singh and Mr. Ayush Hoonka, Advs. Mr. Mrinal Ojha, Mr. Debarshi Dutta, Mr. Arjun Mookerjee, Ms. Riya Mittal and Mr. Aditya Dash, Advs. for D-429. Mr. Devvrat Yadav, Mr. Kartik Sharma and Mr. Manhan Chawla, Advs. CORAM: HON’BLE MR. JUSTICE PURUSHAINDRA KUMAR KAURAV O R D E R % 09.12.2026 This is a digitally signed order. The authenticity of the order can be re-verified from Delhi High Court Order Portal by scanning the QR code shown above. The Order is downloaded from the DHC Server on 16/12/2026 at 17:32:23 CS(COMM) 81/2026 I.A. 2385/2026 (under Order XXXIX Rules 1 and 2 of CPC) 1.The present suit has been filed seeking a decree of permanent injunction restraining defendant Nos. 1 to 7 from infringing the plaintiff’s exclusive broadcasting and reproduction rights, along with other ancillary reliefs, in relation to the ICC Under 19 Men’s Cricket World Cup 2026 and the ICC Men’s T20 Cricket World Cup 2026 (collectively referred to as ‘Events’). The matches of the ICC Under 19 Men’s Cricket World Cup 2026 commenced on 15.01.2026 and concluded on 06.02.2026, while the matches of the ICC Men’s T20 Cricket World Cup 2026 commenced on 07.02.2026 and concluded on 08.03.2026. 2.The plaintiff, JioStar India Private Limited (formerly known as Star India Private Limited), is stated to be an entertainment and media company which, along with its affiliates, owns a portfolio of more than 100 channels in over ten languages, including Star Sports 1, Star Sports 2, Star Sports Select 1, Star Sports Khel, Star Gold, Star Plus and Colours (‘JioStar Channels’). It also owns and operates the OTT platform ‘JioHotstar’ through the website ‘www.hotstar.com’ and the mobile application of the same name. It is averred that, vide order dated 30.08.2024 passed by the National Company Law Tribunal, Mumbai and the order dated 27.09.2024 passed by the Ministry of Information and Broadcasting, the broadcasting business of Viacom18 Media Private Limited stood transferred to the plaintiff with effect from 14.11.2024. 3.According to the plaintiff, it acquired the media rights within India, including television rights and digital rights, for various ICC events, including the Events, from ICC Business Corporation FZ LLC for a period This is a digitally signed order. The authenticity of the order can be re-verified from Delhi High Court Order Portal by scanning the QR code shown above. The Order is downloaded from the DHC Server on 16/12/2026 at 17:32:23 of four years, i.e., from 2024 to 2027, vide Media Rights Agreement dated 27.08.2022. On the strength of the said agreement, the plaintiff claims the exclusive right to broadcast, stream and communicate to the public the live, delayed, highlights, clips and repeat transmission of the matches, as well as the statutory broadcast reproduction right under Section 37 of the Copyright Act, 1957 (‘Act’). 4.Defendant Nos. 1 to 7 are stated to be rogue websites which were found making available to the public the matches of the ongoing ICC Under 19 Men’s Cricket World Cup 2026, without any licence or authorisation from the plaintiff. Defendant Nos. 8 to 12 are the Domain Name Registrars (‘DNRs’) of the said websites, Defendant Nos. 13 to 21 are Internet Service Providers (‘ISPs’), Defendant No. 22 is the Department of Telecommunications (‘DoT’) and Defendant No. 23 is the Ministry of Electronics and Information Technology (‘MeitY’). Defendant No. 24 has been arrayed as ‘John Doe’ to cover unknown websites engaged in similar infringing activity. The DNRs, ISPs, DoT and MeitY have been arrayed only for the limited purpose of ensuring effective implementation of the reliefs, and no other relief is sought against them. 5.It is the case of the plaintiff that the primary purpose of the defendant websites is to host and stream live sporting events without authorisation from the lawful rights owners. That their owners and operators hide behind domain privacy services, so that no traceable contact details are publicly available and that such domains spring up and get activated just minutes before the start of a match and go dark as soon as the match ends. It is further stated that the defendant websites appear to share a common source for the infringing content. In support, the plaintiff has placed on record the This is a digitally signed order. The authenticity of the order can be re-verified from Delhi High Court Order Portal by scanning the QR code shown above. The Order is downloaded from the DHC Server on 16/12/2026 at 17:32:23 affidavit of an employee of the investigation agency engaged by it, along with traffic details, screenshots of the infringing streams and details of the domains. The cause of action is stated to have first arisen on 17.01.2026. 6.This Court, vide order dated 29.01.2026, upon perusal of the evidence and submissions made by learned counsel for the plaintiff, granted an ex partead interim injunction in favour of the plaintiff in I.A. 2385/2026 filed under Order XXXIX Rules 1 and 2 of the Code of Civil Procedure, 1908 (‘CPC’). Vide said order, this Court also granted real-time blocking relief to the plaintiff, with liberty to communicate the details of any additional websites discovered during the currency of the Events to the ISPs, DoT and MeitY for immediate blocking on a real-time basis. 7.In terms of the liberty so granted, the plaintiff identified certain additional websites engaged in infringing its exclusive rights in respect of the Even",
         "intelligence": {
@@ -3187,7 +3187,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-16T12:02:23.798Z",
+    "lastScraped": "2026-12-16T13:02:36.802Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -3464,7 +3464,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-16T12:02:31.612Z",
+    "lastScraped": "2026-12-16T13:02:44.549Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -3790,7 +3790,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-16T12:02:39.190Z",
+    "lastScraped": "2026-12-16T13:02:52.183Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -4375,7 +4375,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-16T12:02:46.814Z",
+    "lastScraped": "2026-12-16T13:02:59.728Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -5411,7 +5411,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-16T12:02:54.699Z",
+    "lastScraped": "2026-12-16T13:03:07.492Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -5693,7 +5693,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-16T12:03:02.294Z",
+    "lastScraped": "2026-12-16T13:03:14.962Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -6146,7 +6146,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-16T12:03:09.907Z",
+    "lastScraped": "2026-12-16T13:03:22.575Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -6485,7 +6485,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-16T12:03:17.623Z",
+    "lastScraped": "2026-12-16T13:03:30.240Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -7339,7 +7339,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-16T12:03:25.214Z",
+    "lastScraped": "2026-12-16T13:03:37.906Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -8193,7 +8193,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-16T12:03:32.898Z",
+    "lastScraped": "2026-12-16T13:03:45.539Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -8555,7 +8555,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-16T12:03:40.838Z",
+    "lastScraped": "2026-12-16T13:03:53.233Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -9013,7 +9013,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-16T12:03:48.476Z",
+    "lastScraped": "2026-12-16T13:04:00.833Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -9322,7 +9322,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-16T12:03:56.176Z",
+    "lastScraped": "2026-12-16T13:04:08.480Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -10198,7 +10198,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-16T12:04:03.938Z",
+    "lastScraped": "2026-12-16T13:04:16.362Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -10389,7 +10389,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-16T12:04:11.535Z",
+    "lastScraped": "2026-12-16T13:04:23.875Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -10934,7 +10934,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-16T12:04:19.196Z",
+    "lastScraped": "2026-12-16T13:04:31.476Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -11901,7 +11901,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-16T12:04:26.868Z",
+    "lastScraped": "2026-12-16T13:04:39.259Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -12438,7 +12438,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-16T12:04:34.453Z",
+    "lastScraped": "2026-12-16T13:04:46.740Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -12660,7 +12660,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-16T12:04:42.050Z",
+    "lastScraped": "2026-12-16T13:04:54.472Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -12847,7 +12847,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-16T12:04:49.551Z",
+    "lastScraped": "2026-12-16T13:05:02.187Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -13032,7 +13032,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-16T12:04:57.101Z",
+    "lastScraped": "2026-12-16T13:05:09.770Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   }
 ]
