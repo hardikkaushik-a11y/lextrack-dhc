@@ -8505,5 +8505,62 @@
     "_schema": "v1",
     "_caseNo": "CS(COMM)/1083/2026",
     "_orderDate": "2026-12-15"
+  },
+  "https://delhihighcourt.nic.in/app/showlogo/1797412458_c843ba61c2345115_765_1082025.pdf/2026": {
+    "classification": "procedural",
+    "reliefGranted": "Impleadment of additional rogue websites/URLs/UIs as defendants 135 and 136 allowed, subject to existing interim orders; summons to issue via email.",
+    "costsAwarded": null,
+    "directions": [
+      "Right of defendants 104 to 106 to file written statements stands closed for non-filing within prescribed time.",
+      "Plaintiff's counsel to take steps to bring the service-affidavit qua defendants 107 to 134 on record; registry to do the needful.",
+      "Amended memo of parties to be taken on record.",
+      "Summons to be issued to defendants 135 and 136 through email only, subject to filing of PF.",
+      "List the matter for completion of pleadings on 14.01.2027."
+    ],
+    "citations": [
+      "Order I Rule 10, CPC"
+    ],
+    "counsel": {
+      "plaintiff": "Ms. Ishi Singh",
+      "defendant": "Mr. Avish Sharma, Ms. Mehak Thappa, Ms. Palak Kaushal, Ms. Ayushi Jain, Ms. Riya Mittal, Mr. Aditya Dash, Mr. Ishkaran Singh Bhandari (CGSC), Mr. Manish Rawat (GP), Ms. Shrishti Singh, Mr. Deep Sharma, Mr. Piyush Yadav, Mr. Kartik Dawar, Ms. Harshitha Rathod"
+    },
+    "summary": "The Joint Registrar closed the right of defendants 104 to 106 to file written statements for non-filing within time, and directed the plaintiff to bring the service-affidavit for defendants 107 to 134 on record. Two applications under Order I Rule 10 CPC were allowed, impleading additional rogue websites/URLs/UIs as defendants 135 and 136, subject to existing interim orders, with summons to issue via email. The matter is listed for completion of pleadings on 14.01.2027.",
+    "confidence": {
+      "reliefGranted": "high",
+      "directions": "high",
+      "citations": "high"
+    },
+    "_extractedAt": "2026-12-16T10:05:21.722Z",
+    "_model": "deepseek-chat",
+    "_schema": "v1",
+    "_caseNo": "CS(COMM)/108/2025",
+    "_orderDate": "2026-12-08"
+  },
+  "https://delhihighcourt.nic.in/app/showlogo/1797412483_eac19cdf08f98229_765_5362025.pdf/2026": {
+    "classification": "procedural",
+    "reliefGranted": null,
+    "costsAwarded": null,
+    "directions": [
+      "Plaintiff's counsel to take steps to bring the two impleadment applications (currently under scrutiny) on record; registry to do the needful.",
+      "Defendant No. 24 deleted from the array of parties pursuant to out-of-court settlement, to which plaintiff has no objection.",
+      "Plaintiff to file the amended memo of parties.",
+      "Matter listed for further proceedings on 01.03.2027."
+    ],
+    "citations": [],
+    "counsel": {
+      "plaintiff": "Ishi Singh",
+      "defendant": "Palak Kaushal & Ayushi Jain (for D-9); Premtosh K. Mishra (CGSC) & Krish Bhatia (for D-21); Riya Mittal & Aditya Dash (for D-24)"
+    },
+    "summary": "The Joint Registrar (Judicial) noted that the plaintiff's two impleadment applications are under scrutiny and directed steps to bring them on record. Defendant No. 24, having settled with the plaintiff out of court, was deleted from the array of parties with no objection from the plaintiff, and the plaintiff was directed to file an amended memo of parties. The matter was listed for further proceedings on 01.03.2027.",
+    "confidence": {
+      "reliefGranted": "high",
+      "directions": "high",
+      "citations": "high"
+    },
+    "_extractedAt": "2026-12-16T10:05:21.722Z",
+    "_model": "deepseek-chat",
+    "_schema": "v1",
+    "_caseNo": "CS(COMM)/536/2025",
+    "_orderDate": "2026-12-08"
   }
 }
