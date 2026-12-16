@@ -8592,5 +8592,55 @@
     "_schema": "v1",
     "_caseNo": "CS(COMM)/536/2025",
     "_orderDate": "2026-12-11"
+  },
+  "https://delhihighcourt.nic.in/app/showlogo/1797420437_ef790c9cad9eb5bd_596_892026.pdf/2026": {
+    "classification": "procedural",
+    "reliefGranted": null,
+    "costsAwarded": null,
+    "directions": [],
+    "citations": [
+      "Order XXXIX Rules 1 and 2, Code of Civil Procedure 1908",
+      "Section 37, Copyright Act 1957"
+    ],
+    "counsel": {
+      "plaintiff": "Mr. Yatinder, Mr. Priyansh Kohli, Ms. Ishi Singh and Mr. Manish Singh",
+      "defendant": "Mr. Vinay Yadav, CGSC with Mr. Ansh Kalra (for D-19 and 20); Mr. Mrinal Ojha, Mr. Debarshi Dutta, Mr. Arjun Mookerjee, Ms. Riya Mittal and Mr. Aditya Dash (for D-152)"
+    },
+    "summary": "The order records the plaintiff's suit seeking a permanent injunction against Defendant Nos. 1 to 4 from infringing its exclusive broadcasting and reproduction rights in the ICC Under 19 Men's Cricket World Cup 2026 and ICC Men's T20 Cricket World Cup 2026, along with an application under Order XXXIX Rules 1 and 2 CPC. It sets out the plaintiff's media rights agreement with ICC Business Corporation FZ LLC, the rogue Android applications and their hosting domains, and the roles of the DNRs, ISPs, DoT and MeitY. The excerpt ends mid-recital of the investigator's affidavit and contains no operative relief or directions.",
+    "confidence": {
+      "reliefGranted": "high",
+      "directions": "high",
+      "citations": "high"
+    },
+    "_extractedAt": "2026-12-16T12:05:01.281Z",
+    "_model": "deepseek-chat",
+    "_schema": "v1",
+    "_caseNo": "CS(COMM)/89/2026",
+    "_orderDate": "2026-12-09"
+  },
+  "https://delhihighcourt.nic.in/app/showlogo/1797420433_c825e26acb55f221_596_812026.pdf/2026": {
+    "classification": "other",
+    "reliefGranted": null,
+    "costsAwarded": null,
+    "directions": [],
+    "citations": [
+      "Section 37, Copyright Act 1957",
+      "Order XXXIX Rules 1 and 2, CPC"
+    ],
+    "counsel": {
+      "plaintiff": "Mr. Yatinder, Mr. Priyansh Kohli, Ms. Ishi Singh and Mr. Manish Singh",
+      "defendant": "Ms. Radhika Bishwajit Dubey, CGSC with Ms. Gurleen Kaur Waraich, Mr. Vivek Sharma, Mr. Amulya Dev Mishra and Mr. Saksham Sharma (D-22 and 23); Mr. Sagar Chandra, Ms. Mehek Dua, Ms. Saakshi Khandelwal and Mr. Manish Kumar; Mr. Jaskaran Singh and Mr. Ayush Hoonka; Mr. Mrinal Ojha, Mr. Debarshi Dutta, Mr. Arjun Mookerjee, Ms. Riya Mittal and Mr. Aditya Dash (D-429); Mr. Devvrat Yadav, Mr. Kartik Sharma and Mr. Manhan Chawla"
+    },
+    "summary": "The order text is an incomplete extract of a Delhi High Court order in a commercial suit by JioStar India Private Limited seeking permanent injunction against rogue websites for infringing its exclusive broadcasting and reproduction rights in the ICC Under 19 Men's Cricket World Cup 2026 and ICC Men's T20 Cricket World Cup 2026. The extract sets out the plaintiff's case, the arrayed defendants (rogue websites, domain registrars, ISPs, DoT, MeitY and a John Doe), and the media rights agreement, but no operative relief or directions appear in the provided text.",
+    "confidence": {
+      "reliefGranted": "low",
+      "directions": "low",
+      "citations": "medium"
+    },
+    "_extractedAt": "2026-12-16T12:05:01.281Z",
+    "_model": "deepseek-chat",
+    "_schema": "v1",
+    "_caseNo": "CS(COMM)/81/2026",
+    "_orderDate": "2026-12-09"
   }
 }
