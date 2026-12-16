@@ -8562,5 +8562,35 @@
     "_schema": "v1",
     "_caseNo": "CS(COMM)/536/2025",
     "_orderDate": "2026-12-08"
+  },
+  "https://delhihighcourt.nic.in/app/showlogo/1797418186_c5aa772d682767e3_765_5362025.pdf/2026": {
+    "classification": "procedural",
+    "reliefGranted": null,
+    "costsAwarded": null,
+    "directions": [
+      "List IA Nos. 34024/2026 and 34032/2026 on the date already fixed, i.e., 01.03.2027.",
+      "Issue notice to proposed defendant nos. 25 to 367 in IA No. 34024/2026, subject to filing of PF.",
+      "Permit service on proposed defendant nos. 25 to 367 through email as they are rogue websites.",
+      "Issue notice to proposed defendant nos. 368 to 678 in IA No. 34032/2026, subject to filing of PF.",
+      "Permit service on proposed defendant nos. 368 to 678 through email as they are rogue websites."
+    ],
+    "citations": [
+      "Order I Rule 10, Code of Civil Procedure"
+    ],
+    "counsel": {
+      "plaintiff": "Mr. Manish Singh & Ms. Ishi Singh",
+      "defendant": "Mr. Premtosh Mishra (CGSC), Mr. Manish Rawat (GP) & Mr. Krish Bhatia (for D-21)"
+    },
+    "summary": "The Joint Registrar listed two IAs seeking impleadment of additional rogue domains and extension of an ad-interim order for 01.03.2027. Notice was directed to proposed defendant nos. 25 to 367 and 368 to 678, subject to filing of PF, with service permitted through email as the proposed defendants are rogue websites.",
+    "confidence": {
+      "reliefGranted": "high",
+      "directions": "high",
+      "citations": "high"
+    },
+    "_extractedAt": "2026-12-16T11:05:47.558Z",
+    "_model": "deepseek-chat",
+    "_schema": "v1",
+    "_caseNo": "CS(COMM)/536/2025",
+    "_orderDate": "2026-12-11"
   }
 }
