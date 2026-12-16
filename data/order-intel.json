@@ -8481,5 +8481,29 @@
     "_schema": "v1",
     "_caseNo": "CS(COMM)/1084/2026",
     "_orderDate": "2026-12-07"
+  },
+  "https://delhihighcourt.nic.in/app/showlogo/1797408405_d9f571dba271623f_596_10832026.pdf/2026": {
+    "classification": "procedural",
+    "reliefGranted": null,
+    "costsAwarded": null,
+    "directions": [
+      "List the matter on 10.02.2027."
+    ],
+    "citations": [],
+    "counsel": {
+      "plaintiff": "Mr. Siddharth Chopra, Mr. Yatinder Garg",
+      "defendant": "Ms. Vidhatri Reoli; Mr. Jagdish Chandra, CGSC for D-DOT; Mr. Satya Ranjan Swain, CGSC for D-10 and 11; Mr. Ayush Hoonka for intervener"
+    },
+    "summary": "The matter was listed for 14.12.2026 but taken up on 15.12.2026 as 14.12.2026 was declared a holiday on the occasion of Martyrdom Day of Sri Guru Teg Bahadur Ji. The Hon'ble Judge was on leave, and the matter was adjourned to 10.02.2027.",
+    "confidence": {
+      "reliefGranted": "high",
+      "directions": "high",
+      "citations": "high"
+    },
+    "_extractedAt": "2026-12-16T09:05:14.514Z",
+    "_model": "deepseek-chat",
+    "_schema": "v1",
+    "_caseNo": "CS(COMM)/1083/2026",
+    "_orderDate": "2026-12-15"
   }
 }
