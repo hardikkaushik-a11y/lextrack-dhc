@@ -8642,5 +8642,29 @@
     "_schema": "v1",
     "_caseNo": "CS(COMM)/81/2026",
     "_orderDate": "2026-12-09"
+  },
+  "https://delhihighcourt.nic.in/app/showlogo/1797497157_a54498078bfab103_765_11862024.pdf/2026": {
+    "classification": "procedural",
+    "reliefGranted": null,
+    "costsAwarded": null,
+    "directions": [
+      "List the matter for the purpose fixed on 04.03.2027."
+    ],
+    "citations": [],
+    "counsel": {
+      "plaintiff": "Ms. Ishi Singh",
+      "defendant": "Ms. Nidhi Raman (CGSC) & Mr. Arnav Mittal for D-1/UOI; Mr. Yash Karunakaran & Ms. Nitya Nath for D-6; Mr. Abhishek K. Singh & Mr. Saksham Chaturvedi for D-7; Mr. Vaarish Sawlani & Ms. Rithika Mathur for D-8; Ms. Riya Mittal & Mr. Aditya Dash for D-9"
+    },
+    "summary": "The Joint Registrar (Judicial) noted that the learned Presiding Officer was on leave on 15.12.2026. The matter was adjourned and listed for the purpose fixed on 04.03.2027. No substantive relief or costs were awarded.",
+    "confidence": {
+      "reliefGranted": "high",
+      "directions": "high",
+      "citations": "high"
+    },
+    "_extractedAt": "2026-12-17T09:05:15.406Z",
+    "_model": "deepseek-chat",
+    "_schema": "v1",
+    "_caseNo": "CS(COMM)/1186/2024",
+    "_orderDate": "2026-12-15"
   }
 }
