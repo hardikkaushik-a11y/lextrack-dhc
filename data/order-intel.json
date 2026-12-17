@@ -8666,5 +8666,29 @@
     "_schema": "v1",
     "_caseNo": "CS(COMM)/1186/2024",
     "_orderDate": "2026-12-15"
+  },
+  "https://delhihighcourt.nic.in/app/showlogo/1797511426_d2ce3a4822416200_593_5822025.pdf/2026": {
+    "classification": "procedural",
+    "reliefGranted": null,
+    "costsAwarded": null,
+    "directions": [
+      "Matter re-notified for hearing on 02.04.2027."
+    ],
+    "citations": [],
+    "counsel": {
+      "plaintiff": "Ms. Disha Sharma, Ms. Ishi Singh and Mr. Akshay Matoo",
+      "defendant": null
+    },
+    "summary": "The Court adjourned the matter as it was already 4:30 PM with no time left for hearing. The suit and pending applications were re-notified for 02.04.2027. No substantive relief or directions were passed.",
+    "confidence": {
+      "reliefGranted": "high",
+      "directions": "high",
+      "citations": "high"
+    },
+    "_extractedAt": "2026-12-17T14:05:26.317Z",
+    "_model": "deepseek-chat",
+    "_schema": "v1",
+    "_caseNo": "CS(COMM)/582/2025",
+    "_orderDate": "2026-12-15"
   }
 }
