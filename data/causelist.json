@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-17T11:02:05Z",
+  "scraped_at": "2026-12-17T12:01:28Z",
   "for_dates": [
     "2026-12-17",
     "2026-12-18"
@@ -101,7 +101,7 @@
     {
       "file": "c_17122026.pdf",
       "date": "2026-12-17",
-      "error": "download: ('Connection broken: IncompleteRead(17298262 bytes read, 2770963 more expected)', IncompleteRead(17298262 bytes read, 2770963 more expected))"
+      "error": "download: ('Connection broken: IncompleteRead(1812678 bytes read, 18256547 more expected)', IncompleteRead(1812678 bytes read, 18256547 more expected))"
     }
   ],
   "entries": [
