@@ -1,18 +1,16 @@
 {
-  "scraped_at": "2026-12-17T01:01:42Z",
+  "scraped_at": "2026-12-17T02:01:48Z",
   "for_dates": [
     "2026-12-17",
     "2026-12-18"
   ],
   "tracked_cases": 24,
-  "matched_cases": 1,
+  "matched_cases": 0,
   "sources": [
     {
       "file": "combied_adv_list_18.12.2026.pdf",
       "date": "2026-12-18",
-      "matched": 1,
-      "regex_matches": 1,
-      "norm_matches": 0
+      "error": "download: ('Connection broken: IncompleteRead(4834496 bytes read, 746694 more expected)', IncompleteRead(4834496 bytes read, 746694 more expected))"
     },
     {
       "file": "deletion_note_17.12.2026.pdf",
@@ -85,19 +83,5 @@
       "norm_matches": 0
     }
   ],
-  "entries": [
-    {
-      "item": "12",
-      "court": "JR",
-      "judge": "EKTA GAUBA MANN (JR)",
-      "time": null,
-      "page": 299,
-      "context": "12       CS(COMM)-         STAR INDIA PVT LTD     SWATI AGARWAL,\n             331/2025          V/s DEVRAJ & ORS.      MAYANK MIKHAIL",
-      "caseNo": "CS(COMM)/331/2025",
-      "match_type": "case_no",
-      "matched_on": "CS(COMM)-         STAR INDIA PVT LTD     SWATI AGARWAL,\n             331/2025",
-      "date": "2026-12-18",
-      "source_pdf": "combied_adv_list_18.12.2026.pdf"
-    }
-  ]
+  "entries": []
 }
