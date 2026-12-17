@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-17T05:01:44Z",
+  "scraped_at": "2026-12-17T06:01:41Z",
   "for_dates": [
     "2026-12-17",
     "2026-12-18"
@@ -12,6 +12,13 @@
       "date": "2026-12-18",
       "matched": 1,
       "regex_matches": 1,
+      "norm_matches": 0
+    },
+    {
+      "file": "second_supplementary_list_for_17-12-2026_of_company_branch.pdf",
+      "date": "2026-12-17",
+      "matched": 0,
+      "regex_matches": 0,
       "norm_matches": 0
     },
     {
