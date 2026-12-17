@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-17T06:01:41Z",
+  "scraped_at": "2026-12-17T07:01:24Z",
   "for_dates": [
     "2026-12-17",
     "2026-12-18"
@@ -12,6 +12,13 @@
       "date": "2026-12-18",
       "matched": 1,
       "regex_matches": 1,
+      "norm_matches": 0
+    },
+    {
+      "file": "vk_sup_9_17.12.2026.pdf",
+      "date": "2026-12-17",
+      "matched": 0,
+      "regex_matches": 0,
       "norm_matches": 0
     },
     {
@@ -87,9 +94,7 @@
     {
       "file": "c_17122026.pdf",
       "date": "2026-12-17",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
+      "error": "download: ('Connection broken: IncompleteRead(2713766 bytes read, 17355459 more expected)', IncompleteRead(2713766 bytes read, 17355459 more expected))"
     }
   ],
   "entries": [
