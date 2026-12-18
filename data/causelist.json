@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-18T09:01:25Z",
+  "scraped_at": "2026-12-18T10:01:46Z",
   "for_dates": [
     "2026-12-18",
     "2026-12-19"
@@ -7,6 +7,13 @@
   "tracked_cases": 24,
   "matched_cases": 1,
   "sources": [
+    {
+      "file": "rohit_suppl_18.12.2026.pdf",
+      "date": "2026-12-18",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
     {
       "file": "vk_sup_18.12.2026_dfx.pdf",
       "date": "2026-12-18",
@@ -59,9 +66,7 @@
     {
       "file": "dh_fnl_18.12.pdf",
       "date": "2026-12-18",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
+      "error": "download: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     },
     {
       "file": "finals_18.12.2026.pdf",
@@ -87,7 +92,9 @@
     {
       "file": "combined_cause_list_18.12.2026_0.pdf",
       "date": "2026-12-18",
-      "error": "download: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "matched": 1,
+      "regex_matches": 1,
+      "norm_matches": 0
     },
     {
       "file": "combied_adv_list_18.12.2026.pdf",
@@ -103,13 +110,13 @@
       "court": "JR",
       "judge": "EKTA GAUBA MANN (JR)",
       "time": null,
-      "page": 299,
+      "page": 431,
       "context": "12       CS(COMM)-         STAR INDIA PVT LTD     SWATI AGARWAL,\n             331/2025          V/s DEVRAJ & ORS.      MAYANK MIKHAIL",
       "caseNo": "CS(COMM)/331/2025",
       "match_type": "case_no",
       "matched_on": "CS(COMM)-         STAR INDIA PVT LTD     SWATI AGARWAL,\n             331/2025",
       "date": "2026-12-18",
-      "source_pdf": "combied_adv_list_18.12.2026.pdf"
+      "source_pdf": "combined_cause_list_18.12.2026_0.pdf"
     }
   ]
 }
