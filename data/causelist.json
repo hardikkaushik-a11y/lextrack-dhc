@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-18T07:01:45Z",
+  "scraped_at": "2026-12-18T08:01:51Z",
   "for_dates": [
     "2026-12-18",
     "2026-12-19"
@@ -7,6 +7,20 @@
   "tracked_cases": 24,
   "matched_cases": 1,
   "sources": [
+    {
+      "file": "jr_court_trf_matter_for_18.12.26.pdf",
+      "date": "2026-12-18",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "vk_sup_18.12.2026_trf_matters.pdf",
+      "date": "2026-12-18",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
     {
       "file": "pla_18.12.2026.pdf",
       "date": "2026-12-18",
