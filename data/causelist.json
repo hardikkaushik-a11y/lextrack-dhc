@@ -1,19 +1,11 @@
 {
-  "scraped_at": "2026-12-19T09:01:07Z",
+  "scraped_at": "2026-12-19T10:02:15Z",
   "for_dates": [
     "2026-12-19",
     "2026-12-20"
   ],
   "tracked_cases": 24,
   "matched_cases": 0,
-  "sources": [
-    {
-      "file": "combined_cause_list_19.12.2026.pdf",
-      "date": "2026-12-19",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    }
-  ],
+  "sources": [],
   "entries": []
 }
