@@ -1,15 +1,78 @@
 {
-  "scraped_at": "2026-12-19T18:01:21Z",
+  "scraped_at": "2026-12-19T19:01:43Z",
   "for_dates": [
-    "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21"
   ],
   "tracked_cases": 24,
   "matched_cases": 0,
   "sources": [
     {
-      "file": "combined_cause_list_19.12.2026.pdf",
-      "date": "2026-12-19",
+      "file": "deletion_note_21.12.2026.pdf",
+      "date": "2026-12-21",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "dh_fnl_21.12.pdf",
+      "date": "2026-12-21",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "j_21122026.pdf",
+      "date": "2026-12-21",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "new_c_21122026.pdf",
+      "date": "2026-12-21",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "pla_21.12.2026.pdf",
+      "date": "2026-12-21",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "combined_targetted_21122026.pdf",
+      "date": "2026-12-21",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "c_21122026.pdf",
+      "date": "2026-12-21",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "rl21122026.pdf",
+      "date": "2026-12-21",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "finals_21.12.2026.pdf",
+      "date": "2026-12-21",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "combined_adv_list_21.12.2026.pdf",
+      "date": "2026-12-21",
       "matched": 0,
       "regex_matches": 0,
       "norm_matches": 0
