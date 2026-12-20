@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-20T05:01:34Z",
+  "scraped_at": "2026-12-20T06:01:36Z",
   "for_dates": [
     "2026-12-20",
     "2026-12-21"
@@ -59,7 +59,9 @@
     {
       "file": "c_21122026.pdf",
       "date": "2026-12-21",
-      "error": "download: ('Connection broken: IncompleteRead(10597422 bytes read, 8326704 more expected)', IncompleteRead(10597422 bytes read, 8326704 more expected))"
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
     },
     {
       "file": "rl21122026.pdf",
