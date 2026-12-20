@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-20T10:01:35Z",
+  "scraped_at": "2026-12-20T11:01:42Z",
   "for_dates": [
     "2026-12-20",
     "2026-12-21"
@@ -66,9 +66,7 @@
     {
       "file": "rl21122026.pdf",
       "date": "2026-12-21",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
+      "error": "download: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     },
     {
       "file": "finals_21.12.2026.pdf",
