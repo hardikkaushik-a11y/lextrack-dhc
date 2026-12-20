@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-20T03:01:39Z",
+  "scraped_at": "2026-12-20T04:01:56Z",
   "for_dates": [
     "2026-12-20",
     "2026-12-21"
@@ -7,6 +7,13 @@
   "tracked_cases": 24,
   "matched_cases": 0,
   "sources": [
+    {
+      "file": "jud_21122026.pdf",
+      "date": "2026-12-21",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
     {
       "file": "deletion_note_21.12.2026.pdf",
       "date": "2026-12-21",
