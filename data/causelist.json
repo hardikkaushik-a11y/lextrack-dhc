@@ -1,11 +1,11 @@
 {
-  "scraped_at": "2026-12-21T15:01:53Z",
+  "scraped_at": "2026-12-21T16:01:45Z",
   "for_dates": [
     "2026-12-21",
     "2026-12-22"
   ],
   "tracked_cases": 24,
-  "matched_cases": 1,
+  "matched_cases": 0,
   "sources": [
     {
       "file": "deletion_note_22122026.pdf",
@@ -66,9 +66,7 @@
     {
       "file": "c_22122026.pdf",
       "date": "2026-12-22",
-      "matched": 1,
-      "regex_matches": 1,
-      "norm_matches": 0
+      "error": "download: ('Connection broken: IncompleteRead(7053351 bytes read, 9665591 more expected)', IncompleteRead(7053351 bytes read, 9665591 more expected))"
     },
     {
       "file": "combined_advance_22122026.pdf",
@@ -113,19 +111,5 @@
       "norm_matches": 0
     }
   ],
-  "entries": [
-    {
-      "item": "18",
-      "court": "47",
-      "judge": "TUSHAR RAO GEDELA",
-      "time": null,
-      "page": 488,
-      "context": "In CS(COMM)-313/2026 LIMITED                  ARORA,",
-      "caseNo": "CS(COMM)/313/2026",
-      "match_type": "case_no",
-      "matched_on": "CS(COMM)-313/2026",
-      "date": "2026-12-22",
-      "source_pdf": "c_22122026.pdf"
-    }
-  ]
+  "entries": []
 }
