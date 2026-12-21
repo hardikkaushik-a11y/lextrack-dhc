@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-21T07:01:54Z",
+  "scraped_at": "2026-12-21T08:01:40Z",
   "for_dates": [
     "2026-12-21",
     "2026-12-22"
@@ -10,6 +10,20 @@
     {
       "file": "combined_advance_22122026.pdf",
       "date": "2026-12-22",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "vk_sup_14_21.12.2026.pdf",
+      "date": "2026-12-21",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "supp_c-83_21122026.pdf",
+      "date": "2026-12-21",
       "matched": 0,
       "regex_matches": 0,
       "norm_matches": 0
@@ -107,13 +121,6 @@
     },
     {
       "file": "finals_21.12.2026.pdf",
-      "date": "2026-12-21",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "combined_adv_list_21.12.2026.pdf",
       "date": "2026-12-21",
       "matched": 0,
       "regex_matches": 0,
