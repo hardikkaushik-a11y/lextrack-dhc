@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-21T08:01:40Z",
+  "scraped_at": "2026-12-21T09:01:32Z",
   "for_dates": [
     "2026-12-21",
     "2026-12-22"
@@ -108,19 +108,10 @@
     {
       "file": "c_21122026.pdf",
       "date": "2026-12-21",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
+      "error": "download: ('Connection broken: IncompleteRead(11481302 bytes read, 7442824 more expected)', IncompleteRead(11481302 bytes read, 7442824 more expected))"
     },
     {
       "file": "rl21122026.pdf",
-      "date": "2026-12-21",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "finals_21.12.2026.pdf",
       "date": "2026-12-21",
       "matched": 0,
       "regex_matches": 0,
