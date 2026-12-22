@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-22T13:01:44Z",
+  "scraped_at": "2026-12-22T14:02:15Z",
   "for_dates": [
     "2026-12-22",
     "2026-12-23"
@@ -7,6 +7,34 @@
   "tracked_cases": 24,
   "matched_cases": 0,
   "sources": [
+    {
+      "file": "deletion_note_23122026.pdf",
+      "date": "2026-12-23",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "finals_23.12.2026.pdf",
+      "date": "2026-12-23",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "vk_sup_fnl_23.12.26.pdf",
+      "date": "2026-12-23",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "combined_23.12.2026.pdf",
+      "date": "2026-12-23",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
     {
       "file": "combined_targetted_23.12.2026.pdf",
       "date": "2026-12-23",
@@ -43,6 +71,13 @@
       "norm_matches": 0
     },
     {
+      "file": "deletion_note_22122026_1.pdf",
+      "date": "2026-12-22",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
       "file": "deletion_note_22122026_0.pdf",
       "date": "2026-12-22",
       "matched": 0,
@@ -65,48 +100,6 @@
     },
     {
       "file": "deletion_note_22122026.pdf",
-      "date": "2026-12-22",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "new_jud_22122026.pdf",
-      "date": "2026-12-22",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "combined_targetted_22122026.pdf",
-      "date": "2026-12-22",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "pla_22.12.2026.pdf",
-      "date": "2026-12-22",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "finals_22.12.2026.pdf",
-      "date": "2026-12-22",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "again_c_22122026.pdf",
-      "date": "2026-12-22",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "new_c_22122026.pdf",
       "date": "2026-12-22",
       "matched": 0,
       "regex_matches": 0,
