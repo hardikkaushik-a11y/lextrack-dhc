@@ -8690,5 +8690,34 @@
     "_schema": "v1",
     "_caseNo": "CS(COMM)/582/2025",
     "_orderDate": "2026-12-15"
+  },
+  "https://delhihighcourt.nic.in/app/showlogo/1797928544_a3f446a29aff05c5_765_3312025.pdf/2026": {
+    "classification": "procedural",
+    "reliefGranted": "IA No. 18823/2025 allowed; proposed defendants 17-19 impleaded as defendants for infringing copyrighted content via rogue domains/URLs/UIs.",
+    "costsAwarded": null,
+    "directions": [
+      "List the matter for completion of pleadings on 31.03.2027.",
+      "Amended memo of parties be taken on record.",
+      "Reply filed by proposed defendant no. 24 to IA No. 964/2026 be taken on record; rejoinder, if any, be filed as per law.",
+      "Proposed defendants 17-19 are impleaded as defendants."
+    ],
+    "citations": [
+      "Order I Rule 10, Code of Civil Procedure"
+    ],
+    "counsel": {
+      "plaintiff": "Ms. Ishi Singh",
+      "defendant": "Mr. Jaskaran Singh (for proposed D-24); Mr. Manish Rawat (GP) for UOI"
+    },
+    "summary": "The Joint Registrar noted that the right of defendants 1, 2 and 4-15 to file written statements was already closed and pleadings qua defendant 3 are complete. IA No. 18823/2025 seeking impleadment of proposed defendants 17-19 (rogue domains/URLs/UIs infringing the plaintiff's copyrighted content) was allowed and they were impleaded. IA No. 964/2026 was partly addressed: reply of proposed defendant 24 taken on record, with counsel verbally seeking not to be impleaded as he had complied with the order dated 09.04.2025; matter listed for completion of pleadings on 31.03.2027.",
+    "confidence": {
+      "reliefGranted": "high",
+      "directions": "high",
+      "citations": "high"
+    },
+    "_extractedAt": "2026-12-22T09:05:22.976Z",
+    "_model": "deepseek-chat",
+    "_schema": "v1",
+    "_caseNo": "CS(COMM)/331/2025",
+    "_orderDate": "2026-12-18"
   }
 }
