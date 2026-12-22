@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-22T16:01:46Z",
+  "scraped_at": "2026-12-22T17:01:43Z",
   "for_dates": [
     "2026-12-22",
     "2026-12-23"
@@ -66,7 +66,7 @@
     {
       "file": "combined_cause_list_23.12.2026.pdf",
       "date": "2026-12-23",
-      "error": "download: ('Connection broken: IncompleteRead(11486935 bytes read, 4495847 more expected)', IncompleteRead(11486935 bytes read, 4495847 more expected))"
+      "error": "download: ('Connection broken: IncompleteRead(15137654 bytes read, 845128 more expected)', IncompleteRead(15137654 bytes read, 845128 more expected))"
     },
     {
       "file": "combined_advance_23122026.pdf",
