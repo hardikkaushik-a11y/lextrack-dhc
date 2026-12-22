@@ -1936,7 +1936,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-22T10:02:00.563Z",
+    "lastScraped": "2026-12-22T11:01:58.308Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -2440,7 +2440,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-22T10:02:08.034Z",
+    "lastScraped": "2026-12-22T11:02:05.915Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -2836,7 +2836,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-22T10:02:15.686Z",
+    "lastScraped": "2026-12-22T11:02:13.430Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -3223,7 +3223,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-22T10:02:23.304Z",
+    "lastScraped": "2026-12-22T11:02:21.013Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -3235,10 +3235,44 @@
     "status": "PENDING",
     "judge": null,
     "client": null,
-    "lastDate": "2026-12-07",
+    "lastDate": "2026-12-22",
     "nextDate": "2027-02-12",
     "notes": null,
     "timeline": [
+      {
+        "date": "2026-12-22",
+        "event": "Court Order",
+        "detail": "I.A. 35336/2026 (Order XXXIX Rule 4 CPC) 1. This is an application filed on behalf of the defendant no.32 under Order XXXIX Rule 4 read with Section 151 of the Code of Civil Proced…",
+        "orderLink": "https://delhihighcourt.nic.in/app/showlogo/1797935334_122d62abc09b8d6c_594_3132026.pdf/2026",
+        "orderText": "$~18 * IN THE HIGH COURT OF DELHI AT NEW DELHI # CNR No. DLHC010115042026 + CS(COMM) 313/2026 JIOSTAR INDIA PRIVATE LIMITED .....Plaintiff Through: Mr. Yatinder Garg, Mr. Siddharth Chopra, Mr. Priyansh Kohli, Mr. Manish Singh and Mr. Vinayak Trivedi, Advocates. versus HTTPS//DADDYLIVES.NL & ORS. .....Defendants Through: Mr. Akshay Shankar and Ms. Ayushi Jain, Advocates for D-8. Mr. Jaskaran Singh, and Mr. Ayush Hoonka, Advocates for D-12 and D677. Ms. Radhika Bishwajit Dubey, CGSC with Ms. Gurleen Kaur Waraich, and Ms. Shreya Rakhija, Advocates for D-28 and 29. Mr. Avish Sharma and Ms. Jyoti Chib, Advocates for D-32. CORAM: HON'BLE MR. JUSTICE TUSHAR RAO GEDELA O R D E R % 22.12.2026 I.A. 35336/2026 (Order XXXIX Rule 4 CPC) 1. This is an application filed on behalf of the defendant no.32 under Order XXXIX Rule 4 read with Section 151 of the Code of Civil Procedure, 1908 seeking modification of the orders dated 25.03.2026 and 31.07.2026. 2. Having regard to the prayers made, the said application can be considered by the Roster Bench. 3. List before the Roster Bench on 24.12.2026, subject to the orders of the This is a digitally signed order. The authenticity of the order can be re-verified from Delhi High Court Order Portal by scanning the QR code shown above. The Order is downloaded from the DHC Server on 22/12/2026 at 16:32:29 Hon’ble the Judge In-Charge (Original Side). TUSHAR RAO GEDELA, J DECEMBER 22, 2026 Sumit This is a digitally signed order. The authenticity of the order can be re-verified from Delhi High Court Order Portal by scanning the QR code shown above. The Order is downloaded from the DHC Server on 22/12/2026 at 16:32:29",
+        "intelligence": {
+          "classification": "procedural",
+          "reliefGranted": null,
+          "costsAwarded": null,
+          "directions": [
+            "List I.A. 35336/2026 before the Roster Bench on 24.12.2026, subject to orders of the Hon'ble Judge In-Charge (Original Side)."
+          ],
+          "citations": [
+            "Order XXXIX Rule 4, Code of Civil Procedure, 1908",
+            "Section 151, Code of Civil Procedure, 1908"
+          ],
+          "counsel": {
+            "plaintiff": "Mr. Yatinder Garg, Mr. Siddharth Chopra, Mr. Priyansh Kohli, Mr. Manish Singh and Mr. Vinayak Trivedi",
+            "defendant": "Mr. Akshay Shankar and Ms. Ayushi Jain (D-8); Mr. Jaskaran Singh and Mr. Ayush Hoonka (D-12 and D-677); Ms. Radhika Bishwajit Dubey, CGSC with Ms. Gurleen Kaur Waraich and Ms. Shreya Rakhija (D-28 and D-29); Mr. Avish Sharma and Ms. Jyoti Chib (D-32)"
+          },
+          "summary": "Defendant No. 32 filed an application under Order XXXIX Rule 4 CPC seeking modification of orders dated 25.03.2026 and 31.07.2026. The Court held that the application can be considered by the Roster Bench and listed it before the Roster Bench on 24.12.2026, subject to orders of the Judge In-Charge (Original Side).",
+          "confidence": {
+            "reliefGranted": "high",
+            "directions": "high",
+            "citations": "high"
+          },
+          "_extractedAt": "2026-12-22T11:04:59.397Z",
+          "_model": "deepseek-chat",
+          "_schema": "v1",
+          "_caseNo": "CS(COMM)/313/2026",
+          "_orderDate": "2026-12-22"
+        }
+      },
       {
         "date": "2026-12-07",
         "event": "Court Order",
@@ -3480,6 +3514,16 @@
     ],
     "additionalDates": [
       {
+        "date": "2026-12-24",
+        "before": "court",
+        "firstSeenAt": "2026-12-22T11:02:30.196Z",
+        "source": {
+          "kind": "order-pdf",
+          "orderDate": "2026-12-22",
+          "orderUrl": "https://delhihighcourt.nic.in/app/showlogo/1797935334_122d62abc09b8d6c_594_3132026.pdf/2026"
+        }
+      },
+      {
         "date": "2027-02-12",
         "before": "jr",
         "firstSeenAt": "2000-01-01T00:00:00Z",
@@ -3500,7 +3544,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-22T10:02:30.903Z",
+    "lastScraped": "2026-12-22T11:02:30.198Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -3826,7 +3870,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-22T10:02:38.431Z",
+    "lastScraped": "2026-12-22T11:02:38.110Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -4411,7 +4455,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-22T10:02:46.032Z",
+    "lastScraped": "2026-12-22T11:02:45.755Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -5447,7 +5491,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-22T10:02:54.043Z",
+    "lastScraped": "2026-12-22T11:02:53.346Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -5729,7 +5773,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-22T10:03:01.602Z",
+    "lastScraped": "2026-12-22T11:03:01.104Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -6224,7 +6268,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-22T10:03:09.314Z",
+    "lastScraped": "2026-12-22T11:03:08.760Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -6563,7 +6607,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-22T10:03:16.995Z",
+    "lastScraped": "2026-12-22T11:03:16.354Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -7417,7 +7461,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-22T10:03:24.614Z",
+    "lastScraped": "2026-12-22T11:03:23.926Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -8271,7 +8315,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-22T10:03:32.095Z",
+    "lastScraped": "2026-12-22T11:03:31.470Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -8633,7 +8677,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-22T10:03:39.714Z",
+    "lastScraped": "2026-12-22T11:03:38.985Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -9091,7 +9135,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-22T10:03:47.298Z",
+    "lastScraped": "2026-12-22T11:03:46.490Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -9400,7 +9444,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-22T10:03:54.970Z",
+    "lastScraped": "2026-12-22T11:03:54.061Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -10276,7 +10320,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-22T10:04:02.733Z",
+    "lastScraped": "2026-12-22T11:04:01.920Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -10467,7 +10511,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-22T10:04:10.443Z",
+    "lastScraped": "2026-12-22T11:04:09.370Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -11012,7 +11056,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-22T10:04:18.109Z",
+    "lastScraped": "2026-12-22T11:04:17.007Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -12021,7 +12065,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-22T10:04:26.079Z",
+    "lastScraped": "2026-12-22T11:04:24.761Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -12558,7 +12602,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-22T10:04:33.642Z",
+    "lastScraped": "2026-12-22T11:04:32.519Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -12780,7 +12824,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-22T10:04:41.357Z",
+    "lastScraped": "2026-12-22T11:04:40.233Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -12967,7 +13011,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-22T10:04:48.883Z",
+    "lastScraped": "2026-12-22T11:04:47.838Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -13152,7 +13196,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-22T10:04:56.577Z",
+    "lastScraped": "2026-12-22T11:04:55.540Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   }
 ]

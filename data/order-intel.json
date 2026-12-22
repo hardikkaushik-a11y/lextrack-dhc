@@ -8719,5 +8719,32 @@
     "_schema": "v1",
     "_caseNo": "CS(COMM)/331/2025",
     "_orderDate": "2026-12-18"
+  },
+  "https://delhihighcourt.nic.in/app/showlogo/1797935334_122d62abc09b8d6c_594_3132026.pdf/2026": {
+    "classification": "procedural",
+    "reliefGranted": null,
+    "costsAwarded": null,
+    "directions": [
+      "List I.A. 35336/2026 before the Roster Bench on 24.12.2026, subject to orders of the Hon'ble Judge In-Charge (Original Side)."
+    ],
+    "citations": [
+      "Order XXXIX Rule 4, Code of Civil Procedure, 1908",
+      "Section 151, Code of Civil Procedure, 1908"
+    ],
+    "counsel": {
+      "plaintiff": "Mr. Yatinder Garg, Mr. Siddharth Chopra, Mr. Priyansh Kohli, Mr. Manish Singh and Mr. Vinayak Trivedi",
+      "defendant": "Mr. Akshay Shankar and Ms. Ayushi Jain (D-8); Mr. Jaskaran Singh and Mr. Ayush Hoonka (D-12 and D-677); Ms. Radhika Bishwajit Dubey, CGSC with Ms. Gurleen Kaur Waraich and Ms. Shreya Rakhija (D-28 and D-29); Mr. Avish Sharma and Ms. Jyoti Chib (D-32)"
+    },
+    "summary": "Defendant No. 32 filed an application under Order XXXIX Rule 4 CPC seeking modification of orders dated 25.03.2026 and 31.07.2026. The Court held that the application can be considered by the Roster Bench and listed it before the Roster Bench on 24.12.2026, subject to orders of the Judge In-Charge (Original Side).",
+    "confidence": {
+      "reliefGranted": "high",
+      "directions": "high",
+      "citations": "high"
+    },
+    "_extractedAt": "2026-12-22T11:04:59.397Z",
+    "_model": "deepseek-chat",
+    "_schema": "v1",
+    "_caseNo": "CS(COMM)/313/2026",
+    "_orderDate": "2026-12-22"
   }
 }
