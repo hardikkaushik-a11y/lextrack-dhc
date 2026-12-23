@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-23T06:01:29Z",
+  "scraped_at": "2026-12-23T07:01:38Z",
   "for_dates": [
     "2026-12-23",
     "2026-12-24"
@@ -10,6 +10,13 @@
     {
       "file": "combined_advance_24122026.pdf",
       "date": "2026-12-24",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "transferred_suppl_for_23.12.2026.pdf",
+      "date": "2026-12-23",
       "matched": 0,
       "regex_matches": 0,
       "norm_matches": 0
@@ -80,7 +87,9 @@
     {
       "file": "combined_cause_list_23.12.2026.pdf",
       "date": "2026-12-23",
-      "error": "download: ('Connection broken: IncompleteRead(8076391 bytes read, 7906391 more expected)', IncompleteRead(8076391 bytes read, 7906391 more expected))"
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
     },
     {
       "file": "combined_advance_23122026.pdf",
