@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-23T13:01:18Z",
+  "scraped_at": "2026-12-23T14:01:40Z",
   "for_dates": [
     "2026-12-23",
     "2026-12-24"
@@ -7,6 +7,39 @@
   "tracked_cases": 24,
   "matched_cases": 0,
   "sources": [
+    {
+      "file": "deletion_note_24122026.pdf",
+      "date": "2026-12-24",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "final_supplementary_list_24.12.2026.pdf",
+      "date": "2026-12-24",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "j_24122026.pdf",
+      "date": "2026-12-24",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "new_c_24122026.pdf",
+      "date": "2026-12-24",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "c_24122026.pdf",
+      "date": "2026-12-24",
+      "error": "download: ('Connection broken: IncompleteRead(7746823 bytes read, 7677263 more expected)', IncompleteRead(7746823 bytes read, 7677263 more expected))"
+    },
     {
       "file": "rl24122026.pdf",
       "date": "2026-12-24",
@@ -79,20 +112,6 @@
     },
     {
       "file": "date_fixed_for_23.12.2026.pdf",
-      "date": "2026-12-23",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "deletion_note_23122026-1.pdf",
-      "date": "2026-12-23",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "deletion_note_23122026.pdf",
       "date": "2026-12-23",
       "matched": 0,
       "regex_matches": 0,
