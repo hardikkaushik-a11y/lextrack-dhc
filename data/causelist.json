@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-23T07:01:38Z",
+  "scraped_at": "2026-12-23T08:01:25Z",
   "for_dates": [
     "2026-12-23",
     "2026-12-24"
@@ -10,6 +10,20 @@
     {
       "file": "combined_advance_24122026.pdf",
       "date": "2026-12-24",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "vk_sup_12_23.12.2026.pdf",
+      "date": "2026-12-23",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "suppl_23.12.2026.pdf",
+      "date": "2026-12-23",
       "matched": 0,
       "regex_matches": 0,
       "norm_matches": 0
@@ -72,27 +86,6 @@
     },
     {
       "file": "combined_sup_1_23.12.2026.pdf",
-      "date": "2026-12-23",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "rl23122026.pdf",
-      "date": "2026-12-23",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "combined_cause_list_23.12.2026.pdf",
-      "date": "2026-12-23",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "combined_advance_23122026.pdf",
       "date": "2026-12-23",
       "matched": 0,
       "regex_matches": 0,
