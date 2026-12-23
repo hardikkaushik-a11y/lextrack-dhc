@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-23T12:01:14Z",
+  "scraped_at": "2026-12-23T13:01:18Z",
   "for_dates": [
     "2026-12-23",
     "2026-12-24"
@@ -7,6 +7,34 @@
   "tracked_cases": 24,
   "matched_cases": 0,
   "sources": [
+    {
+      "file": "rl24122026.pdf",
+      "date": "2026-12-24",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "combined_targetted_24122026.pdf",
+      "date": "2026-12-24",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "pla_24.12.2026.pdf",
+      "date": "2026-12-24",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "finals_24.12.2026.pdf",
+      "date": "2026-12-24",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
     {
       "file": "combined_advance_24122026.pdf",
       "date": "2026-12-24",
@@ -65,27 +93,6 @@
     },
     {
       "file": "deletion_note_23122026.pdf",
-      "date": "2026-12-23",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "finals_23.12.2026.pdf",
-      "date": "2026-12-23",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "vk_sup_fnl_23.12.26.pdf",
-      "date": "2026-12-23",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "combined_23.12.2026.pdf",
       "date": "2026-12-23",
       "matched": 0,
       "regex_matches": 0,
