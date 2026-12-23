@@ -1,8 +1,8 @@
 {
-  "scraped_at": "2026-12-23T18:01:35Z",
+  "scraped_at": "2026-12-23T19:01:38Z",
   "for_dates": [
-    "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
   ],
   "tracked_cases": 24,
   "matched_cases": 2,
@@ -80,48 +80,6 @@
     {
       "file": "combined_advance_24122026.pdf",
       "date": "2026-12-24",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "c-217_for_23.12.2026.pdf",
-      "date": "2026-12-23",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "vk_sup_13_23.12.2026.pdf",
-      "date": "2026-12-23",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "vk_sup_12_23.12.2026.pdf",
-      "date": "2026-12-23",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "suppl_23.12.2026.pdf",
-      "date": "2026-12-23",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "transferred_suppl_for_23.12.2026.pdf",
-      "date": "2026-12-23",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "date_fixed_for_23.12.2026.pdf",
-      "date": "2026-12-23",
       "matched": 0,
       "regex_matches": 0,
       "norm_matches": 0
