@@ -1,12 +1,19 @@
 {
-  "scraped_at": "2026-12-23T14:01:40Z",
+  "scraped_at": "2026-12-23T15:02:14Z",
   "for_dates": [
     "2026-12-23",
     "2026-12-24"
   ],
   "tracked_cases": 24,
-  "matched_cases": 0,
+  "matched_cases": 2,
   "sources": [
+    {
+      "file": "pronouncement_for_24.12.2026.pdf",
+      "date": "2026-12-24",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
     {
       "file": "deletion_note_24122026.pdf",
       "date": "2026-12-24",
@@ -38,7 +45,9 @@
     {
       "file": "c_24122026.pdf",
       "date": "2026-12-24",
-      "error": "download: ('Connection broken: IncompleteRead(7746823 bytes read, 7677263 more expected)', IncompleteRead(7746823 bytes read, 7677263 more expected))"
+      "matched": 2,
+      "regex_matches": 2,
+      "norm_matches": 0
     },
     {
       "file": "rl24122026.pdf",
@@ -118,5 +127,32 @@
       "norm_matches": 0
     }
   ],
-  "entries": []
+  "entries": [
+    {
+      "item": "17",
+      "court": "50",
+      "judge": "VIKAS MAHAJAN",
+      "time": null,
+      "page": 296,
+      "context": "In CS(COMM)- LIMITED                     ARORA, ANINDITA\n        313/2026        V/s HTTPS//DADDYLIVES.NL MITRA, BINSY",
+      "caseNo": "CS(COMM)/313/2026",
+      "match_type": "case_no",
+      "matched_on": "CS(COMM)- LIMITED                     ARORA, ANINDITA\n        313/2026",
+      "date": "2026-12-24",
+      "source_pdf": "c_24122026.pdf"
+    },
+    {
+      "item": "12",
+      "court": "JR",
+      "judge": "SWATI KATIYAR (JR)",
+      "time": null,
+      "page": 322,
+      "context": "In CS(COMM)-      LIMITED                 SHASHANK\n             756/2025          V/s HTTPS//IPTVWORLD.IN MISHRA, VARUN",
+      "caseNo": "CS(COMM)/756/2025",
+      "match_type": "case_no",
+      "matched_on": "CS(COMM)-      LIMITED                 SHASHANK\n             756/2025",
+      "date": "2026-12-24",
+      "source_pdf": "c_24122026.pdf"
+    }
+  ]
 }
