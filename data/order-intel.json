@@ -8746,5 +8746,32 @@
     "_schema": "v1",
     "_caseNo": "CS(COMM)/313/2026",
     "_orderDate": "2026-12-22"
+  },
+  "https://delhihighcourt.nic.in/app/showlogo/1798096343_b20b59c42c5b95c2_762_7562025.pdf/2026": {
+    "classification": "procedural",
+    "reliefGranted": null,
+    "costsAwarded": null,
+    "directions": [
+      "Issue notice on I.A. 35889/2026 filed by defendant no. 7 seeking deletion of NPCI from the array of parties.",
+      "Plaintiff to file reply, if any, within three weeks with advance copy to defendant no. 7.",
+      "Defendant no. 7 may file rejoinder, if any, within a further two weeks.",
+      "Matter listed for completion of pleadings on 29.01.2027."
+    ],
+    "citations": [],
+    "counsel": {
+      "plaintiff": "Ms. Shudhata Sudhir",
+      "defendant": "Mr. Mayank Mikhail Mukherjee, Mr. Sarthak Tripathi (for D-7); Ms. Khushbu (for D-71)"
+    },
+    "summary": "Defendant no. 7 (National Payments Corporation of India) filed a fresh application seeking its deletion from the array of parties. The Joint Registrar issued notice, permitted the plaintiff time to file a reply and the applicant to file a rejoinder, and listed the matter for completion of pleadings on 29.01.2027.",
+    "confidence": {
+      "reliefGranted": "high",
+      "directions": "high",
+      "citations": "high"
+    },
+    "_extractedAt": "2026-12-24T08:05:07.272Z",
+    "_model": "deepseek-chat",
+    "_schema": "v1",
+    "_caseNo": "CS(COMM)/756/2025",
+    "_orderDate": "2026-12-24"
   }
 }
