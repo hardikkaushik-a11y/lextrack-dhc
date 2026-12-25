@@ -8773,5 +8773,35 @@
     "_schema": "v1",
     "_caseNo": "CS(COMM)/756/2025",
     "_orderDate": "2026-12-24"
+  },
+  "https://delhihighcourt.nic.in/app/showlogo/1798187224_a8d5559e24312e48_593_3132026.pdf/2026": {
+    "classification": "procedural",
+    "reliefGranted": null,
+    "costsAwarded": null,
+    "directions": [
+      "Issue notice on I.A. 35336/2026 (by defendant no.32 seeking modification of orders dated 25.03.2026 and 31.07.2026); counsel for defendant nos. 8, 28 and 29 accept notice.",
+      "Reply to be filed within two weeks.",
+      "Rejoinder to be filed before the next date.",
+      "Re-notify the matter on 20.01.2027."
+    ],
+    "citations": [
+      "Order XXXIX Rule 4, Code of Civil Procedure",
+      "Section 151, Code of Civil Procedure"
+    ],
+    "counsel": {
+      "plaintiff": "Mr. Sidharth Chopra, Mr. Yatinder Garg, Mr. Priyansh Kohli and Mr. Manish Singh",
+      "defendant": "Ms. Radhika Bishwajit Dubey (CGSC) with Ms. Gurleen Kaur Waraich, Mr. Amulya Dev Mishra, Mr. Saksham Sharma and Ms. Shreya Rakheja for D-28 and D-29; Ms. Binsy Susan, Mr. Akshay Sharma, Mr. Akshay Shankar, Mr. Ayush Jain and Mr. Jaskaran Singh for D-8; Mr. Avish Sharma and Ms. Mehak Thappa for D-32"
+    },
+    "summary": "The Court took up I.A. 35336/2026 filed by defendant no.32 seeking modification of orders dated 25.03.2026 and 31.07.2026 under para 23(g) of the order dated 25.03.2026 read with Order XXXIX Rule 4 and Section 151 CPC. Notice was issued and accepted by counsel for defendant nos. 8, 28 and 29, with reply and rejoinder directed to be filed and the matter re-notified on 20.01.2027.",
+    "confidence": {
+      "reliefGranted": "high",
+      "directions": "high",
+      "citations": "high"
+    },
+    "_extractedAt": "2026-12-25T09:04:24.199Z",
+    "_model": "deepseek-chat",
+    "_schema": "v1",
+    "_caseNo": "CS(COMM)/313/2026",
+    "_orderDate": "2026-12-24"
   }
 }

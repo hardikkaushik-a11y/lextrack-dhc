@@ -1936,7 +1936,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-25T08:01:26.850Z",
+    "lastScraped": "2026-12-25T09:01:17.873Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -2440,7 +2440,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-25T08:01:34.358Z",
+    "lastScraped": "2026-12-25T09:01:25.730Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -2836,7 +2836,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-25T08:01:41.906Z",
+    "lastScraped": "2026-12-25T09:01:33.530Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -3223,7 +3223,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-25T08:01:49.397Z",
+    "lastScraped": "2026-12-25T09:01:41.335Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -3235,10 +3235,47 @@
     "status": "PENDING",
     "judge": null,
     "client": null,
-    "lastDate": "2026-12-22",
+    "lastDate": "2026-12-24",
     "nextDate": "2027-03-16",
     "notes": null,
     "timeline": [
+      {
+        "date": "2026-12-24",
+        "event": "Court Order",
+        "detail": "I.A. 35336/2026 (by defendant no.32 under para 23 (g) of order dated 25.03.2026 read with Order XXXIX Rule 4 and Section 151 CPC seeking modification of orders dated 25.03.2026 and…",
+        "orderLink": "https://delhihighcourt.nic.in/app/showlogo/1798187224_a8d5559e24312e48_593_3132026.pdf/2026",
+        "orderText": "$~17 *IN THE HIGH COURT OF DELHI AT NEW DELHI #CNR No. DLHC010115042026 +CS(COMM) 313/2026 JIOSTAR INDIA PRIVATE LIMITED.....Plaintiff Through:Mr. Sidharth Chopra, Mr. Yatinder Garg, Mr. Priyansh Kohli and Mr. Manish Singh, Advs. versus HTTPS//DADDYLIVES.NL & ORS......Defendants Through:Ms. Radhika Bishwajit Dubey, CGSC with Ms. Gurleen Kaur Waraich, Mr. Amulya Dev Mishra, Mr. Saksham Sharma and Ms. Shreya Rakheja, Advs. for D-28 and D-29. Ms. Binsy Susan, Mr. Akshay Sharma, Mr. Akshay Shankar, Mr. Ayush Jain and Mr. Jaskaran Singh, Advs. for D- 8. Mr. Avish Sharma and Ms. Mehak Thappa, Advs. for D-32. CORAM: HON'BLE MR. JUSTICE VIKAS MAHAJAN O R D E R %24.12.2026 I.A. 35336/2026 (by defendant no.32 under para 23 (g) of order dated 25.03.2026 read with Order XXXIX Rule 4 and Section 151 CPC seeking modification of orders dated 25.03.2026 and 31.07.2026) 1.Issue notice. Ms. Binsy Susan, learned counsel appearing on behalf of defendant no.8 accepts notice. 2.Ms. Radhika Bishwajit, learned CGSC appearing on behalf of This is a digitally signed order. The authenticity of the order can be re-verified from Delhi High Court Order Portal by scanning the QR code shown above. The Order is downloaded from the DHC Server on 25/12/2026 at 14:31:50 defendant nos. 28 and 29 accepts notice. 3.Let reply be filed within a period of two weeks. 4.Rejoinder thereto, be filed before the next date. 5.Re-notify on 20.01.2027. VIKAS MAHAJAN, J DECEMBER 24, 2026 nsa This is a digitally signed order. The authenticity of the order can be re-verified from Delhi High Court Order Portal by scanning the QR code shown above. The Order is downloaded from the DHC Server on 25/12/2026 at 14:31:50",
+        "intelligence": {
+          "classification": "procedural",
+          "reliefGranted": null,
+          "costsAwarded": null,
+          "directions": [
+            "Issue notice on I.A. 35336/2026 (by defendant no.32 seeking modification of orders dated 25.03.2026 and 31.07.2026); counsel for defendant nos. 8, 28 and 29 accept notice.",
+            "Reply to be filed within two weeks.",
+            "Rejoinder to be filed before the next date.",
+            "Re-notify the matter on 20.01.2027."
+          ],
+          "citations": [
+            "Order XXXIX Rule 4, Code of Civil Procedure",
+            "Section 151, Code of Civil Procedure"
+          ],
+          "counsel": {
+            "plaintiff": "Mr. Sidharth Chopra, Mr. Yatinder Garg, Mr. Priyansh Kohli and Mr. Manish Singh",
+            "defendant": "Ms. Radhika Bishwajit Dubey (CGSC) with Ms. Gurleen Kaur Waraich, Mr. Amulya Dev Mishra, Mr. Saksham Sharma and Ms. Shreya Rakheja for D-28 and D-29; Ms. Binsy Susan, Mr. Akshay Sharma, Mr. Akshay Shankar, Mr. Ayush Jain and Mr. Jaskaran Singh for D-8; Mr. Avish Sharma and Ms. Mehak Thappa for D-32"
+          },
+          "summary": "The Court took up I.A. 35336/2026 filed by defendant no.32 seeking modification of orders dated 25.03.2026 and 31.07.2026 under para 23(g) of the order dated 25.03.2026 read with Order XXXIX Rule 4 and Section 151 CPC. Notice was issued and accepted by counsel for defendant nos. 8, 28 and 29, with reply and rejoinder directed to be filed and the matter re-notified on 20.01.2027.",
+          "confidence": {
+            "reliefGranted": "high",
+            "directions": "high",
+            "citations": "high"
+          },
+          "_extractedAt": "2026-12-25T09:04:24.199Z",
+          "_model": "deepseek-chat",
+          "_schema": "v1",
+          "_caseNo": "CS(COMM)/313/2026",
+          "_orderDate": "2026-12-24"
+        }
+      },
       {
         "date": "2026-12-22",
         "event": "Court Order",
@@ -3514,6 +3551,16 @@
     ],
     "additionalDates": [
       {
+        "date": "2027-01-20",
+        "before": "jr",
+        "firstSeenAt": "2026-12-25T09:01:50.358Z",
+        "source": {
+          "kind": "order-pdf",
+          "orderDate": "2026-12-24",
+          "orderUrl": "https://delhihighcourt.nic.in/app/showlogo/1798187224_a8d5559e24312e48_593_3132026.pdf/2026"
+        }
+      },
+      {
         "date": "2027-02-12",
         "before": "jr",
         "firstSeenAt": "2000-01-01T00:00:00Z",
@@ -3534,7 +3581,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-25T08:01:56.944Z",
+    "lastScraped": "2026-12-25T09:01:50.360Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -3860,7 +3907,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-25T08:02:04.520Z",
+    "lastScraped": "2026-12-25T09:01:58.466Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -4479,7 +4526,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-25T08:02:11.860Z",
+    "lastScraped": "2026-12-25T09:02:06.021Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -5515,7 +5562,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-25T08:02:19.424Z",
+    "lastScraped": "2026-12-25T09:02:13.867Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -5797,7 +5844,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-25T08:02:26.925Z",
+    "lastScraped": "2026-12-25T09:02:21.663Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -6292,7 +6339,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-25T08:02:34.436Z",
+    "lastScraped": "2026-12-25T09:02:29.545Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -6631,7 +6678,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-25T08:02:42.073Z",
+    "lastScraped": "2026-12-25T09:02:37.177Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -7485,7 +7532,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-25T08:02:49.671Z",
+    "lastScraped": "2026-12-25T09:02:44.902Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -8339,7 +8386,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-25T08:02:57.152Z",
+    "lastScraped": "2026-12-25T09:02:52.865Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -8701,7 +8748,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-25T08:03:04.734Z",
+    "lastScraped": "2026-12-25T09:03:00.516Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -9159,7 +9206,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-25T08:03:12.341Z",
+    "lastScraped": "2026-12-25T09:03:08.551Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -9468,7 +9515,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-25T08:03:19.972Z",
+    "lastScraped": "2026-12-25T09:03:16.193Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -10344,7 +10391,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-25T08:03:27.585Z",
+    "lastScraped": "2026-12-25T09:03:24.272Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -10535,7 +10582,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-25T08:03:35.066Z",
+    "lastScraped": "2026-12-25T09:03:32.181Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -11080,7 +11127,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-25T08:03:42.600Z",
+    "lastScraped": "2026-12-25T09:03:39.811Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -12089,7 +12136,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-25T08:03:50.286Z",
+    "lastScraped": "2026-12-25T09:03:47.661Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -12626,7 +12673,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-25T08:03:57.817Z",
+    "lastScraped": "2026-12-25T09:03:55.408Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -12848,7 +12895,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-25T08:04:05.492Z",
+    "lastScraped": "2026-12-25T09:04:03.200Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -13035,7 +13082,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-25T08:04:12.984Z",
+    "lastScraped": "2026-12-25T09:04:11.140Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -13220,7 +13267,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-25T08:04:20.500Z",
+    "lastScraped": "2026-12-25T09:04:18.875Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   }
 ]
