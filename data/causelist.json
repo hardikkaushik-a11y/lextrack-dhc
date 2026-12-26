@@ -1,19 +1,11 @@
 {
-  "scraped_at": "2026-12-26T11:01:12Z",
+  "scraped_at": "2026-12-26T12:02:44Z",
   "for_dates": [
     "2026-12-26",
     "2026-12-27"
   ],
   "tracked_cases": 24,
   "matched_cases": 0,
-  "sources": [
-    {
-      "file": "suppl_26.12.2026.pdf",
-      "date": "2026-12-26",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    }
-  ],
+  "sources": [],
   "entries": []
 }
