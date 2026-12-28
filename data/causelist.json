@@ -1,8 +1,8 @@
 {
-  "scraped_at": "2026-12-28T18:01:20Z",
+  "scraped_at": "2026-12-28T19:01:06Z",
   "for_dates": [
-    "2026-12-28",
-    "2026-12-29"
+    "2026-12-29",
+    "2026-12-30"
   ],
   "tracked_cases": 24,
   "matched_cases": 0,
@@ -17,34 +17,6 @@
     {
       "file": "29122026m.pdf",
       "date": "2026-12-29",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "sup-2_for_today_28.12.pdf",
-      "date": "2026-12-28",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "sup_for_today_28.12.pdf",
-      "date": "2026-12-28",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "mediation_28122026m.pdf",
-      "date": "2026-12-28",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "c_28122026.pdf",
-      "date": "2026-12-28",
       "matched": 0,
       "regex_matches": 0,
       "norm_matches": 0
