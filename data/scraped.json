@@ -1936,7 +1936,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-28T01:01:23.623Z",
+    "lastScraped": "2026-12-28T02:01:52.459Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -2440,7 +2440,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-28T01:01:31.196Z",
+    "lastScraped": "2026-12-28T02:01:59.883Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -2836,7 +2836,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-28T01:01:38.778Z",
+    "lastScraped": "2026-12-28T02:02:07.383Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -3223,7 +3223,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-28T01:01:46.272Z",
+    "lastScraped": "2026-12-28T02:02:14.838Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -3581,7 +3581,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-28T01:01:53.710Z",
+    "lastScraped": "2026-12-28T02:02:22.302Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -3907,7 +3907,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-28T01:02:01.232Z",
+    "lastScraped": "2026-12-28T02:02:29.737Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -4526,7 +4526,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-28T01:02:08.712Z",
+    "lastScraped": "2026-12-28T02:02:37.149Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -5562,7 +5562,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-28T01:02:16.282Z",
+    "lastScraped": "2026-12-28T02:02:44.756Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -5844,7 +5844,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-28T01:02:23.676Z",
+    "lastScraped": "2026-12-28T02:02:52.119Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -6339,7 +6339,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-28T01:02:31.163Z",
+    "lastScraped": "2026-12-28T02:02:59.582Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -6678,7 +6678,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-28T01:02:38.759Z",
+    "lastScraped": "2026-12-28T02:03:07.164Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -7532,7 +7532,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-28T01:02:46.402Z",
+    "lastScraped": "2026-12-28T02:03:15.200Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -8386,7 +8386,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-28T01:02:53.824Z",
+    "lastScraped": "2026-12-28T02:03:23.147Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -8748,7 +8748,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-28T01:03:01.357Z",
+    "lastScraped": "2026-12-28T02:03:37.783Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -9135,7 +9135,18 @@
         }
       }
     ],
-    "additionalDates": [],
+    "additionalDates": [
+      {
+        "date": "2027-01-15",
+        "before": "jr",
+        "firstSeenAt": "2026-12-28T02:03:46.160Z",
+        "source": {
+          "kind": "order-pdf",
+          "orderDate": "2026-10-08",
+          "orderUrl": "https://delhihighcourt.nic.in/app/showlogo/1791469758_60b36d8ac41d9370_593_12102025.pdf/2026"
+        }
+      }
+    ],
     "tasks": [],
     "docs": [
       {
@@ -9195,7 +9206,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-28T01:03:28.538Z",
+    "lastScraped": "2026-12-28T02:03:46.166Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -9504,7 +9515,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-28T01:03:36.357Z",
+    "lastScraped": "2026-12-28T02:03:54.962Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -10380,7 +10391,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-28T01:03:44.007Z",
+    "lastScraped": "2026-12-28T02:04:03.788Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -10571,7 +10582,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-28T01:03:51.454Z",
+    "lastScraped": "2026-12-28T02:04:11.960Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -11116,7 +11127,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-28T01:03:58.952Z",
+    "lastScraped": "2026-12-28T02:04:20.310Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -12125,7 +12136,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-28T01:04:06.584Z",
+    "lastScraped": "2026-12-28T02:04:28.680Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -12662,7 +12673,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-28T01:04:14.348Z",
+    "lastScraped": "2026-12-28T02:04:37.114Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -12884,7 +12895,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-28T01:04:21.972Z",
+    "lastScraped": "2026-12-28T02:04:45.844Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -13071,7 +13082,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-28T01:04:29.585Z",
+    "lastScraped": "2026-12-28T02:04:54.271Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -13256,7 +13267,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-28T01:04:37.084Z",
+    "lastScraped": "2026-12-28T02:05:03.082Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   }
 ]
