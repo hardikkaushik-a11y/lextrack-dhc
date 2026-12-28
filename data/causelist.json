@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-28T09:01:09Z",
+  "scraped_at": "2026-12-28T10:01:42Z",
   "for_dates": [
     "2026-12-28",
     "2026-12-29"
@@ -7,6 +7,20 @@
   "tracked_cases": 24,
   "matched_cases": 0,
   "sources": [
+    {
+      "file": "sup-2_for_today_28.12.pdf",
+      "date": "2026-12-28",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "sup_for_today_28.12.pdf",
+      "date": "2026-12-28",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
     {
       "file": "mediation_28122026m.pdf",
       "date": "2026-12-28",
