@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-30T12:01:25Z",
+  "scraped_at": "2026-12-30T13:01:10Z",
   "for_dates": [
     "2026-12-30",
     "2026-12-31"
@@ -7,6 +7,13 @@
   "tracked_cases": 24,
   "matched_cases": 0,
   "sources": [
+    {
+      "file": "combined_list_for_31.12.2026.pdf",
+      "date": "2026-12-31",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
     {
       "file": "sup_hmj_aditi_choudhary_30.12.2026.pdf",
       "date": "2026-12-30",
