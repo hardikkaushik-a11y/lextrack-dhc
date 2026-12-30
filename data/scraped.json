@@ -1936,21 +1936,73 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-30T18:01:52.650Z",
+    "lastScraped": "2026-12-30T19:01:28.027Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
-    "id": "m_CSCOMM_331_2025",
     "caseNo": "CS(COMM)/331/2025",
-    "title": "STAR INDIA PVT LTD VS. DEVRAJ & ORS.Advocate: RIMJHIM TIWARI",
-    "type": "copyright",
-    "stage": "filed",
-    "status": "PENDING",
-    "judge": null,
-    "client": null,
+    "error": "No results found on DHC after 3 attempts",
+    "lastScraped": "2026-12-30T19:02:12.263Z",
+    "tasks": [],
+    "docs": [
+      {
+        "name": "Order_2026-04-24.pdf",
+        "type": "Court Order",
+        "date": "2026-04-24",
+        "url": "https://delhihighcourt.nic.in/app/showlogo/1777109698_725df6e883f5e661_739_3312025.pdf/2026",
+        "size": "—"
+      },
+      {
+        "name": "Order_2026-01-15.pdf",
+        "type": "Court Order",
+        "date": "2026-01-15",
+        "url": "https://delhihighcourt.nic.in/app/showlogo/1768640341_672bdd7c71ef7f44_739_3312025.pdf/2026",
+        "size": "—"
+      },
+      {
+        "name": "Order_2025-10-13.pdf",
+        "type": "Court Order",
+        "date": "2025-10-13",
+        "url": "https://delhihighcourt.nic.in/app/showlogo/1760440253_7e5493dc24314665_739_3312025.pdf/2025",
+        "size": "—"
+      },
+      {
+        "name": "Order_2025-08-26.pdf",
+        "type": "Court Order",
+        "date": "2025-08-26",
+        "url": "https://delhihighcourt.nic.in/app/showlogo/1756469230_da2ee0a694fd45c9_589_3312025.pdf/2025",
+        "size": "—"
+      },
+      {
+        "name": "Order_2025-08-25.pdf",
+        "type": "Court Order",
+        "date": "2025-08-25",
+        "url": "https://delhihighcourt.nic.in/app/showlogo/1756116549_0ad4982970dd5233_745_3312025.pdf/2025",
+        "size": "—"
+      },
+      {
+        "name": "Order_2025-08-04.pdf",
+        "type": "Court Order",
+        "date": "2025-08-04",
+        "url": "https://delhihighcourt.nic.in/app/showlogo/1754989628_adb021118a8cc84c_739_3312025.pdf/2025",
+        "size": "—"
+      },
+      {
+        "name": "Order_2025-07-23.pdf",
+        "type": "Court Order",
+        "date": "2025-07-23",
+        "url": "https://delhihighcourt.nic.in/app/showlogo/1753507554_21962bddf156a392_739_3312025.pdf/2025",
+        "size": "—"
+      },
+      {
+        "name": "Order_2025-04-09.pdf",
+        "type": "Court Order",
+        "date": "2025-04-09",
+        "url": "https://delhihighcourt.nic.in/app/showlogo/590756001744358134903_90736_3312025.pdf/2025",
+        "size": "—"
+      }
+    ],
     "lastDate": "2026-12-18",
-    "nextDate": "2027-03-31",
-    "notes": null,
     "timeline": [
       {
         "date": "2026-12-18",
@@ -2368,93 +2420,51 @@
           "_orderDate": "2025-04-09"
         }
       }
-    ],
-    "additionalDates": [
-      {
-        "date": "2027-03-31",
-        "before": "jr",
-        "firstSeenAt": "2026-12-22T09:02:34.893Z",
-        "source": {
-          "kind": "order-pdf",
-          "orderDate": "2026-12-18",
-          "orderUrl": "https://delhihighcourt.nic.in/app/showlogo/1797928544_a3f446a29aff05c5_765_3312025.pdf/2026"
-        }
-      }
-    ],
+    ]
+  },
+  {
+    "caseNo": "CS(COMM)/89/2026",
+    "error": "No results found on DHC after 3 attempts",
+    "lastScraped": "2026-12-30T19:02:35.412Z",
     "tasks": [],
     "docs": [
       {
-        "name": "Order_2026-04-24.pdf",
+        "name": "Order_2026-04-15.pdf",
         "type": "Court Order",
-        "date": "2026-04-24",
-        "url": "https://delhihighcourt.nic.in/app/showlogo/1777109698_725df6e883f5e661_739_3312025.pdf/2026",
+        "date": "2026-04-15",
+        "url": "https://delhihighcourt.nic.in/app/showlogo/1776254527_6de41538cdc0a3b4_762_892026.pdf/2026",
         "size": "—"
       },
       {
-        "name": "Order_2026-01-15.pdf",
+        "name": "Order_2026-04-07.pdf",
         "type": "Court Order",
-        "date": "2026-01-15",
-        "url": "https://delhihighcourt.nic.in/app/showlogo/1768640341_672bdd7c71ef7f44_739_3312025.pdf/2026",
+        "date": "2026-04-07",
+        "url": "https://delhihighcourt.nic.in/app/showlogo/1775634308_0d68abf4658d5dd3_jis_892026.pdf/2026",
         "size": "—"
       },
       {
-        "name": "Order_2025-10-13.pdf",
+        "name": "Order_2026-03-24.pdf",
         "type": "Court Order",
-        "date": "2025-10-13",
-        "url": "https://delhihighcourt.nic.in/app/showlogo/1760440253_7e5493dc24314665_739_3312025.pdf/2025",
+        "date": "2026-03-24",
+        "url": "https://delhihighcourt.nic.in/app/showlogo/1774346934_8f8046a93b926fad_762_892026.pdf/2026",
         "size": "—"
       },
       {
-        "name": "Order_2025-08-26.pdf",
+        "name": "Order_2026-02-26.pdf",
         "type": "Court Order",
-        "date": "2025-08-26",
-        "url": "https://delhihighcourt.nic.in/app/showlogo/1756469230_da2ee0a694fd45c9_589_3312025.pdf/2025",
+        "date": "2026-02-26",
+        "url": "https://delhihighcourt.nic.in/app/showlogo/1772102920_f23631417d8fe850_612_892026.pdf/2026",
         "size": "—"
       },
       {
-        "name": "Order_2025-08-25.pdf",
+        "name": "Order_2026-01-30.pdf",
         "type": "Court Order",
-        "date": "2025-08-25",
-        "url": "https://delhihighcourt.nic.in/app/showlogo/1756116549_0ad4982970dd5233_745_3312025.pdf/2025",
-        "size": "—"
-      },
-      {
-        "name": "Order_2025-08-04.pdf",
-        "type": "Court Order",
-        "date": "2025-08-04",
-        "url": "https://delhihighcourt.nic.in/app/showlogo/1754989628_adb021118a8cc84c_739_3312025.pdf/2025",
-        "size": "—"
-      },
-      {
-        "name": "Order_2025-07-23.pdf",
-        "type": "Court Order",
-        "date": "2025-07-23",
-        "url": "https://delhihighcourt.nic.in/app/showlogo/1753507554_21962bddf156a392_739_3312025.pdf/2025",
-        "size": "—"
-      },
-      {
-        "name": "Order_2025-04-09.pdf",
-        "type": "Court Order",
-        "date": "2025-04-09",
-        "url": "https://delhihighcourt.nic.in/app/showlogo/590756001744358134903_90736_3312025.pdf/2025",
+        "date": "2026-01-30",
+        "url": "https://delhihighcourt.nic.in/app/showlogo/1769786413_8aeaeb86a6c0a679_jis_892026.pdf/2026",
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-30T18:02:00.081Z",
-    "_scraperVersion": "v11-jr-default-2026-05-14"
-  },
-  {
-    "id": "m_CSCOMM_89_2026",
-    "caseNo": "CS(COMM)/89/2026",
-    "title": "JIOSTAR INDIA PRIVATE LIMITED VS. GHD SPORTS & ORS.Advocate: PRIYANSH KOHLI",
-    "type": "copyright",
-    "stage": "disposed",
-    "status": "DISPOSED",
-    "judge": null,
-    "client": null,
     "lastDate": "2026-12-09",
-    "nextDate": "2026-12-09",
-    "notes": null,
     "timeline": [
       {
         "date": "2026-12-09",
@@ -2796,61 +2806,44 @@
           "_orderDate": "2026-01-30"
         }
       }
-    ],
-    "additionalDates": [],
+    ]
+  },
+  {
+    "caseNo": "CS(COMM)/81/2026",
+    "error": "No results found on DHC after 3 attempts",
+    "lastScraped": "2026-12-30T19:02:53.846Z",
     "tasks": [],
     "docs": [
-      {
-        "name": "Order_2026-04-15.pdf",
-        "type": "Court Order",
-        "date": "2026-04-15",
-        "url": "https://delhihighcourt.nic.in/app/showlogo/1776254527_6de41538cdc0a3b4_762_892026.pdf/2026",
-        "size": "—"
-      },
       {
         "name": "Order_2026-04-07.pdf",
         "type": "Court Order",
         "date": "2026-04-07",
-        "url": "https://delhihighcourt.nic.in/app/showlogo/1775634308_0d68abf4658d5dd3_jis_892026.pdf/2026",
+        "url": "https://delhihighcourt.nic.in/app/showlogo/1775634303_f2d7679c0051d17e_jis_812026.pdf/2026",
         "size": "—"
       },
       {
         "name": "Order_2026-03-24.pdf",
         "type": "Court Order",
         "date": "2026-03-24",
-        "url": "https://delhihighcourt.nic.in/app/showlogo/1774346934_8f8046a93b926fad_762_892026.pdf/2026",
+        "url": "https://delhihighcourt.nic.in/app/showlogo/1774346928_1247b62d4481ebe1_762_812026.pdf/2026",
         "size": "—"
       },
       {
         "name": "Order_2026-02-26.pdf",
         "type": "Court Order",
         "date": "2026-02-26",
-        "url": "https://delhihighcourt.nic.in/app/showlogo/1772102920_f23631417d8fe850_612_892026.pdf/2026",
+        "url": "https://delhihighcourt.nic.in/app/showlogo/1772102917_f383af69aa571f15_612_812026.pdf/2026",
         "size": "—"
       },
       {
-        "name": "Order_2026-01-30.pdf",
+        "name": "Order_2026-01-29.pdf",
         "type": "Court Order",
-        "date": "2026-01-30",
-        "url": "https://delhihighcourt.nic.in/app/showlogo/1769786413_8aeaeb86a6c0a679_jis_892026.pdf/2026",
+        "date": "2026-01-29",
+        "url": "https://delhihighcourt.nic.in/app/showlogo/1769706617_148c474b403eab1b_jis_812026.pdf/2026",
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-30T18:02:07.693Z",
-    "_scraperVersion": "v11-jr-default-2026-05-14"
-  },
-  {
-    "id": "m_CSCOMM_81_2026",
-    "caseNo": "CS(COMM)/81/2026",
-    "title": "JIOSTAR INDIA PRIVATE LIMITED VS. HTTPS//CRICHDBEST.COM & ORS.Advocate: PRIYANSH KOHLI",
-    "type": "copyright",
-    "stage": "disposed",
-    "status": "DISPOSED",
-    "judge": null,
-    "client": null,
     "lastDate": "2026-12-09",
-    "nextDate": "2026-12-09",
-    "notes": null,
     "timeline": [
       {
         "date": "2026-12-09",
@@ -3190,41 +3183,7 @@
           "_orderDate": "2026-01-29"
         }
       }
-    ],
-    "additionalDates": [],
-    "tasks": [],
-    "docs": [
-      {
-        "name": "Order_2026-04-07.pdf",
-        "type": "Court Order",
-        "date": "2026-04-07",
-        "url": "https://delhihighcourt.nic.in/app/showlogo/1775634303_f2d7679c0051d17e_jis_812026.pdf/2026",
-        "size": "—"
-      },
-      {
-        "name": "Order_2026-03-24.pdf",
-        "type": "Court Order",
-        "date": "2026-03-24",
-        "url": "https://delhihighcourt.nic.in/app/showlogo/1774346928_1247b62d4481ebe1_762_812026.pdf/2026",
-        "size": "—"
-      },
-      {
-        "name": "Order_2026-02-26.pdf",
-        "type": "Court Order",
-        "date": "2026-02-26",
-        "url": "https://delhihighcourt.nic.in/app/showlogo/1772102917_f383af69aa571f15_612_812026.pdf/2026",
-        "size": "—"
-      },
-      {
-        "name": "Order_2026-01-29.pdf",
-        "type": "Court Order",
-        "date": "2026-01-29",
-        "url": "https://delhihighcourt.nic.in/app/showlogo/1769706617_148c474b403eab1b_jis_812026.pdf/2026",
-        "size": "—"
-      }
-    ],
-    "lastScraped": "2026-12-30T18:02:15.309Z",
-    "_scraperVersion": "v11-jr-default-2026-05-14"
+    ]
   },
   {
     "id": "m_CSCOMM_313_2026",
@@ -3581,7 +3540,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-30T18:02:23.347Z",
+    "lastScraped": "2026-12-30T19:03:03.111Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -3907,7 +3866,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-30T18:02:30.823Z",
+    "lastScraped": "2026-12-30T19:03:11.957Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -4526,7 +4485,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-30T18:02:38.391Z",
+    "lastScraped": "2026-12-30T19:03:20.301Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -5562,7 +5521,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-30T18:02:46.032Z",
+    "lastScraped": "2026-12-30T19:03:29.938Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -5844,7 +5803,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-30T18:02:54.505Z",
+    "lastScraped": "2026-12-30T19:03:51.475Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -6339,7 +6298,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-30T18:03:02.969Z",
+    "lastScraped": "2026-12-30T19:03:59.657Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -6678,7 +6637,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-30T18:03:11.227Z",
+    "lastScraped": "2026-12-30T19:04:07.550Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -7532,7 +7491,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-30T18:03:33.865Z",
+    "lastScraped": "2026-12-30T19:04:15.659Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -8386,7 +8345,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-30T18:03:42.638Z",
+    "lastScraped": "2026-12-30T19:04:23.784Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -8748,7 +8707,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-30T18:03:50.271Z",
+    "lastScraped": "2026-12-30T19:04:31.731Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -9206,7 +9165,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-30T18:03:57.838Z",
+    "lastScraped": "2026-12-30T19:04:39.672Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -9515,7 +9474,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-30T18:04:05.437Z",
+    "lastScraped": "2026-12-30T19:04:47.606Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -10391,7 +10350,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-30T18:04:12.958Z",
+    "lastScraped": "2026-12-30T19:04:55.315Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -10582,7 +10541,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-30T18:04:20.486Z",
+    "lastScraped": "2026-12-30T19:05:03.114Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -11127,7 +11086,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-30T18:04:27.945Z",
+    "lastScraped": "2026-12-30T19:05:17.479Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -12136,7 +12095,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-30T18:04:35.520Z",
+    "lastScraped": "2026-12-30T19:05:25.572Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -12673,7 +12632,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-30T18:04:43.220Z",
+    "lastScraped": "2026-12-30T19:05:33.565Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -12895,7 +12854,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-30T18:04:51.021Z",
+    "lastScraped": "2026-12-30T19:05:41.192Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -13082,7 +13041,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-30T18:04:58.516Z",
+    "lastScraped": "2026-12-30T19:05:49.009Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   },
   {
@@ -13267,7 +13226,7 @@
         "size": "—"
       }
     ],
-    "lastScraped": "2026-12-30T18:05:06.015Z",
+    "lastScraped": "2026-12-30T19:05:56.744Z",
     "_scraperVersion": "v11-jr-default-2026-05-14"
   }
 ]

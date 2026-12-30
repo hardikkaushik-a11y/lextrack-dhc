@@ -1,8 +1,8 @@
 {
-  "scraped_at": "2026-12-30T18:01:32Z",
+  "scraped_at": "2026-12-30T19:01:07Z",
   "for_dates": [
-    "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
   ],
   "tracked_cases": 24,
   "matched_cases": 0,
@@ -10,34 +10,6 @@
     {
       "file": "combined_list_for_31.12.2026.pdf",
       "date": "2026-12-31",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "sup_hmj_aditi_choudhary_30.12.2026.pdf",
-      "date": "2026-12-30",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "suppl_30.12.2026.pdf",
-      "date": "2026-12-30",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "sup_hmj_vinod_kumar_30.12.2026.pdf",
-      "date": "2026-12-30",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "combined_cause_list_30.12.2026.pdf",
-      "date": "2026-12-30",
       "matched": 0,
       "regex_matches": 0,
       "norm_matches": 0
