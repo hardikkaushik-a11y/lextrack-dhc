@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-30T10:01:48Z",
+  "scraped_at": "2026-12-30T11:01:13Z",
   "for_dates": [
     "2026-12-30",
     "2026-12-31"
@@ -7,6 +7,20 @@
   "tracked_cases": 24,
   "matched_cases": 0,
   "sources": [
+    {
+      "file": "sup_hmj_aditi_choudhary_30.12.2026.pdf",
+      "date": "2026-12-30",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
+    {
+      "file": "suppl_30.12.2026.pdf",
+      "date": "2026-12-30",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
     {
       "file": "sup_hmj_vinod_kumar_30.12.2026.pdf",
       "date": "2026-12-30",
