@@ -1,8 +1,8 @@
 {
-  "scraped_at": "2026-12-31T18:01:14Z",
+  "scraped_at": "2026-12-31T19:01:42Z",
   "for_dates": [
-    "2026-12-31",
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
   ],
   "tracked_cases": 24,
   "matched_cases": 0,
@@ -10,20 +10,6 @@
     {
       "file": "vk_cause_list_for_01.01.2027.pdf",
       "date": "2027-01-01",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "today_sup_for_31.12.26.pdf",
-      "date": "2026-12-31",
-      "matched": 0,
-      "regex_matches": 0,
-      "norm_matches": 0
-    },
-    {
-      "file": "combined_list_for_31.12.2026.pdf",
-      "date": "2026-12-31",
       "matched": 0,
       "regex_matches": 0,
       "norm_matches": 0
