@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2027-01-01T09:01:00Z",
+  "scraped_at": "2027-01-01T10:01:00Z",
   "for_dates": [
     "2027-01-01",
     "2027-01-02"
@@ -7,6 +7,13 @@
   "tracked_cases": 24,
   "matched_cases": 0,
   "sources": [
+    {
+      "file": "cl02012027.pdf",
+      "date": "2027-01-02",
+      "matched": 0,
+      "regex_matches": 0,
+      "norm_matches": 0
+    },
     {
       "file": "vk_cause_list_for_01.01.2027.pdf",
       "date": "2027-01-01",
